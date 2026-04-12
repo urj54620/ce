@@ -1,0 +1,79 @@
+<!-- templates/cms/base.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}CE-CMS{% endblock %}</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Optional: Tailwind config (dark mode ready) -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {}
+      }
+    }
+  </script>
+</head>
+
+<body class="min-h-screen bg-slate-50 text-slate-900">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 border-b bg-white/80 backdrop-blur">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
+      <a href="{% url 'cms:home' %}" class="flex items-center gap-2 font-semibold">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white">CE</span>
+        <span>CE-CMS</span>
+      </a>
+
+      <nav class="flex items-center gap-2">
+        {% if user.is_authenticated %}
+          <span class="hidden sm:inline text-sm text-slate-600">Hi, <span class="font-medium">{{ user.username }}</span></span>
+          <a href="{% url 'cms:dashboard' %}" class="rounded-lg px-3 py-2 text-sm font-medium hover:bg-slate-100">Dashboard</a>
+          <a href="{% url 'cms:logout' %}" class="rounded-lg px-3 py-2 text-sm font-medium text-red-600 hover:bg-red-50">Logout</a>
+        {% else %}
+          <a href="{% url 'cms:login' %}" class="rounded-lg px-3 py-2 text-sm font-medium hover:bg-slate-100">Login</a>
+          <a href="{% url 'cms:register' %}"
+             class="rounded-lg bg-indigo-600 px-3 py-2 text-sm font-semibold text-white hover:bg-indigo-700">
+            Register
+          </a>
+        {% endif %}
+      </nav>
+    </div>
+  </header>
+
+  <!-- Messages -->
+  <div class="mx-auto max-w-5xl px-4 pt-4">
+    {% if messages %}
+      <div class="space-y-2">
+        {% for message in messages %}
+          <div class="rounded-xl border px-4 py-3 text-sm
+            {% if message.tags == 'success' %} border-emerald-200 bg-emerald-50 text-emerald-800
+            {% elif message.tags == 'error' %} border-rose-200 bg-rose-50 text-rose-800
+            {% elif message.tags == 'warning' %} border-amber-200 bg-amber-50 text-amber-900
+            {% else %} border-slate-200 bg-white text-slate-800
+            {% endif %}
+          ">
+            {{ message }}
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </div>
+
+  <!-- Main -->
+  <main class="mx-auto max-w-5xl px-4 py-8">
+    {% block content %}{% endblock %}
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t bg-white">
+    <div class="mx-auto max-w-5xl px-4 py-6 text-sm text-slate-500">
+      © {{ now|date:"Y" }} CE-CMS · Modular workflows, roles, jobs.
+    </div>
+  </footer>
+</body>
+</html>

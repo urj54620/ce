@@ -1,0 +1,89 @@
+{% extends "cms/base.html" %}
+{% block title %}Member Dashboard — CMS{% endblock %}
+
+{% block content %}
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-left">
+      <div class="page-label">member dashboard</div>
+      <h1>Welcome, {{ profile.full_name }}</h1>
+    </div>
+    <span class="badge badge-approved" style="font-size:13px;padding:6px 14px">
+      {{ member.primary_role.name }}
+    </span>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+
+    <!-- Profile card -->
+    <div class="card">
+      <div class="card-header">
+        <h3>Profile</h3>
+        <span class="mono text-muted" style="font-size:11px">{{ member.primary_role.code }}</span>
+      </div>
+      <div class="card-body">
+        <div class="dl-grid">
+          <span class="dl-label">Full Name</span>
+          <span class="dl-value">{{ profile.full_name }}</span>
+
+          <span class="dl-label">Email</span>
+          <span class="dl-value">{{ profile.email|default:"—" }}</span>
+
+          <span class="dl-label">Phone</span>
+          <span class="dl-value">{{ profile.phone|default:"—" }}</span>
+
+          <span class="dl-label">Location</span>
+          <span class="dl-value">
+            {% if profile.city or profile.state or profile.country %}
+              {{ profile.city }}{% if profile.city and profile.state %}, {% endif %}
+              {{ profile.state }}{% if profile.state and profile.country %}, {% endif %}
+              {{ profile.country }}
+            {% else %}—{% endif %}
+          </span>
+
+          {% if profile.bio %}
+          <span class="dl-label">Bio</span>
+          <span class="dl-value" style="color:var(--text-muted)">{{ profile.bio }}</span>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+
+    <!-- Membership card -->
+    <div class="card">
+      <div class="card-header">
+        <h3>Membership</h3>
+        <span class="badge badge-approved">Active</span>
+      </div>
+      <div class="card-body">
+        <div class="dl-grid">
+          <span class="dl-label">Member Since</span>
+          <span class="dl-value mono" style="font-size:12px">{{ member.approved_at|date:"d M Y" }}</span>
+
+          <span class="dl-label">Approved By</span>
+          <span class="dl-value">{{ member.approved_by|default:"System" }}</span>
+
+          <span class="dl-label">Primary Role</span>
+          <span class="dl-value">{{ member.primary_role.name }}</span>
+
+          <span class="dl-label">Application</span>
+          <span class="dl-value">
+            <a href="{% url 'cms:application_detail' member.approved_application.pk %}"
+               style="color:var(--accent);text-decoration:none;font-family:var(--mono);font-size:12px">
+              #{{ member.approved_application.pk }} →
+            </a>
+          </span>
+        </div>
+
+        <hr class="divider">
+        <div style="padding: 4px 0 0">
+          <div class="text-muted" style="font-size:12px;margin-bottom:6px">User Account</div>
+          <div style="font-size:13px">{{ member.user.get_full_name|default:member.user.username }}</div>
+          <div class="mono text-muted" style="font-size:11px">{{ member.user.email }}</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+{% endblock %}

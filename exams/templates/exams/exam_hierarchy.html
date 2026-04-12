@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Hierarchy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f9;
+            color: #222;
+            margin: 0;
+            padding: 24px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            margin-bottom: 24px;
+        }
+
+        .exam-card {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+
+        .exam-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .exam-meta {
+            color: #666;
+            margin-bottom: 16px;
+        }
+
+        .stage-box {
+            margin-top: 16px;
+            padding: 16px;
+            border-left: 4px solid #4f46e5;
+            background: #f9f9ff;
+            border-radius: 8px;
+        }
+
+        .stage-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .paper-list {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .paper-list li {
+            margin-bottom: 8px;
+        }
+
+        .stream-box {
+            margin-top: 20px;
+            padding: 16px;
+            border: 1px dashed #bbb;
+            border-radius: 10px;
+            background: #fcfcfc;
+        }
+
+        .stream-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #333;
+        }
+
+        .empty {
+            color: #888;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Exam Hierarchy</h1>
+
+        {% for exam in exams %}
+            <div class="exam-card">
+                <div class="exam-title">{{ exam.name }}</div>
+
+                <div class="exam-meta">
+                    {% if exam.agency %}<strong>Agency:</strong> {{ exam.agency }}{% endif %}
+                    {% if exam.stream %} | <strong>Stream:</strong> {{ exam.stream }}{% endif %}
+                </div>
+
+                {% if exam.description %}
+                    <p>{{ exam.description }}</p>
+                {% endif %}
+
+                <h3>Stages</h3>
+                {% if exam.stages.all %}
+                    {% for stage in exam.stages.all %}
+                        <div class="stage-box">
+                            <div class="stage-title">
+                                {{ stage.order }}. {{ stage.name }} {% if stage.stage_type %}({{ stage.stage_type }}){% endif %}
+                            </div>
+
+                            {% if stage.exam_papers.all %}
+                                <ul class="paper-list">
+                                    {% for ep in stage.exam_papers.all %}
+                                        <li>
+                                            <strong>{{ ep.order }}.</strong>
+                                            {{ ep.paper.name }}
+                                            {% if ep.paper.code %} — {{ ep.paper.code }}{% endif %}
+                                            {% if ep.paper.paper_type %} [{{ ep.paper.paper_type }}]{% endif %}
+                                        </li>
+                                    {% endfor %}
+                                </ul>
+                            {% else %}
+                                <div class="empty">No papers linked to this stage.</div>
+                            {% endif %}
+                        </div>
+                    {% endfor %}
+                {% else %}
+                    <div class="empty">No stages found for this exam.</div>
+                {% endif %}
+
+                {% if exam.variants.all %}
+                    <div class="stream-box">
+                        <div class="stream-title">Stream Variants</div>
+
+                        {% for variant in exam.variants.all %}
+                            <div style="margin-bottom: 16px;">
+                                <h4 style="margin-bottom: 8px;">{{ variant.name }}{% if variant.stream %} — {{ variant.stream }}{% endif %}</h4>
+
+                                {% if variant.stages.all %}
+                                    {% for stage in variant.stages.all %}
+                                        <div class="stage-box">
+                                            <div class="stage-title">
+                                                {{ stage.order }}. {{ stage.name }} {% if stage.stage_type %}({{ stage.stage_type }}){% endif %}
+                                            </div>
+
+                                            {% if stage.exam_papers.all %}
+                                                <ul class="paper-list">
+                                                    {% for ep in stage.exam_papers.all %}
+                                                        <li>
+                                                            <strong>{{ ep.order }}.</strong>
+                                                            {{ ep.paper.name }}
+                                                            {% if ep.paper.code %} — {{ ep.paper.code }}{% endif %}
+                                                            {% if ep.paper.paper_type %} [{{ ep.paper.paper_type }}]{% endif %}
+                                                        </li>
+                                                    {% endfor %}
+                                                </ul>
+                                            {% else %}
+                                                <div class="empty">No papers linked to this stage.</div>
+                                            {% endif %}
+                                        </div>
+                                    {% endfor %}
+                                {% else %}
+                                    <div class="empty">No stages found for this stream variant.</div>
+                                {% endif %}
+                            </div>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+            </div>
+        {% empty %}
+            <p class="empty">No exams found in the database.</p>
+        {% endfor %}
+    </div>
+</body>
+</html>

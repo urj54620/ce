@@ -1,0 +1,101 @@
+{% extends "cms/base.html" %}
+{% block title %}Review Queue — CMS Staff{% endblock %}
+
+{% block content %}
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-left">
+      <div class="page-label">staff · review queue</div>
+      <h1>Applications</h1>
+    </div>
+  </div>
+
+  <!-- Status tabs -->
+  <div class="tab-bar">
+    {% for val, label in status_choices %}
+    <a href="?status={{ val }}"
+       class="tab-item {% if status_filter == val %}active{% endif %}">
+      {{ label }}
+      <span class="tab-count">{{ status_counts|default_if_none:0 }}</span>
+    </a>
+    {% endfor %}
+  </div>
+
+  {% if applications %}
+  <div class="card">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Applicant</th>
+            <th>Role</th>
+            <th>Full Name</th>
+            <th>Submitted</th>
+            {% if status_filter != 'SUBMITTED' %}
+            <th>Reviewed by</th>
+            {% endif %}
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for app in applications %}
+          <tr>
+            <td class="mono text-muted">{{ app.id }}</td>
+            <td>
+              <div>{{ app.user.username }}</div>
+              <div class="mono text-muted" style="font-size:11px">{{ app.user.email }}</div>
+            </td>
+            <td>
+              <strong>{{ app.requested_role.name }}</strong>
+              <span class="mono text-muted" style="font-size:11px;display:block">[{{ app.requested_role.code }}]</span>
+            </td>
+            <td>{{ app.full_name }}</td>
+            <td class="mono text-muted" style="font-size:12px">
+              {% if app.submitted_at %}{{ app.submitted_at|date:"d M Y" }}{% else %}—{% endif %}
+            </td>
+            {% if status_filter != 'SUBMITTED' %}
+            <td class="text-muted" style="font-size:12px">
+              {{ app.reviewed_by|default:"—" }}
+            </td>
+            {% endif %}
+            <td style="text-align:right">
+              <a href="{% url 'cms:review_application' app.pk %}" class="btn btn-secondary btn-sm">
+                {% if app.status == 'SUBMITTED' %}Review →{% else %}View →{% endif %}
+              </a>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  {% else %}
+  <div class="empty-state">
+    <div class="big">✓</div>
+    <p>No applications with status <strong>{{ status_filter }}</strong>.</p>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}
+
+{% block extra_head %}
+<style>
+/* Override tab count to use the actual status counts passed from context */
+</style>
+<script>
+/* Inject real counts into tab badges */
+document.addEventListener("DOMContentLoaded", () => {
+  const counts = {{ status_counts|safe }};
+  document.querySelectorAll(".tab-item").forEach(tab => {
+    const url = new URL(tab.href, location.href);
+    const status = url.searchParams.get("status");
+    const badge = tab.querySelector(".tab-count");
+    if (badge && counts[status] !== undefined) {
+      badge.textContent = counts[status];
+    }
+  });
+});
+</script>
+{% endblock %}

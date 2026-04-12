@@ -1,0 +1,54 @@
+{% extends "cms/base.html" %}
+{% block title %}Review Application{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>Review Application</h1>
+    <p><strong>Status:</strong> {{ app.get_status_display }}</p>
+    <p><strong>Requested Role:</strong> {{ app.requested_role.name }}</p>
+    <p><strong>User:</strong> {{ app.user.username }}</p>
+    <p><strong>Full Name:</strong> {{ app.full_name }}</p>
+    <p><strong>Email:</strong> {{ app.email|default:"—" }}</p>
+    <p><strong>Phone:</strong> {{ app.phone|default:"—" }}</p>
+    <p><strong>Bio:</strong><br>{{ app.bio|linebreaks }}</p>
+    <p><strong>City:</strong> {{ app.city|default:"—" }}</p>
+    <p><strong>State:</strong> {{ app.state|default:"—" }}</p>
+    <p><strong>Country:</strong> {{ app.country|default:"—" }}</p>
+
+    {% if app.extra %}
+        <hr>
+        <p><strong>Extra:</strong></p>
+        <pre style="white-space: pre-wrap; background: #f3f4f6; padding: 12px; border-radius: 8px;">{{ app.extra }}</pre>
+    {% endif %}
+
+    {% if app.submitted_at %}
+        <p><strong>Submitted At:</strong> {{ app.submitted_at }}</p>
+    {% endif %}
+</div>
+
+{% if app.status == "SUBMITTED" %}
+<div class="card">
+    <h2>Approve</h2>
+    <form method="post" action="{% url 'cms:staff_application_approve' app.pk %}">
+        {% csrf_token %}
+        <label for="approve_note">Decision Note</label>
+        <textarea name="decision_note" id="approve_note" rows="4" placeholder="Optional approval note"></textarea>
+        <button type="submit" class="btn btn-primary">Approve Application</button>
+    </form>
+</div>
+
+<div class="card">
+    <h2>Reject</h2>
+    <form method="post" action="{% url 'cms:staff_application_reject' app.pk %}">
+        {% csrf_token %}
+        <label for="reject_note">Decision Note</label>
+        <textarea name="decision_note" id="reject_note" rows="4" placeholder="Reason for rejection"></textarea>
+        <button type="submit" class="btn btn-danger">Reject Application</button>
+    </form>
+</div>
+{% else %}
+<div class="card">
+    <p>This application is no longer pending review.</p>
+</div>
+{% endif %}
+{% endblock %}

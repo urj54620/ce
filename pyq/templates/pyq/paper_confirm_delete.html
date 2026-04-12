@@ -1,0 +1,61 @@
+{% extends "pyq/pyq-base.html" %}
+
+{% block title %}Delete Paper — {{ paper }}{% endblock %}
+
+{% block content %}
+<div style="max-width: 600px; margin: 60px auto; padding: 24px;">
+
+  <!-- Card -->
+  <div style="background: white; border: 1px solid #e0e0e0; border-radius: 10px; overflow: hidden;">
+
+    <!-- Red Header -->
+    <div style="background: #b71c1c; padding: 20px 24px;">
+      <h2 style="margin: 0; color: white; font-size: 20px;">Delete Paper</h2>
+    </div>
+
+    <!-- Body -->
+    <div style="padding: 24px;">
+
+      <div style="background: #fce4ec; border-left: 4px solid #f44336;
+        padding: 16px; border-radius: 4px; margin-bottom: 24px;">
+        <strong style="color: #b71c1c;">This action cannot be undone.</strong>
+        <p style="margin: 8px 0 0; color: #555; font-size: 14px;">
+          This will permanently delete the paper record <strong>and its PDF file from Google Cloud Storage</strong>.
+        </p>
+      </div>
+
+      <!-- Paper Details -->
+      <div style="background: #f9f9f9; padding: 16px; border-radius: 6px; margin-bottom: 24px; border: 1px solid #eee;">
+        <p style="margin: 0 0 8px; font-size: 13px; color: #888; text-transform: uppercase;">Paper to be deleted</p>
+        <p style="margin: 0; font-size: 16px; font-weight: 600; color: #333;">{{ paper }}</p>
+        <p style="margin: 6px 0 0; font-size: 13px; color: #666;">
+          Type: {{ paper.get_source_type_display }} &nbsp;|&nbsp;
+          Status: {{ paper.get_status_display }}
+          {% if paper.pdf_file %}
+            &nbsp;|&nbsp; PDF: {{ paper.pdf_file.name }}
+          {% endif %}
+        </p>
+      </div>
+
+      <!-- Confirm Form -->
+      <form method="post">
+        {% csrf_token %}
+        <div style="display: flex; gap: 12px;">
+          <button type="submit"
+            style="padding: 10px 24px; background: #b71c1c; color: white;
+              border: none; border-radius: 6px; font-size: 14px; cursor: pointer;">
+            Yes, Delete Permanently
+          </button>
+          <a href="{% url 'pyq:paper_list' %}"
+            style="padding: 10px 24px; background: #f0f0f0; color: #333;
+              border-radius: 6px; text-decoration: none; font-size: 14px;">
+            Cancel
+          </a>
+        </div>
+      </form>
+
+    </div>
+  </div>
+
+</div>
+{% endblock %}

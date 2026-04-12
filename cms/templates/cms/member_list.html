@@ -1,0 +1,64 @@
+{% extends "cms/base.html" %}
+{% block title %}Members — CMS Staff{% endblock %}
+
+{% block content %}
+<div class="page">
+  <div class="page-header">
+    <div class="page-header-left">
+      <div class="page-label">staff · directory</div>
+      <h1>Active Members</h1>
+    </div>
+    <span class="mono text-muted" style="font-size:12px">{{ members.count }} member{{ members.count|pluralize }}</span>
+  </div>
+
+  {% if members %}
+  <div class="card">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Username</th>
+            <th>Role</th>
+            <th>Location</th>
+            <th>Approved</th>
+            <th>Approved By</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for m in members %}
+          <tr>
+            <td class="mono text-muted">{{ m.id }}</td>
+            <td>
+              <strong>{{ m.profile.full_name }}</strong>
+              {% if m.profile.email %}
+              <div class="mono text-muted" style="font-size:11px">{{ m.profile.email }}</div>
+              {% endif %}
+            </td>
+            <td class="mono" style="font-size:12px">{{ m.user.username }}</td>
+            <td>
+              <span class="badge badge-approved">{{ m.primary_role.code }}</span>
+            </td>
+            <td class="text-muted" style="font-size:12px">
+              {% if m.profile.city or m.profile.country %}
+                {{ m.profile.city }}{% if m.profile.city and m.profile.country %}, {% endif %}{{ m.profile.country }}
+              {% else %}—{% endif %}
+            </td>
+            <td class="mono text-muted" style="font-size:12px">{{ m.approved_at|date:"d M Y" }}</td>
+            <td class="text-muted" style="font-size:12px">{{ m.approved_by|default:"—" }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  {% else %}
+  <div class="empty-state">
+    <div class="big">👥</div>
+    <p>No active members yet.</p>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

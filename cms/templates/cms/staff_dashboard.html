@@ -1,0 +1,29 @@
+{% extends "cms/base.html" %}
+{% block title %}Staff Dashboard{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>Staff Dashboard</h1>
+    <p>Welcome, {{ member.profile.full_name }}</p>
+    <p><strong>Primary Role:</strong> {{ member.primary_role.name }}</p>
+    <p class="muted">
+        This is the generic staff dashboard. Role-specific dashboards can be added later.
+    </p>
+</div>
+
+<div class="card">
+    <h2>Quick Actions</h2>
+    <p>
+        <a class="btn btn-primary" href="{% url 'cms:staff_application_pending' %}">
+            Review Pending Applications
+        </a>
+    </p>
+</div>
+
+<div class="card">
+    <h2>Quick Info</h2>
+    <p><strong>Email:</strong> {{ member.profile.email|default:"—" }}</p>
+    <p><strong>Phone:</strong> {{ member.profile.phone|default:"—" }}</p>
+    <p><strong>Approved at:</strong> {{ member.approved_at }}</p>
+</div>
+{% endblock %}

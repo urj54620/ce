@@ -1,0 +1,39 @@
+{% extends "cms/base.html" %}
+{% block title %}CE CMS{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>CE CMS</h1>
+    <p class="muted">
+        Content workflow system for contributors, QA editors, SMEs, and exam heads.
+    </p>
+
+    {% if request.user.is_authenticated %}
+        {% if has_member %}
+            <a class="btn btn-primary" href="{% url 'cms:staff_dashboard' %}">Go to Dashboard</a>
+        {% else %}
+            <a class="btn btn-primary" href="{% url 'cms:application_home' %}">Go to My Applications</a>
+        {% endif %}
+    {% else %}
+        <a class="btn btn-primary" href="{% url 'cms:login' %}">Login</a>
+        <a class="btn btn-secondary" href="{% url 'cms:register' %}">Register</a>
+    {% endif %}
+</div>
+
+<div class="card">
+    <h2>Open Roles</h2>
+    {% if roles %}
+        {% for role in roles %}
+            <div style="padding: 12px 0; border-bottom: 1px solid #eee;">
+                <strong>{{ role.name }}</strong>
+                <span class="badge">{{ role.code }}</span>
+                {% if role.description %}
+                    <p class="muted">{{ role.description }}</p>
+                {% endif %}
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No active roles available.</p>
+    {% endif %}
+</div>
+{% endblock %}

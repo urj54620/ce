@@ -1,0 +1,1975 @@
+SET
+1 DSSSB G
+GENERAL INTELLIGENCE
+AND REASONING ABILITIES
+Directions (1-2): Study the
+following information and answer
+these questions based on it:
+(i) Seven books are placed one
+above the other in a particu-
+lar way.
+(ii) History book is placed exactly
+above the Civics book.
+(iii) Geography book is fourth from
+the bottom and English book
+is fifth from the top.
+(iv) There are two books in between
+Civics and Economics books.
+1. How many books are there be-
+tween Civics and Science
+books? To answer this ques-
+tion, which other extra infor-
+mation is required, if any from
+the following?
+(1) There are two books be-
+tween Mathematics and
+Geography books
+(2) There are two books be-
+tween Geography and Sci-
+ence books
+(3) There is one book between
+English and Science books
+(4) The Civics book is before
+two books and above Eco-
+nomics book
+2. Out of the following, which
+three books are kept above
+English book? To answer this
+question, which of the other
+information, if any, is re-
+quired?
+(1) There are two books be-
+tween English and History
+books
+(2) The Economics book is be-
+tween English and Science
+books
+SOLVED PAPE
+GRADE III (DASS)
+Held on: 29.03.20:
+(3) The Science book is placed
+at the top
+(4) No other information is
+required
+Directions (3-6): In each ques-
+tion below there are some state-
+ments followed by four Conclusions
+numbered, I, II, III and IV. You have
+to take the given statements to be
+true even if they seem to be at vari-
+ance from commonly known facts.
+Read all the Conclusions and
+then decide which of the given Con-
+clusions logically follows from the
+given statements, disregarding com-
+monly known facts?
+3. Statements :
+Some books are insects.
+All books are butterflies.
+All insects are snakes.
+Conclusions:
+I. Some snakes are books.
+II. Some butterflies are insects.
+III. Some snakes are butterflies.
+IV. Some insects are books.
+(1) None
+(2) All
+(3) Only IV
+(4) Either I or III only
+4. Statements :
+All apples are brinjals.
+All brinjals are ladyfingers.
+Some ladyfingers are oranges.
+Conclusions:
+I. Some oranges are brinjals.
+II. All brinjals are apples.
+III. Some apples are oranges.
+IV. All ladyfingers are apples.
+(1) None
+(2) Either I or III only
+(3) All
+(4) Only I and III
+5. Statements :
+All crooks are simple.
+Some simple are intelligent.
+All intelligent are fools.
+K5605/7
+ER
+TIER-II EXAM
+15
+Conclusions:
+I. Some fools are crooks.
+II. No fool is a crook.
+III. Some simple are fools.
+IV. All intelligent are simple.
+(1) None
+(2) Either I or II only
+(3) III and IV only
+(4) Either I or II and III only
+6. Statements :
+Some newspapers are radios.
+Some.radios are televisions.
+No television is a magazine.
+Conclusions:
+I. No newspaper is a magazine.
+II. No radio is a magazine.
+III. Some radios are not maga-
+zines.
+IV. Some newspapers are televi-
+sions.
+(1) None
+(2) Only III
+(3) Either I or II only
+(4) None of these
+Directions (7-11): These ques-
+tions are based on the following in-
+formation:
+I. In a family of six persons, there
+are people from three genera-
+tions. Each person has sepa-
+rate profession and also they
+like different colours. There are
+two couples in the family.
+II. Mohan is a C.A. and his wife
+neither is doctor nor likes
+green colour.
+III. Engineer likes red colour and
+his wife is a teacher.
+IV. Mohini is mother-in-law of
+Savitha and she likes orange
+colour.
+V. Deepak is grand-father of Titu
+and Titu who is a principal
+likes black colour.
+SOLVED PAPER : 01
+VI. Nanu is grand-daughter of
+Mohini and she likes blue co-
+lour. Nanu's mother likes
+white colour.
+7. Which of the following is the
+correct pair of two couples?
+(1) Deepak-Mohini and Mo-
+han-Nanu
+(2) Mohan-Savitha and Titu-
+Nanu
+(3) Mohini-Deepak' and Mo-
+han-Savitha
+(4) Cannot be determined
+8. Who is an Engineer?
+(1) Mohini
+(2) Savitha
+(3) Nanu:
+(4) None of these
+9. How many ladies are there in
+the family?
+(1) Two
+(2) Three
+(3) Four
+(4) Cannot be determined
+10. What is the profession of
+Savitha?
+(1) Doctor
+(2) Teacher
+(3) Engineer
+(4) Cannot be determined
+11. Which colour is liked by C.A.?
+(1) Green
+(2) White
+(3) Red or White
+(4) Red
+Directions (12-15): In each of
+these problems there are one ques-
+tion and three statememts (I), (II)
+and (III) given below the question.
+You have to decide whether the data
+given in the statements is sufficient
+to answer the question. Read all the
+statements carefully and find out
+that probable pair which can be
+sufficient to answer the question.
+Any one such alternative which con-
+tains that statement or a pair of
+statements sufficient to answer the
+question, will be your answer. For
+examples, if only statement (I) is
+sufficient to answer the question,
+then statement (I) and (II) together
+should not be accepted as answer
+to the question. Remember out of
+the three statements, each of them
+alone can also be sufficient to an-
+swer the question. In such cases,
+for example, your answer should be
+taken as only (l) or only (II) or only
+(III) and not only (I).
+12. What is the total monthly sal-
+ary of Jeevan?
+I. Jeevan's basic salary is Rs.
+1000 more than Raman's ba-
+sic salary who also serves in
+Jeevan's company.
+II. Other allowances drawn by
+Raman, besides his basic, are
+Rs. 2000 per month which is
+Rs. 500 less than Jeevan's oth-
+er allowaness.
+III. Raman's basic salary is Rs.
+9,550 per month.
+(1) II only
+(2) II and III together
+(3) I and III together
+(4) I, II and III together
+13. Four subjects Physics, Chem-
+istry, Mathematics and Biolo-
+gy were taught in four consec-
+utive periods of one hour each
+starting from 8.00a.m. At what
+time was the Chemistry peri-
+od scheduled?
+I. Mathematics period ended at
+10.00 a.m. which was preced-
+ed by Biology.
+II. Physics was scheduled in the
+last period.
+III. Mathematics period was imme-
+diately followed by Chemistry.
+(1) I only
+(2) II only
+(3) II and III together
+(4) I and II together or I and III
+together
+14. Sagar is younger than Saritha
+and Seema is older than Anu-
+pama. Who among them is the
+.oldest?
+I. Seema is older than Sagar
+II. Saritha is older than Seema
+III. Anupama is the youngest
+among all
+(1) III only
+(2) I and II together
+K5605/8
+SOLVED PAPER : 01
+(3) II only
+(4) I, II and III all together
+15. In a certain code "XYZ" means
+"We are friends". Which letter
+stands for "We"?
+1. “PYN" means "They are class-
+mates"
+II. "ZMS" means "We love them"
+III. "PX" means "Hello friends"
+(1) Only II
+(2) Only I and III
+(3) All I, II and III
+(4) None of these
+Directions (16-18): In these
+questions, an assumption is given
+followed by three statements. The
+assumption is something taken for
+granted. You have to find out wheth-
+er the statement (s) is/are based on
+the given assumption or not and ac-
+cordingly choose your answer from the
+choices given below the statements.
+16. Assumption: After weekend
+holidays, a person should be
+fresh and active.
+Statements :
+4
+I. Look, Today is Monday. Ask
+Ravindra to take up the new
+project and execute it by
+Wednesday evening.
+II. Since it is Monday, office at-
+mosphere is relaxed. After
+lunch some work will begin.
+III. It's Friday afternoon. Can you
+give it to me on Monday morn-
+ing. I will finish it by lunch.
+(1) Only I and II
+(2) Only II
+(3) Only I and III
+(4) Only III
+17. Assumption: Dogs are train-
+able.
+Statements :
+I. Dogs prefer human contact.
+II. Most household dogs are emo-
+tionally stable.
+III. Dog shows is an important
+item in any circus.
+(1) Only I
+(2) Only II
+(3) Only III
+(4) Both I and III
+SOLVED PAPER : 01
+18. Assumption: Mahesh's birth-
+day was known to his friends.
+Statements :
+I. Mahesh arranges birthday par-
+ty only for his family members.
+II. On his birthday, Mahesh re-
+ceived a bouquet and greeting
+card from his friends through
+courier.
+III. Mahesh received blessings
+from his mother and best wish-
+es from family members.
+(1) Only III
+(2) Only II and I
+(3) Only I and III
+(4) Only II
+Directions (19-21): These
+questions are based on the follow-
+ing series of elements (figures, let-
+ters and signs):-
+AB@★$d12fGh9ZuVnMNQO
+?£&8
+19. Out of the four alternatives
+given below three are similar
+on the basis of their positions
+in the above series and thus
+form a group. Which one does
+not belong to that group?
+(1) 1G (2) d@f
+(3) 2$5
+(4) VN?
+20. In the following series, what
+should in place of the question
+mark?
+In£ 2NO fOM? h82
+(1) G&Z
+(2) G£9
+(3) 3&Z
+(4) None of these
+21. If the first half part in the
+above series is written in re-
+verse order, then which ele-
+ment will be the eleventh to
+the left of the 21st element
+counted from left?
+(1) G
+(2) h
+(3) ★
+(4) @
+22. In the following series, how
+many such odd numbers are
+there which are divisible by 3 or
+5, then followed by odd num-
+bers, and then also followed by
+even numbers?
+12, 19, 21, 3, 25, 18, 35, 20,22,
+21, 45, 46, 47, 48, 9, 50, 52,
+54, 55, 56
+(1) Zero
+(2) One
+(3) Two
+(4) Three
+23. How many pairs of letters are
+there in the word "SEQUEN-
+TIAL" which have as many let-
+ters between them (from both
+sides) as are in the alphabet?
+(1) Zero
+(2) Four
+(3) One
+(4) Two
+24. Which of the following will
+come next in the series below?
+shg, rif, qje, pkd, ?
+(1) omc
+(2) olc
+(3) olb
+(4) okc
+25. If it is possible to make a
+meaningful word with the
+third, the fourth, the fifth, the
+seventh and the tenth letter of
+the word PERSONALITY, write
+the first letter of that word.
+(1) S
+(2) T
+(3) O
+(4) R
+26. In a certain code language, 'pie
+vie nie' means "Winter is cold",
+'tol nie rek' means "Summer is
+hot", rek pie boo' means "Win-
+ter and Summer", and vie tho
+pa' means "Nights are cold".
+Which word in that language
+represents 'summer?
+(1) tol
+(2) nie
+(3) pie
+(4) rek
+27. In a certain code KESHAV is
+written as NBVEDS. How is
+PRAMOD written in that code?
+(1) SOJDAR
+(2) SODRJA
+(3) SODJRA
+(4) SDOJRA
+28. Anthropologists are related to
+mankind in the same way as
+ornithò are related to
+(1) Environment
+(2) Birds
+(3) Insects
+(4) Minerals
+K5605/9
+SOLVED PAPER : 01
+29. M is the sister of K. K is the
+brother of J. N is the daughter
+of J. P is the brother of N. S is
+the father of M. Who is the
+uncle of P?
+(1) M
+(2) K
+(3) N
+(4) J
+30. Which is the one that does not
+belong to the group formed by
+the other three?
+(1) Ammeter
+(2) Centimetre
+(3) Kilometre
+(4) Decimetre
+31. Shridhar is shorter than Nir-
+mala, Prema is taller than
+Shridhar. Sundar is taller than
+Nirmala but shorter than
+Hema. Nirmala is taller than
+Prema. Who will be in the mid-
+dle if they stand in a row ac-
+cording to height?
+(1) Shridhar
+(2) Nirmala
+(3) Prema
+(4) Hema
+32. In the alphabet
+ABCDEFGHIJKLMNOP. A is
+replaced by 2, B is replaced by
+1, C is replaced by 4, D is re-
+place by 3, E is replaced by 6,
+F is replaced by 5 and so on.
+Which number will replace M?
+(1) 13
+(2) 15
+(3) 14
+(4) 16
+33. How many pairs of letters are
+there in the word MISTAKE
+which have as many letters
+between them in the word as
+there are in the English Alpha-
+bet (ABCD....XYZ) ?
+(1) One
+(2) Two
+(3) Three
+(4) More than three
+34. In a class, Sunanda is ranked
+7th from the top. Vijay ranks
+15th from the top and 21st
+from the bottom in the same
+class. What is Sunanda's rank
+from the bottom?
+SOLVED PAPER : 01
+(1) 28th
+(2) 27th
+(3) 39th
+(4) None of these
+35. In a certain code, POSTER is
+written as 597813 and SHAME
+is written as 72641. How is
+HATES written in that code?
+(1) 26815
+(2) 26417
+(3) 26897
+(4) 26817
+36. If+' means '''' means 'x', 'x'
+means '', '' means '+', then
+(75 x 25) ÷2 + 50 - 10 = ?
+(1) 16.67
+(2) 12
+(3) 977.5 (4) 20
+Directions (37-38): Read the
+following information to answer
+these questions.
+"P-Q" means P is the daughter
+of Q.
+"PxQ" means P is the mother
+of Q.
+"P+Q" means P is the father of
+g.
+37. Which of the following would
+definitely indicate that C is the
+daughter of B?
+(1) A - B x C
+(2) C-B
+(3) B - C
+(4) B+ C
+38. If S x M+N-T, then which of
+the following is NOT true?
+(1) T is wife of M
+(2) M is son of S
+(3) S is grandfather of N
+(4) N is grandson of S
+39. In a telephone directory, which
+of the following names would
+appear at the third place?
+(1) VISHWAS
+(2) VANSHIKA
+(3) VIPUL
+(4) VIJAYARAJ
+40. Pointing to a man in the pho-
+tograph, a woman said, "He is
+the only son of my mother's
+father." How is the woman re-
+lated to the man in the photo-
+graph?
+(1) Niece (2) Sister
+(3) Mother
+(4) Daughter
+Directions (41-42): Read the
+following information to answer
+these questions.
+Veena is taller than Anju but
+shorter than Rita. Sushma is taller
+than Veena and Meeta. Meeta is
+taller than Veena.
+41. Who among them is the tall-
+est?
+.
+(1) Sushma (2) Rita
+(3) Meeta
+(4) Cannot be determined
+42. Who among them is the short-
+est?
+(1) Anju
+(2) Meeta
+(3) Veena
+(4) Cannot be determined
+43. In a certain code language.
+(a) "pod na joc" means "very bright
+boy"
+(b) "tam nu pod" means "the boy
+comes"
+(c) "nu per ton" means "keep the
+dell"
+(d) "joc ton su" means “very good
+doll"
+Which of the following means
+"bright" in that code language?
+(1) na
+(2) joc
+Ⓒ (3) pod
+(4) ton
+44. How many such 7's are there
+in the following number se-
+quence which are not immedi-
+ately preceded by 4 but imme-
+diately followed by 2?
+34728729471357299
+772514723
+(1) One
+(2) Two
+(3) Three (4) Four
+Directions (45-46): "Sudhir
+starts for office every morning at 9.15
+a.m. and reaches there at 9.55 a.m.
+On Wednesday he started five min-
+utes later than the time he started
+on Friday. Three days out of five days
+in the week, he started late out of
+which Friday was one of the days."
+On the basis of the above in-
+formation, answer these questions.
+45. On how many days he started
+in time?
+(1) One
+(2) Two
+(4) Four
+(3) Three
+K5605/10
+SOLVED PAPER : 01
+46. At what time did he start on
+Wednesday?
+(1) 9.20 a.m.
+(2) 9.25 a.m.
+(3) 9.15 a.m.
+(4) Data inadequate
+47. What should come in place of
+the question mark (?) in the
+following letter group?
+M J
+J G
+G?
+(1) D
+(2) E
+(3) C
+(4) J
+48. In the series given below, find
+what the next logical number
+should be 2, 6, 11, 17, 24, 32,
+(1) 40
+(2) 41
+(3) 42
+(4) 39
+49. Which would be the middle
+digite of the number that
+comes in the middle after re-
+versing the digits of each of the
+following 3 digit numbers and
+arranging them in the ascend-
+ing order?
+503
+948
+692
+837
+461
+(1) 0
+(3) 4
+(2) 3
+(4) 6
+50. What number should come at
+the place of question mark (?)?
+3
+5
+11
+4
+14
+24
+253+
+2
+14
+67
+4
+1
+?
+J
+(2) 22
+(1) 20
+(3) 24
+(4) 25
+CAMER EVERLEE
+EPITOME
+A Complete Book on
+GENERAL
+ENGLISH
+Book Code -3792
+Rs. 535
+By
+7 Nimisha Bansal
+USETU: FOR:
+CAPS PO 581 PO. SSC.CDS CET B
+Grae-8. NABARD RRB PO P
+$3: C RB Assistant R Assisla
+RBI Cler& Insurance Q&A
+Quer Competitive &um
+SMA BARSAL
+For Online Test
+Visit: kicx.in
+SOLVED PAPER : 01
+QUANTITATIVE ABILITIES
+51. What should come in place of
+both the question marks (?) in
+the following equation?
+?
+√162
+√128
+?
+(1) 12
+(2) 144
+(3) 14
+(4) 196
+52. Sunil left for city X from city
+Y at 5.30 a.m. He travelled at
+80 km/h for 2 hours 15 min-
+utes. After that the speed was
+reduced to 60 km/h. If the dis-
+tance between the two cities is
+350 km, at what time did Su-
+nil reach the city 'X'?
+(1) 10.05 a.m.
+(2) 10.35 a.m.
+(3) 9.50 a.m.
+(4) 10.55 a.m.
+53. Two trains A and B, each of
+length 200 metres running in
+opposite directions cross each
+other in 16 seconds. What is
+the speed of train A?
+(1) 90 km/h (2) 40 km/h
+(3) 80 km/h
+(4) Data inadequate
+54. What should come in place of
+the question mark (?) in the
+following equation?
+8√√14×3 +9=21
+(1) 7
+(2) 49
+(3) 64
+(4) 196
+55. How many different letter ar-
+rangements can be made from
+the letters of the word EXTRA
+in such a way that the vowels
+are always together?
+(1) 12
+(2) 120
+(3) 24
+(4) 48
+56. Rakesh invested an amount of
+Rs. 8000 in a fixed deposit
+scheme for 2 years at compound
+interest at the rate of 5 p.c.p.a.
+How much amount will he get
+on maturity?
+(1) Rs. 8,620
+(2). Rs. 8,840
+(3) Rs. 8,800
+(4) None of these
+57. A and B started a partnership
+business investing the same
+amount in the ratio 3: 5. C
+joined them after 6 months
+with an amount equal to that
+of B. Then, the profit at the
+end of one year should be dis-
+tributed in what proportion
+among A, B and C?
+(1) 6:10:5
+(2) 3:5:5
+•
+(3) 3:5:2
+(4) Data inadequate
+58. If a=3, b=2 then, (a - b) (a² +
+ab + b²) = ?
+(1) 10
+(3) 19
+(2) 15
+(4) 12
+x² - y²
+59. If x=98.5, y = 1.5,
+x-y
+?
+(1) 97
+(2) 100
+(3) 2.25
+(4) Cannot be determined
+60. Which is the greatest among,
+2/100, 3/12 and √3 ?
+(1)√3
+(2) 6/100
+(3) 3/12
+(4) Cannot be determined
+61. If 5 cos 0 = 4; sin 0= ?
+4
+(1)
+(2)
+11
+54
+154
+(3)
+(4)
+35
+3
+•
+62. The L.C.M. of (x² - y²) and (2x
++ 2y) is
+(1) (x + y) (2) (x - y)
+(3) (2x-2y)
+(4) 2 (x² - y²)
+63. The inequality 2x² +9x+4 <0·
+is satisfied for which of the
+following values of "x"?
+-
+(1) −4 < x < −
+2
+<< 1/1/1
+(2)
+1/1₂5
+<x< 4
+2
+(3) 1<x<2
+(4) -2<x< 1
+K5605/11
+
+SOLVED PAPER: 01
+64. P can complete a work in 12
+days working 8 hours a day, Q
+can complte the same work in
+8 days working 10 hours a day.
+If P and work together work-
+ing 8 hours a day, in how many
+days can they complete the
+work?
+5
+6
+(1) 6
+11
+(2) 6,11]
+6
+5
+(3) 5
+(4)511
+11
+65. In a pair of fractions, fraction
+"A" is twice the fraction "B"
+and the product of two frac-
+2
+tions is
+What is the val-
+25
+ue of fraction "A"?
+(1)
+15
+(2)
+122
+25
+5
+1
+(3)
+25
+(4) Data inadequate
+66. A box contains 4 black balls,
+3 red balls and 5 green balls, 2
+balls are drawn from the box
+at random. What is the prob-
+ability that both the balls are
+of the same colour?
+47
+(1)
+769
+(2)
+66
+6
+19
+2
+(3)
+(4)
+144
+66
+11
+67. The length of a rectnagle is 20%
+more than its breadth. What
+will be the ratio of the area of
+this rectangle to the area of a
+square whose side is equal to
+the breadth of the rectangle?
+(1) 5:6 (2) 3:4
+(3) 2:5 (4) 6:5
+68. In a two digit number, the dig-
+it in the unit's place is four
+times the digit in the ten's
+place and sum of the digits is
+equal to 10. What is the num-
+ber?
+(1) 14
+(2) 41
+(3) 82
+(4) 28
+SOLVED PAPER : 01
+6
+69. Find the HCF of
+5
+45
+25
+'
+15'5
+6
+(1)
+2
+(2)
+15
+15
+12/1
+545
+(3)
+(4)
+15
+5
+70. The market value of a Rs. 100
+share is Rs. 89.5. Brokerage is
+0.5%. Rate of dividend is 15%.
+If a person invests Rs. 36000
+in this share, how much divi-
+dend he gets in that year?
+(1) Rs. 60 (2) Rs. 600
+(3) Rs. 5000 (4) Rs. 6000
+71. What is the difference between
+compound interest and sim-
+ple interest for 2 years at 10%
+for Rs. 5000?
+(1) Rs. 10
+(2) Rs. 20
+(3) Rs. 50
+(4) Rs. 100
+72. What sum of money will
+amount to Rs. 9,261 in 3 years
+at 5% per annum compound
+interest?
+(1) Rs. 8000 (2) Rs. 8,500
+(3) Rs. 8,200 (4) Rs. 7,500
+73. Without using trigonometric
+tables evaluate the following.
+sec17° tan 68°
++
++ cos²44°
+cosec 73° cot 22°
++ cos²46°*
+(1) 1
+(2) 0
+(3) 4
+(4) 3
+74. Two chords of length 12 cm and
+16 cm respectively are drawn
+on either side of the centre of
+circle of radius 10 cm. If these
+chords are parallel to each oth-
+er. Find the perpendicular dis-
+tance between these two
+chords.
+(1) 2 cm
+(2) 12 cm
+(3) 14 cm (4) 10 cm
+75. PA and PB are the two tan-
+2
+gents drawn from an external
+point of the cirlce with centre
+O. If ABPA, then
+ZAOB = ?
+(1) 120°
+(2) 110°
+(4) 100°
+(3) 130°
+'
+76. Find the mode of 7, 9, 8, 7, 7,
+6, 8, 10, 7.
+(1) 6
+(2) 7
+(3) 8
+(4) 9
+77. From a solid cylinder of height
+36 cmn and radius 14 cm, a con-
+ical cavity of radius 7 cm and
+height 24 cm is drilled out. Find
+the volume of the remaining
+solid.
+(1) 10944 cm³ (2) 2194 cm³
+(3) 20944 cm³ (4) 20994 cm³
+78. If "C3 = 120, ſind n.
+(1) 8
+(2) 9
+(3) 10
+(4) 6
+79. How many diagonals can be
+drawn in a polygon with 9
+sides?
+(1) 27
+(2) 28
+(3) 26
+(4) 25
+80. Find each interior angle of a
+regular octagon.
+(1) 100° (2) 45°
+(3) 120°
+(4) 135°
+81. If 5x+6y: 8x+ 5y = 8:9,
+find x: y.
+(1) 10:13
+(3) 12:17
+(2) 14:19
+(4) 13:15
+82. Find the sum of the first 25
+odd numbers.
+(1) 125
+(2) 225
+(3) 400
+(4) 625
+83. A sum of money is invested at
+compound interest payable
+annually. The amounts of in-
+terest in two successive years
+are Rs. 225 and Rs. 240. Find
+the rate of interest.
+(1) 61 %
+(2) 6-%
+6-1-1-1
+4
+2
+(3) 6-%63%
+63
+(4) Data inadequate
+84. The arithmetic mean and har-
+monic mean between two num-
+bers are 144 and | respective-
+ly. Find the geometric mean
+between those two numbers.
+(1) 4
+(2)5
+(3) 6
+(4) 7
+K5605/12
+SOLVED PAPER : 01
+85. One of the boys weighing 50
+kg leaves the class and anoth-
+er boy joins increasing the av-
+erage weight of the class of 50
+1
+boys by
+kg. What is the
+10
+weight of the new boy?
+(1) 45 kg
+(2) 50 kg
+(3) 55 kg
+(4) 60 kg
+3
+1
+133 13 10
+of
+52
+86.
+31/193
+of
+3 1
++
+5 2
+1
+(1)
+(2)
+12
+11
+12
+15
+(3)
+9
+323
+(4) ₁1/₁1H
+87. A merchant marks his ware
+40% more than the cost price
+and allows 20% discount.
+What is his profit percent?
+(1) 18%
+(2) 20%
+(3) 16%
+(4) 12%
+88. The ratio of the diameter of two
+silver discs is 4: 9. Find the
+ratio of their area.
+(1) 2:3
+(2) 16:81
+(3) 9:4
+(4) Data inadequate
+89. Numbers which lie between
+1000 and 5000 and are divisi-
+ble by 225 are
+(1) 16
+(2) 17
+(3) 18
+(4) 19
+90. A crew can row 12 km course
+in still water in 60 minutes
+and in 48 minutes along with
+the wind. How long will the
+crew take to row against the
+wind the same course?
+(1) 70 minutes
+(2) 75 minutes
+(3) 80 minutes
+(4) 85 minutes
+91. 100 kg of ration is sufficient
+for 18 students for 15 days.
+Find for how many students
+will 70 kg of ration be suffi-
+cient for 25 days.
+SOLVED PAPER : 01
+(1) 7
+(2) 8
+(3) 9
+(4) 11
+92. IfA: B=8:9 and B:C= 15:16,
+find A : C.
+(1) 6:5 (2)5:6
+(3) 9:15 (4) 8:15
+1
+1
+93. If x+ = 51² +
+x
+=?
+(1) 27
+(2) 25
+(3) 23
+(4) cannot be found
+a-b
+-c
+-1.9
+4.0
+94.
+31000 (
+= ?
+-b
+...
++0
+-+-a
+(1) 0
+(2) ra+b
+(3)+c
+(4) 1
+95. Find the greatest number
+which when divides 590, 908
+and 1014 leaves the same re-
+mainder each time.
+(1) 96
+(2) 98
+(3) 100
+(4) 106
+96. Four bells are ringing at inter-
+vals of 12, 16, 24 and 36 min-
+utes. They are ringing simul-
+taneously at 12:00 noon. Find
+when will they again ring to-
+gether?
+(1) 1.10 P.M. (2) 2.24 P.M.
+(3) 2.14 P.M. (4) 1.24 P.M.
+97. The area of a circle is 154 cm².
+Find its perimeter.
+(1) 36 cm (2) 42 cm
+(3) 44 cm (4) 28 cm
+98. The sum of the first ‘n' natu-
+ral numbers is 210. Find 'n'.
+(1) 20
+(2) 21
+(3) 22
+(4) 10
+99. Naveen, starting from A walks
+1 km to the North and from
+there 3 km to the West and
+from there 3 km to the North
+and reaches B. Find the short-
+est distance from A to B.
+(1) 4 km (2) 5 km
+(3) 5.5 km
+(4) cannot be determined
+100. The present ages of Jaya and
+Jagan are in the ratio 8: 7.
+Three years back their ages
+were in the ratio 7: 6. Three
+years from now what ratio will
+they have in their ages?
+(1) 8:6
+(2) 8:9
+(3) 9:8
+(4) Cannot be determined
+GENERAL AWARENESS
+101. Delhi C.M Arind Kejrival takes
+to atreets demanding control
+over police sings on February
+14, 2014 over Delhi January
+Lok Pal Bill after
+days.
+in office.
+(1) 45 days
+(2) 42 days
+(3) 47 days
+(4) 49 days
+102. Kajrlat's A. A party tought
+Delhi lengistive Assembly elec-
+tions with the symbol
+-
+(1) Umbrella
+(2) Lantern
+(3) Broom
+(4) Elephant
+103. Who is the Lt. Governor of NCT
+Delhi?
+(1) Naseer Atimad
+(2) Nadir Jung
+(3) Nazral Jung
+(4) Najeeb Jung
+t
+104. In which schedule of Consti-
+tution of India, names of the
+Union Territories are listed?
+(1) First schedule
+(2) Third schedule
+(3) Seventh schedule
+1:
+(4) Fifth schedule
+105. Which are the neighbouring
+states of Delhi?
+(1) Punjab, Haryana
+(2) Haryana,
+Himachal Pradesh
+(3) Haryana, Uttarakhand
+(4) Haryana, Uttar Pradesh
+106. What type of legislature does
+Delhi have?
+(1) Unicameral
+(2) Bicameral
+(3) Both unicameral and bi-
+cameral
+(4) Neither unicameral nor
+bicameral
+107. What is the name of the ma-
+jor river which flows through
+Delhi?
+K5605/13
+SOLVED PAPER : 01
+(1) Brahmaputra
+(2) Damodar
+(3) Yamuna
+(4) All of the above
+108. How many seats Delhi Assem-
+bly has?
+(1) 65
+(2) 70
+(3) 75
+(4) 6
+109. Who commissioned the Iron
+Pillar at Qutub Minar during
+the rule of the Gupta dynasty
+(320-540)?
+(1) Samudra Gupta
+(2) Chandra Gupta
+(3) Kumara Gupta
+(4) All these
+110. New Delhi was built by the
+British in the South-West of
+Delhi and declared capital on
+(1) 12-12-1911
+(2) 12-12-1921
+(3) 12-12-1901
+(4) 12-12-1931
+111. Delhi was redefined as
+(1) National Central Territory
+(2) National Capital Territory
+(3) Natural Capital Territory
+(4) Neutral Central Territory
+112. How many Nationalised Banks
+are ther in India?
+(1) 19
+(2) 21
+(3) 20
+(4) 18
+113. As declared, how many Distin-
+cis are there in NCT Delhi?
+(1) 10
+(2) 11
+(3) 9
+(4) 8
+114. Which of the following is the
+prominent Air Port of NCT Del-
+hi?
+(1) Mahatma Gandhi Interna-
+tional Airpot
+(2) Sanjay Gandhi Interna-
+tional Airport
+(3) Rajiv Gandhi Intermation-
+al Airport
+(4) Indira Gandhi Interma-
+tional Airport
+115. What is the area of NCT Del-
+hi?
+(1) 1483 sq. km.
+(2) 1583 sq. km.
+SOLVED PAPER : 01
+(3) 1383 sq. km.
+1
+(4) 1683 sq. km.
+'116. Delhi has the sex-ratio
+(1) 856 (2) 876
+(3) 866
+(4) 886
+117. Which of the following is not
+a prominent industry of NCT
+of Delhi?
+(1) Electronics
+(2) Bicycles
+(3) Footwear (Leather goods)
+(4) Railway wagons and
+coaches
+118. India was officially certified
+on May 27, 2014 by the
+WHO.
+(1) AIDS free
+(2) Malaria free
+(3) TB free
+(4) Polio free
+119. The Narendra Modi govern-
+ment, on 1 January 2015, re-
+placed the 65 year old Planning
+Commission with a new body
+called NITI Aayog. NITI stands
+for
+(1) National Institute for
+Transforming India
+(2) National Institute for
+Transformation of India
+(3) National Institution for
+Transforming India
+(4) National Institution for
+Transformation of India
+120. Cyclone
+left a trail of
+destruction in the port city of
+Visakhapatnam on October 12,
+2014.
+(1) Gudbud
+(2) Hudhud
+(3) Hudbud
+(4) Gudhud
+121. An eight-time BJP MP
+was elected as the Speaker of
+16th Lok Sabha on June 6,
+2014.
+(1) Suneetha Mahajan
+(2) Supreeta Mahajan
+(3) Sunanda Mahajan
+(4) Sumitra Mahajan
+122. Which Russian Nable laureate
+coined the term "Conditioned
+Reflex?
+(1) John McAdam
+(2) Sandro Botticelli
+(3) Pavlou
+'
+(4) Valdmir Putin
+123. From the top of whihc moun-
+tain did Hanuman leap across
+the ocean to Lanka?
+(1) Mount Abu
+(2) Mount Mahendra
+(3) Mount Kailas
+(4) Mount Shailesh
+124. At which historical site, near,
+Delhi, were the Indian Sepoys
+defeated on June 8, 1857?
+(1) Badi ki Sarai
+(2) Allahabad
+(3) Alambagh
+(4) Khas Bazaar
+125. Along with Atal Bihari Vajpay-
+ee, who has been awarded
+Gharat Ratna?
+(1) Vallabhbhal Patel
+(2) Subhaschandra Bhose
+(3) Lata Mangeshkar
+(4) Pt. Madan Mohan Malaviya
+126. Who headed the 14th Finance
+Commission which submitted
+its report to the President of
+India on December 15, 2014?
+(1) Ranga Rajan
+(2) Subha Rao
+(3) A.M. Jha
+(4) Y.V. Reddy
+127. Who created a new world record
+in ODIS, slamming 264 runs
+in the fourth One Day Inter-
+national played at Eden Gar-
+den, Kolkata, on 13 November
+2014?
+(1) Virender Sehwag
+(2) Mahendra Singh Dhoni
+(3) Rohit Sharma
+(4) M. Aggarwal
+128. Who has been appointed as
+the Vice-Chairman of the new-
+ly created NITI Aayog?
+(1) Mr. Vivek Hallegere Moorty
+(2) Mr. Arvind anagariya
+(3) Mr. Nitin Gadkari
+(4) Mr. Bibek Debroy
+K5605/14
+SOLVED PAPER : 01
+129. tall monolith statue of
+Lord Bahubali was erected
+atop Bahubali Netta at Karka-
+la in the year 1432.
+(1) 42 feet
+(2) 40 feet
+(3) 45 feet
+(4) 39 feet
+130. V.R. Krishna Alyer, who passed
+away on December 4, 2014 was
+a/an
+(1) Bollywood actor
+(2) Sitar Player
+(3) Former Vice President of
+India
+(4) Eminent Jurist
+131. The first hour of each sitting
+of the Parliament is called
+(1) Bill Presentation Hour
+(2) Zero Hour
+(3) Question Hour
+(4) Opposition Hour
+132. Who was honoured with the
+Yash Chopra Memorial Award
+on December 23, 2014?
+(1) Lata Mangeshkar
+(2) Salman Khan
+(3) Amir Khan
+(4) Amitab Bachchan
+133. Who is the present Chairman
+of the Indian Space Research
+Organisation (ISRO)?
+(1) K. Balakrishnan
+(2) K. Radhakrishnan
+(3) K. Muddukrishnan
+(4) Post is vacant
+134. Which SAARC Summit meet
+was held in Nepal on Novem-
+ber 27, 2014?
+(1) 18th
+(2) 19th
+(4) 20th
+(3) 16th
+135. In the 64th edition of the Miss
+world pageant held at London
+on December 14, 204. Ms.
+Rolene Strauss was crowned
+Miss World 2014. Which coun-
+try she comes from?
+(1) Philippines
+(2) U.K.
+(3) Yugoslovia
+(4) South Africa
+SOLVED PAPER : 01
+145
+136. Sun temple is located in
+(1) Bhopal
+(2) Madurai
+(3) Tiruchirapalli
+(4) Konark
+140
+137. Okha port is located in
+(1) Goa
+(2) Karnataka
+(3) Baroda
+14
+(4) Tanjore
+138. Boiling Point of water is
+(1) 100°C
+(2) 80°C
+(3) 1000°C
+(4) 78.4°C
+139. Name the instrument for de-
+termin the amount of moisture
+14
+in the air
+(1) Spectrometer
+(2) Hydrophone
+(3) Telescope
+(4) Hygrometer
+140. What is ‘Mirage'
+(1) It shows vertical lines only
+(2) It is longsightedness
+(3) It is shortsightedness
+(4) It is an optical illusion
+141. What is the space between two
+lines of Borad Gauge?
+14
+(1) 2.323 metres
+(2) 2.000 metres
+15
+(3) 1.50 metres
+(4) 1.676 metres
+142. What is the difference between
+Indian Standard Time and
+Greenwich Mean Time?
+(1) 3 hours
+(2) 4 hours
+(3) 5.30 hours
+(3) 6 hours
+143. When was all India Radio giv-
+en the name of 'Akashavani"?
+(1) 1952 (2) 1947
+(3) 1970 (4) 1957
+144. How many spokes are found in
+the 'Chakra' of the Indian Na-
+tional Flag?
+(1) 36 spokes
+(2) 24 spokes
+(3) 20 spokes
+(4) 30 spokes
+5. Give the year of crucifixion of
+Jesus Chirst?
+(1) 1 A.D
+(2) 33 A.D
+(3) 101 A.D
+(4) 133 A.D
+6. Who bult the Red-Fort in Del-
+hi?
+(1) Noor Jahan
+(2) Shan Jahan
+(3) Akabar
+(4) Jahangir
+7. The author of the book, "Ad-
+ventures of Sherlock Holmes"
+is
+(1) Arthur Conan Doyle
+(2) Charles Dickens
+(3) Sherlock Holmes
+(4) Oliver Goldsmith
+18. The place on the earth where
+the length of the day and the
+length of the night remain
+equal throughout the year is
+at the
+(1) Tropic of Cancer
+(2) Equator
+(3) Poles
+(4) Tropic of Capricorn
+19. East India company was estab-
+lished in
+(1) 1605 A.D.
+(2) 1857 A.D.
+(3) 1600 A.D.
+(4) 1575 A.D.
+50. Photosynthesis is the primary
+function of
+(1) Leat
+(2) Fruit
+(3) Rool
+(4) Stem
+1
+KIRAN INSTITUTE OF
+CAREER EXCELLENCE
+Logical and Analytical
+REASONING
+VERBAL & NON VERBAL
+BILINGUAL
+FOR ALL COMPETITIVE EXAMS
+by
+ABHISHEK SIR
+ABHISHEY SHARMA
+Code-3399 Rs. 495/-
+K5605/15
+SOLVED PAPER : 01
+ENGLISH LANGUAGE
+Directions (151-157): In each
+question, fill in the blank with the
+appropriate alternative.
+151. Either you or he mistak-
+en.
+(1) is
+(2) are
+(3) has
+(4) of
+152. Slow and steady
+the
+race.
+(1) win
+(2) wins
+(3) was
+(4) is
+153. I bought this book
+two
+hundred rupees.
+(1) to
+(2) by
+(3) with
+(4) for
+154. He confirmed my appointment
+the telephone.
+(1) by
+(2) over
+(3) on
+(4) at
+155. The owner of these buildings
+very rich.
+(1) are
+(2) is
+(3) to
+(4) have been
+156. A brave man does not boast
+his great acts.
+(1) for
+(2) off
+(3) with
+(4) of
+157. I have made
+my mind to
+continue my studies.
+(1) with (2) of
+(4) up
+(3) over
+Directions (158-162): In the
+following questions, choose the
+most appropriate word (alternative)
+which can substitude the given ex-
+pression.
+158. One who eats human flesh
+(1) Cannibal
+(2) Vegetarian
+(3) Humanibal
+(4) All of these
+159. A doctor who is specialist in
+the disease of children
+(1) Christian (2) Charlton
+(3) Paediatrician
+(4) All of these
+160. Allowance granted to a lady on
+legal separation from her hus-
+band
+(1) House allowance
+SOLVED PAPER : 01
+(2) Care taking money
+(3) Matrimonical allowance
+(4) Alimony
+161. A person who believes that
+there is no God
+(1) Fanatic (2) Priest
+(3) Idolator (4) Atheist
+162. A person who looks to the
+bright side of things
+(1) Rightist (2) Leftist
+(3) Pessimist (4) Optimist
+Directions (163-167): Against
+each keyword are given four suggest-
+ed meanings. Choose the word or
+phrase which is most nearly the
+same to the key word.
+163. Acquitted
+(1) Sentenced
+(2) Acquired
+(3) Summoned
+(4) Freed
+164. Jeopardy
+(1) Security (2) Danger
+(3) Pacific (4) Jealous
+165. Dilligent
+(1) Progressive
+(2) Inventive
+(3) Hardworking
+(4) Simple
+166. Fragile
+(1) Delicate (2) Modest
+(3) Cheap
+(4) Unreliable
+167. Ignominy
+(1) Defeat (2) Victory
+(3) Dishonour (4) Misery
+Directions (168-172): Against
+each key word are given four suggest-
+ed meanings. Choose the word or
+phrase which is opposite in meaning
+to the key word.
+168. Perverse
+(1) Wicked (2) Agreeable
+(3) Disobedient
+(4) Petulant
+169. Peevish
+(1) Amiable (2) Snappish
+(3) Unpleasant
+(4) Petulant
+170. Default
+(1) Lapse
+(2) Forfeit
+(3) Defect
+(4) Appearance
+
+171. Offensive
+(1) Transgression
+(2) Misdeed
+(3) Defensive
+(4) Aggressive
+172. Adversity
+(1) Misfortune
+(2) Prosperity
+(3) Distress
+(4) Misery
+Directions (173-177): In these
+questions, every sentence is divided
+into four group of words. These
+groups are marked as (1), (2), (3) and
+(4). Find which group of words con-
+tains error.
+173. Four years (1)/ have passed
+(2) since my grandfather (3)/
+has died. (4)
+174. The only facility (1)/ that can
+be (2)/ provide to (3)/ is this.
+(4)
+175. Raju is (1)/ much more (2)/
+senior than (3)/ me. (4)
+176. He fixed a metal ladder (1)/ for
+the wall below his window (2)/
+so as to be able to (3)/ escape
+if there was a fire. (4)
+177. I offered him part-time work
+(1)/ but he turned it over (2)/
+saying that he would (3)/rath-
+er wait for a full-time job. (4)
+Directions (178-182): Read
+the passage given below and answer
+these questions based on the pas-
+sage.
+It is said that once three old
+men set out on a journey together.
+One of them was bald the second
+was a philosopher and the third was
+a barber. At night fall they decided
+that each one of them should sit
+for watch turn by turn.
+The barber was to keep watch
+first of all, the philosopher after that
+and the baldman last of all. So, the
+Philosopher and the baldman went
+to sleep and the barber was on
+watch.
+For sometime he kept awake but
+in the end, he felt tired of it and he
+thought of some diversion as oth-
+erwise it was difficult for him to pass
+time. Then he tookout the razor
+from his box and shaved the head
+K5605/16
+SOLVED PAPER : 01
+of the philosopher and himself went
+to sleep. When the philosopher got
+up
+and felt his head all over, he was
+startled and said in surprise, "It was
+my turn but this wretched fellow
+has awakened baldman."
+178. Why did the philosopher get
+up?
+(1) He realised that his head
+was being shaved off
+(2) It was his turn to keep
+watch
+(3) He was awakened by the
+barber
+(4) He had a bad dream
+179. Why did the barber shave off
+the head of the philosopher?
+(1) He was jealous of him
+(2) He wanted the philosopher
+to keep watch
+(3) He was feeling drowsy
+(4) He wanted some amusement
+180. Who went to sleep first of all?
+(1) The barber and the baldman
+(2) Philosopher, barber and
+baldman
+(3) The baldman and the phi-.
+losopher
+(4) Barber, philosopher and
+baldman
+181. Which of the following is the
+correct sequence decided upon
+by the three to keep watch turn
+by turn?
+(1) Barber, baldman and phi-
+losopher
+(2) Philosopher, barber and
+baldman
+(3) Baldman, philosopher and
+barber
+(4) Barber, philosopher and
+baldman
+182. Which of the following state-
+ments is not true in the con-
+text of the passage?
+(1) All the three men decided
+to keep watch one by one
+(2) The barber woke up the
+baldman
+(3) The head of the philosopher
+was shaved off
+(4) The philosopher was star-
+tled on feeling his head all
+over
+SOLVED PAPER : 01
+183. Superlative form of little is
+(1) Less
+(2) Lesser
+(3) Least
+(4) All the these
+184. Past participle of the verb
+"slay" is
+(1) Slayed
+(2) Slaid
+(3) Slew
+(4) Slain
+185. They had laughed
+The tense of the verb in the
+above sentence is
+(1) Past
+(2) Perfect
+(3) Continuous
+(4) Past perfect
+Directions (186-190): Rear-
+range the following six sentences (A),
+(B), (C), (D), (E) and (F) in the proper
+sequence to form a meaningful para-
+graph, then answer the questions
+given below them.
+(A) With all this experimentation
+he incurred an expenditure of
+over a million dollars before
+success smiled on him.
+(B) Edison invented the long last-
+ing electric light bulb.
+(C) To find a fibre to burn inside a
+bulb he experimented with
+over two thousand items.
+(D) We thus owe the miracle of
+light as much to his persever-
+ance as to his genius.
+(E) However he did not invent it
+overnight.
+(F) His friends too travelled all over
+the world from South America
+to India in search of a suitable
+fibre.
+186. Which of the following should
+be the FIRST sentence after
+rearrangement?
+(1) A
+(2) B
+(3) C
+(4) D
+187. Which of the following should
+be the SECOND sentence af-
+ter rearrangement?
+(1) B
+(2) C
+(3) D
+(4) E
+188. Which of the following should
+be the THIRD sentence after
+rearrangement?
+(1) A
+(2) B
+(3) C
+(4) D
+189. Which of the following should
+be the FOURTH sentence af-
+ter rearrangement?
+(1) B
+(1) B
+(2) C
+(3) D
+(4) F
+190. Which of the following should
+be the SIXTH (LAST) sentence
+after rearrangement?
+(2) C
+(3) D
+(4) E
+Directions (191-195): The er-
+ror, if any, will be in one part (1),
+(2), (3), (4) of the senetence. The
+number of that part is the answer.
+191. Senior citizens prefer (1)/
+banks which (2)/ branches are
+located (3)/ near their homes.
+(4)
+192. We shall be calling a meeting
+(1)/next week to assess (2)/ the
+causes of frequently (3)/ delays
+in infrastructure projects. (4).
+193. One of the important lesson
+(1)/ he taught me was to save
+(2)/ at least thirty percent (3)/
+of my gross income. (4)
+194. Most of the tribals (1)/ in the
+region (2)/ are depended on the
+forest (3)/ to earn their liveli-
+hoods. (4)
+195. In order for (1)/ the scheme to
+be (2)/ successful we require
+as (3)/ much as twenty inves-
+tors. (4)
+196. Plural of 'Phenomenon' is
+(1) Phenomenons
+(2) Phenomena
+(3) Phenomenas
+(4) Phenomenans
+197. Feminine gender of 'horse' is
+(1) Horsen (2) Horses
+(3) Mare
+(4) Horse
+198. The pleader argued intelligent-
+ly.
+Name the part of speech of the
+bold word in the above sen-
+tence.
+(1) Adjective (2) Noun
+(3) Verb
+(4) Adverb
+199. What kind of noun is. 'FAMI-
+LY'?
+(1) Common noun
+(2) Collective noun
+(3) Proper noun
+(4) Material noun
+200. "Who is he?" What kind of
+sentence is this?
+(1) Imperative sentence
+(2) Exclamatory sentence
+(3) Interrogative sentence
+(4) Assertive sentence
+K5605/17
+SOLVED PAPER : 01
+ANSWERS
+1. (3) 2. (4) 3. (2) 4. (1)
+5. (4)
+6. (2) 7. (3) 8. (4)
+9. (2) 10. (4) 11. (1) 12. (4)
+13. (4) 14. (3)
+15. (4) 16. (3)
+17.(2) 18. (4) 19. (2) 20. (4)
+21. (4) 22. (2) 23. (2) 24. (2)
+25. (4) 26. (4) 27. (3) 28.(2)
+29. (2) 30. (1) 31. (2) 32. (3)
+33. (1) 34. (4) 35. (4) 36. (2)
+37. (2) 38. (4) 39. (3) 40. (1)
+41. (4) 42. (1) 43. (1) 44. (3)
+45. (2) 46. (4) 47.(1) 48. (2)
+49. (1) 50. (4) 51. (1) 52. (2)
+53. (4) 54. (2) 55. (4)
+56. (4)
+57. (1) 58. (3) 59. (2). 60. (3)
+61. (4) 62. (4) 63. (1) 64. (4)
+65. (2) 66. (3) 67.(4) 68. (4)
+69. (2) 70. (4). 71. (3) 72. (1)
+73. (4) 74. (3) 75. (1) 76. (2)
+77. (3) 78. (3) 79. (1) 80. (4)
+81. (2) 82. (4) 83. (3) 84. (1)
+85. (3) 86. (4) 87. (4) 88. (2)
+89. (3) 90. (3) 91. (1) 92. (2)
+93. (3) 94. (4) 95. (4) 96. (2)
+97. (3) 98. (1) 99. (2) 100. (3)
+101. (4) 102. (3) |103. (4) 104. (1)
+105. (4) 106. (1) 107. (3) 108. (2)
+109. (2) 110. (1) 111. (2) 112. (1)
+113. (2) 114. (4) 115. (1) 116. (3)
+117. (4) 118. (4) 119. (3) 120. (2)
+121. (4) 122. (3) 123. (2) 124. (1)
+125. (4) 126. (4) 127. (3) 128. (2)
+129. (1) 130. (4) 131. (3) 132. (4)
+133. (*) 134. (1) 135. (4) 136. (4)
+137. (*) 138. (1) 139. (4) 140. (4)
+141. (4) 142. (3) 143. (4) 144. (2)
+145. (2) 146. (2) 147. (1) 148. (2)
+149. (3) 150. (1) 151. (1) 152. (2)
+153. (4) 154. (2) 155. (2) 156. (4)
+157. (4) 158. (1) 159. (3) 160. (4)
+161. (4) 162. (4) 163. (4) 164. (2)
+165. (3) 166. (1) 167. (3) 168. (2)
+169. (1) 170. (4) 171. (3) 172. (2)
+173. (4) 174. (3) 175. (3) 176. (2)
+177. (2) 178. (3) 179. (4) 180. (3)
+181. (4) 182. (2) 183. (3) 184. (4)
+185. (4) 186. (2) 187. (4) 188. (3)
+189. (4) 190. (3) 191. (2) 192. (3)
+193. (1) 194. (3) 195. (4) 196. (2)
+197. (3) 198. (4) 199. (2) 200. (3)

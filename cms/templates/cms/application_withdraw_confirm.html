@@ -1,0 +1,15 @@
+{% extends "cms/base.html" %}
+{% block title %}Withdraw Application{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>Withdraw Application</h1>
+    <p>Are you sure you want to withdraw this application?</p>
+
+    <form method="post">
+        {% csrf_token %}
+        <button class="btn btn-danger" type="submit">Yes, Withdraw</button>
+        <a class="btn btn-secondary" href="{% url 'cms:application_detail' app.pk %}">Cancel</a>
+    </form>
+</div>
+{% endblock %}

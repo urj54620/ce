@@ -1,0 +1,189 @@
+{% extends "pyq/pyq-base.html" %}
+
+{% block title %}PYQ Dashboard{% endblock %}
+
+{% block content %}
+
+<div class="space-y-8">
+
+<!-- HEADER -->
+
+<div class="flex items-center justify-between">
+
+<h1 class="text-2xl font-bold text-slate-800">
+PYQ Paper Manager
+</h1>
+
+<div class="flex gap-3">
+
+<a href="{% url 'pyq:pyp_upload' %}"
+class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-xl text-sm font-medium">
+
+Upload PYQ
+
+</a>
+
+<a href="{% url 'pyq:mock_upload' %}"
+class="bg-slate-700 hover:bg-slate-800 text-white px-4 py-2 rounded-xl text-sm font-medium">
+
+Upload Mock
+
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- SUMMARY CARDS -->
+
+<div class="grid grid-cols-4 gap-4">
+
+<div class="bg-white p-4 rounded-xl shadow-sm border">
+<p class="text-xs text-slate-500">Total Papers</p>
+<p class="text-xl font-semibold">{{ papers|length }}</p>
+</div>
+
+<div class="bg-white p-4 rounded-xl shadow-sm border">
+<p class="text-xs text-slate-500">Parsing</p>
+<p class="text-xl font-semibold text-amber-600">
+{{ papers|dictsort:"status"|length }}
+</p>
+</div>
+
+<div class="bg-white p-4 rounded-xl shadow-sm border">
+<p class="text-xs text-slate-500">Approved</p>
+<p class="text-xl font-semibold text-green-600">
+—
+</p>
+</div>
+
+<div class="bg-white p-4 rounded-xl shadow-sm border">
+<p class="text-xs text-slate-500">Published</p>
+<p class="text-xl font-semibold text-indigo-600">
+—
+</p>
+</div>
+
+</div>
+
+
+
+<!-- PAPER TABLE -->
+
+<div class="bg-white rounded-2xl shadow-sm border overflow-hidden">
+
+<div class="px-5 py-4 border-b font-semibold text-slate-700">
+Recent Papers
+</div>
+
+
+<table class="w-full text-sm">
+
+<thead class="bg-slate-50 text-slate-600">
+
+<tr>
+
+<th class="px-4 py-3 text-left">ID</th>
+<th class="px-4 py-3 text-left">Type</th>
+<th class="px-4 py-3 text-left">Paper</th>
+<th class="px-4 py-3 text-left">Status</th>
+<th class="px-4 py-3 text-left">Created</th>
+
+</tr>
+
+</thead>
+
+
+<tbody>
+
+{% for paper in papers %}
+
+<tr class="border-t hover:bg-slate-50">
+
+<td class="px-4 py-3">
+{{ paper.id }}
+</td>
+
+<td class="px-4 py-3">
+<span class="text-xs px-2 py-1 rounded bg-slate-100">
+{{ paper.source_type }}
+</span>
+</td>
+
+<td class="px-4 py-3">
+
+{% if paper.source_type == "PYQ" %}
+
+{{ paper.exam }} • {{ paper.paper }} • {{ paper.year }}
+
+{% else %}
+
+{{ paper.institute }} • {{ paper.test_code }}
+
+{% endif %}
+
+</td>
+
+
+<td class="px-4 py-3">
+
+{% if paper.status == "uploaded" %}
+<span class="text-xs bg-slate-100 px-2 py-1 rounded">
+Uploaded
+</span>
+{% elif paper.status == "parsing" %}
+<span class="text-xs bg-amber-100 text-amber-700 px-2 py-1 rounded">
+Parsing
+</span>
+{% elif paper.status == "parsed" %}
+<span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded">
+Parsed
+</span>
+{% elif paper.status == "review" %}
+<span class="text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded">
+Review
+</span>
+{% elif paper.status == "approved" %}
+<span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded">
+Approved
+</span>
+{% elif paper.status == "published" %}
+<span class="text-xs bg-indigo-100 text-indigo-700 px-2 py-1 rounded">
+Published
+</span>
+{% else %}
+<span class="text-xs bg-red-100 text-red-700 px-2 py-1 rounded">
+Failed
+</span>
+{% endif %}
+
+</td>
+
+
+<td class="px-4 py-3 text-slate-500">
+{{ paper.created_at|date:"d M Y H:i" }}
+</td>
+
+</tr>
+
+{% empty %}
+
+<tr>
+<td colspan="5" class="text-center py-8 text-slate-500">
+No papers uploaded yet.
+</td>
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+{% endblock %}

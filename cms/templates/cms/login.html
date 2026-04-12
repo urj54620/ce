@@ -1,0 +1,25 @@
+{% extends "cms/base.html" %}
+{% block title %}Login{% endblock %}
+
+{% block content %}
+<div class="card" style="max-width: 520px; margin: 40px auto;">
+    <h1>Login</h1>
+    <p class="muted">Login to access your CMS area.</p>
+
+    <form method="post">
+        {% csrf_token %}
+
+        <div>
+            <label for="id_username">Username</label>
+            <input type="text" name="username" id="id_username" required>
+        </div>
+
+        <div>
+            <label for="id_password">Password</label>
+            <input type="password" name="password" id="id_password" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Login</button>
+    </form>
+</div>
+{% endblock %}

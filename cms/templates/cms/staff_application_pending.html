@@ -1,0 +1,33 @@
+{% extends "cms/base.html" %}
+{% block title %}Pending Applications{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>Pending Applications</h1>
+    <p class="muted">Applications currently awaiting review.</p>
+</div>
+
+<div class="card">
+    {% if applications %}
+        {% for app in applications %}
+            <div style="padding: 14px 0; border-bottom: 1px solid #eee;">
+                <h3 style="margin: 0 0 6px 0;">
+                    <a href="{% url 'cms:staff_application_detail' app.pk %}">
+                        {{ app.full_name }}
+                    </a>
+                </h3>
+                <p><strong>Requested Role:</strong> {{ app.requested_role.name }}</p>
+                <p><strong>User:</strong> {{ app.user.username }}</p>
+                <p><strong>Submitted At:</strong> {{ app.submitted_at|default:app.created_at }}</p>
+                <p>
+                    <a class="btn btn-secondary" href="{% url 'cms:staff_application_detail' app.pk %}">
+                        Review
+                    </a>
+                </p>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No pending applications.</p>
+    {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,2455 @@
+SET
+26
+GENERAL INTELLIGENCE
+& REASONING ABILITY-1
+1. Seven boxes M, K, D, W, A, V
+and Z are kept one over the
+other, but not necessarily in
+the same order. Only two box-
+es are kept between W and D.
+Z is kept at the second posi-
+tion from the top. M is kept
+immediately above W. V is
+kept at the second position
+from the bottom. K is kept at
+one of the positions above A.
+D is not the topmost box. How
+many boxes are kept between
+M and V?
+(1) Four (2) Three
+(3) Two (4) One
+2. In a certain code language,
+'A+B' means 'A is the moth-
+er of B',
+'A B' means 'A is the broth-
+er of B'.
+A x B' means 'A is the wife of
+B',
+'A % B' means 'A is the father
+of B',
+'A #B' means 'A is the daugh-
+ter of B'.
+How is R related to G if ‘G - K
+%23LXR % NX F'?
+(1) Sister's husband
+(2) Wife's brother
+(3) Father
+(4) Sister
+3. Read the given statements and
+Conclusions carefully. You
+have to take the given state-
+ments to be true even if they
+seem to be at variance from
+commonly known facts. You
+have to decide which Con-
+clusions(s) logically follows
+from the given statements.
+Statements:
+All rocks are mountains.
+All seas are planets.
+Some planets are mountains.
+SOLVED PAPE
+DSSSB MANAGERI
+Held on: 15.07.2024 (S
+Conclusions
+I. No mountain is sea.
+II. Some rocks are planets.
+(1) Only Conclusion I follows
+(2) Both Conclusions I and II
+follow
+(3) Only Conclusion II follows
+(4) Neither Conclusion I nor
+II follows
+4. C is the wife of G. J is the son
+of G. I is the son of J. U is the
+sister of I.
+How is C related to I?
+(1) Mother's father
+(2) Mother
+(3) Father's mother
+(4) Father's father
+5. A, B, C, D, E, and F live on six
+different floors of the same
+building. The lowermost floor
+in the building is numbered 1,
+the floor above it is numbered
+2 and so on till the topmost
+floor, which is numbered 6.
+D lives on an odd numbered
+floor but not 5. B lives imme-
+diately below D. Only one per-
+son lives between A and C. F
+lives on a floor which is a
+prime number. C does not live
+on any floor below F.
+How many people live between
+A and E?
+(2) 4
+(1) 1
+(3) 3
+(4) 2
+6. Refer to the five three-digit
+numbers and answer the
+question that follows.
+(Left) 372, 746, 854, 189, 627
+(Right)
+(Example: 697 First digit =
+6, second digit = 9 and third
+digit = 7)
+(Note: All operations are to be
+done from left to right.)
+If all the numbers are ar-
+ranged in the ascending order,
+how many numbers will retain
+their position?
+K5605/563
+
+ER
+EXAM
+Shift-I)
+(1) Three
+(2) Two
+(3) Zero
+(4) One
+7. A, B, C, D, L, X and Y are sit-
+ting around a circular table
+facing the centre. Only two
+people are sitting between X
+and B when counted from the
+left of B. L is sitting third to
+the left of C. A is sitting to
+the immediate right of C and
+second to the left of X. Y is
+not an immediate neighbour
+of L. Who is sitting third to
+the right of D?
+(1) X
+(2) C
+(3) Y
+(4) A
+8. This question is based on the
+five, three-digit numbers giv-
+en below.
+=
+(Left) 227 272 315 819 155
+(Right)
+(Example: 697 - First digit
+6, second digit = 9 and third
+digit = 7)
+(Note: All operations are to
+be done from left to right.)
+If all the numbers are ar-
+ranged in ascending order, the
+position(s) of how many num-
+bers will change?
+(1) None
+(2) One
+(3) More than Two
+(4) Two
+9. Based on the English alpha-
+betical order, three of the fol-
+lowing four letter-cluster
+pairs are alike in a certain way
+and thus form a group. Which
+letter-cluster pair DOES NOT
+belong to that group?
+(Note: The odd one out is not
+based on the number of con-
+sonants/vowels or their posi-
+tion in the letter-cluster.)
+(1) BX EV (2) NB - QY
+(3) NP-QN (4) HT - KR
+SOLVED PAPER: 26
+10. Read the given statement(s)
+and Conclusions carefully.
+Assuming that the informa-
+tion given in the statements
+is true, even if it appears to
+be at variance with common-
+ly known facts, decide which
+of the given Conclusions log-
+ically follow(s) from the
+statement(s).
+Statements :
+All ships are planes.
+All planes are horses.
+All horses are carts.
+Conclusions:
+I. All ships are carts.
+II. Some carts are planes.
+(1) Both Conclusions I and II
+follow.
+(2) Neither Conclusion I nor
+II follows.
+(3) Only conclusion I follows.
+(4) Only conclusion II follows.
+11. Seven people, L, M, N, W, X,
+Y and Z are sitting in a row,
+facing north. Only Z sits to
+the left of Y. Only three peo-
+ple sit between Z and N. No
+one sits to the right of L. W
+sits somewhere to the left of
+M, but somewhere to the right
+of X. Who sits to the immedi-
+ate left of W?
+(1) M
+(2) N
+(3) X
+(4) Y
+12. This question is based on the
+following words/letter-clus-
+ters.
+ADD
+BAH
+CWN
+DRY
+If in each of the words, each
+letter is changed to the next
+letter in the English alphabet-
+ical order, how many words
+thus formed will have no vow-
+els?
+(1) Two
+(2) One
+(3) Three
+(4) None
+13. In this question, three state-
+ments are given, followed by
+two Conclusions numbered I
+and II. Assuming the state-
+ments to be true, even if they
+seem to be at variance with
+commonly known facts, decide
+which of the Conclusions log-
+ically follow(s) from the state-
+ments.
+
+Statements :
+No thread is a needle.
+No needle is a scissor.
+All scalpels are scissors.
+Conclusions:
+I. No needle is a scalpel.
+II. Some scalpels are threads.
+(1) Only Conclusion I follows.
+(2) Both Conclusions I and II
+follow.
+(3) Neither Conclusion I nor
+Conclusion II follows.
+(4) Only Conclusion II follows.
+14. Read the given statement and
+Conclusions carefully. Decide
+which of the given Conclu-
+sions is/are true based on the
+statement.
+Statement:
+C≥D E≥M≤N<0
+Conclusions:
+I. C > N
+II. MO
+(1) Neither Conclusion I nor
+II is true
+(2) Only Conclusion I is true
+(3) Both Conclusions I and II
+are true
+(4) Only Conclusion II is true
+15. Seven boxes Z, S, R, D, F, T
+and B are kept one over the
+other, but not necessarily in
+the same order. F is kept ex-
+actly between Z and D. Only
+two boxes are kept between R
+and F. B is kept immediately
+below R. T is kept immediate-
+ly below D. Only two boxes are
+kept above Z. Which box is at
+the second position from the
+top?
+(1) T
+(2) R
+(3) B
+(4) F
+16. A, B, C, D, E and F live on six
+different floors of the same
+building. The lowermost floor
+in the building is numbered
+1, the floor above it is num-
+bered 2 and so on, till the top-
+most floor is numbered 6.
+Only five people live above D.
+E does not live above B. Only
+three people live between F
+and E. A lives below C but
+above B.
+How many people live below
+B?
+K5605/564
+SOLVED PAPER: 26
+(1) Two (2) Three
+(3) One (4) Four
+17. A, B, C, D, E, and F live on six
+different floors of the same
+building. The lowermost floor
+in the building is numbered 1,
+the floor above it is number 2
+and so on till the topmost floor,
+which is numbered 6.
+B lives on an even numbered
+floor but not 2. Only three
+people live between C and D.
+D lives on a prime numbered
+floor. E lives on a floor imme-
+diately above A. B does not live
+on any of the floors above D.
+Who lives on the third floor?
+(1) D
+(2) C
+(3) A
+(4) E
+18. A read a book on Saturday. B
+read the same book one day
+prior to C but three days after
+A. On which day did C read
+the book?
+(1) Thursday
+(2) Sunday
+(3) Tuesday
+(4) Wednesday
+19. This question is based on the
+five, three-digit numbers giv-
+en below.
+(Left) 606 119 797 137 716 (Right)
+(Example: 697 - First digit =
+6, second digit = 9 and third
+digit = 7)
+(Note: All operations to be
+done from left to right.)
+If all the numbers are ar-
+ranged in descending order,
+the position(s) of how many
+numbers will change?
+(1) More than two
+(2) One
+(3) None
+(4) Two
+20. Based on the English alpha-
+betical order, three of the fol-
+lowing four letter-cluster
+pairs are alike in a certain way
+and thus form a group. Which
+letter-cluster pair DOES NOT
+belong to that group?
+(1) PW-LS (2) PT-LP
+(3) HL-DH (4) XE - TB
+
+SOLVED PAPER: 26
+GENERAL INTELLIGENCE
+& REASONING ABILITY-2
+!
+21. Below are given two sets of
+numbers. In each set of num-
+bers, a certain mathematical
+operation on the first number
+results in the second number.
+Similarly, a certain mathe-
+matical operation on the sec-
+ond number results in the
+third number and so on.
+Which of the given options
+follows the same set of math-
+ematical operations as fol-
+lowed in the two sets?
+(Note: Operations should be
+performed on the whole num-
+bers, without breaking down
+the numbers into their con-
+stituent digits. For example,
+13- Operations on 13 such as
+adding/subtracting/multiply-
+ing to 13 can be performed.
+Breaking down 13 into 1 and
+3 and then performing math-
+ematical operations on 1 and
+3 is not allowed.)
+35 42 31-93
+-
+21-28 17-51
+-
+(1) 39-46-25-75
+(2) 43-50-39-117
+(3) 28-35-24-48
+(4) 52-59-38-104
+22. If 'P' stands for 'x', 'Q' stands
+for 'R' stands for - and
+'S' stands for '+' then the re-
+sultant of which of the follow-
+ing will be 133?
+(1) 108 R 15 S 19 P2S (72 R
+8) P 3 R 21
+(2) 108 S 15 R 19 P2S (729
+8) P 3 S 21
+(3) 108 R 15 S 19 P2R (729
+8) S 3 R 21
+(4) 108 S 15 S 19 P2S (72
+8) Q 3 S 21
+23. Select the number from
+among the given options that
+can replace the question mark
+(?) in the following series.
+76 94 123 163 214 276?
+(1) 328
+(2) 373
+(4) 312
+(3) 349
+24. What should come in place of
+the question mark (?) in the
+given series?
+3, 4, 8, 9, 18,?
+(1) 36
+(2) 19
+(3) 17
+(4) 35
+25. In the following triads, each
+letter-cluster is related to the
+subsequent one following a
+certain logic. Select the op-
+tion that follows the same log-
+ic.
+VEST-SVET-TSEV
+COIL -ICOL - LIOC
+-
+(1) BEAR ABER-EARB
+(2) ROMERMOE - EMOR
+(3) CARE RCAE - ERAC
+(4) FRAW-RFAW-WRAF
+26. What will come in place of the
+question mark (?) in the fol-
+lowing equation if '÷' and '-'
+are interchanged and 'x' and
+'+are interchanged?
+(16÷4) + 8x (9-3) = ?
+(1) 92
+(2) 89
+(3) 86
+(4) 99
+27. In the following number-
+pairs, the second number is
+obtained by applying certain
+mathematical operations to
+the first number. Which num-
+bers should replace X and Y
+so that the pattern followed
+by the two numbers on the left
+side of (: :) is same as that on
+the right side of (: :) ?
+(NOTE: Operations should be
+performed on the whole num-
+bers, without breaking down
+the numbers into their con-
+stituent digits. For example,
+13-Operations on 13 such as
+adding/subtracting/multiply-
+ing etc. to 13 can be performed.
+Breaking down 13 into 1 and
+3 and then performing math-
+ematical operations on 1 and
+3 is not allowed.)
+X:27: 7: Y
+(1) X=4; Y = 51
+(2) X=5;Y=51
+(3) X=5; Y = 49
+(4) X=3; Y= 49
+28. Below are given two sets of
+numbers. In each set of num-
+bers, a certain mathematical
+operation on the first number
+K5605/565
+
+SOLVED PAPER: 26
+results in the second number.
+Similarly, a certain mathe-
+matical operation on the sec-
+ond number results in the
+third number and so on.
+Which of the given options
+follows the same set of math-
+ematical operations as fol-
+lowed in the two sets?
+(NOTE: Operations should be
+performed on the whole num-
+bers, without breaking down
+the numbers into their con-
+stituent digits. For example,
+13- Operations on 13 such as
+adding/subtracting/multiply-
+ing to 13 can be performed.
+Breaking down 13 into 1 and
+3 and then performing math-
+ematical operations on 1 and
+3 is not allowed.)
+16-15.7-15.4-15.1
+23-22.7-22.4-22.1
+(1) 26-25.7-24.4 - 24.1
+(2) 14-12.7-12.4 - 11.1
+(3) 1918.7-18.4 - 18.1
+(4) 29-28.7-28.4-27.1
+29. Select the figure from the op-
+tions that can replace the
+question mark (?) and logically
+complete the series.
+Question Figures:
+B
+H
+K
+?
+E
+Answer Figures:
+(1)
+P (2)
+N
+J
+(3)
+M (4)
+30. Which of the following letter-
+clusters should replace # and
+% so that the pattern and re-
+lationship followed between
+the letter-cluster pair on the
+left side of (: :) is the same as
+that on the right side of (: :) ?
+#: PMQ:: OLP: %
+(1) # = MJK ; % = ROS
+(2) # = MJN: % = ROT
+(3) # = MJN: % = ROS
+(4) # = MJK; % = ROT
+SOLVED PAPER: 26
+31. Three of the following letter-
+cluster pairs are alike in some
+manner and hence form a
+group. Which letter-cluster
+pair does not belong to that
+group?
+(Note: the odd one out is not
+based on the number of con-
+sonants/vowels or their posi-
+tion in the letter-clusters)
+(1) ZB DF (2) IK::
+MO
+(3) DT: KJ (4) AC : EG
+32. Based on the alphabetical or-
+der, three of the following four
+options are alike in some
+manner and hence form a
+group. Which option does not
+belong to that group?
+(1) GDY (2) MPR
+(3) OLG (4) FCX
+33. Select the triad which follows
+the same pattern as that fol-
+lowed by the two triads given
+below. Both triads follow the
+same pattern.
+OJ - QL-ST
+LG - NI - PQ
+(1) IDKFMN
+(2) ID KE MO
+(3) JD - KF - NO
+(4) JEKF - MO
+34. What should come in place of
+the question mark (?) in the
+following series?
+27, 28, 56, 59, ?, 241, 1446
+(1) 164 (2) 124
+(3) 236 (4) 196
+35. In the following number-
+pairs, the second number is
+obtained by performing cer-
+tain mathematical operations
+on the first number. Which
+numbers should replace X
+and Y so that the pattern fol-
+lowed by the two numbers on
+the left side of (: :) will be the
+same as that on the right side
+of (: :) ?
+(Note: Operations should be
+performed on the whole num-
+bers, without breaking down
+the numbers into their con-
+stituent digits. For example,
+17-Operations on 17 such as
+adding/subtracting/multiply-
+ing etc. to 17 can be performed.
+Breaking down 17 into 1 and
+-
+-
+
+7 and then performing math-
+ematical operations on 1 and
+7 is not allowed.)
+X 65 6: Y
+(1) X=8; Y = 216
+(2) X= 4; Y=217
+(3) X=6; Y = 220
+(4) X=6; Y=217
+36. A dice is constructed by fold-
+ing the given sheet along the
+lines shown. In the dice so
+formed, what would be the
+symbol on the opposite side
+of ?
+Question Figure:
+OD Ø
+A
+DV V
+Answer Figures
+W
+(1)
+(2)
+1121
+(3)
+(4)
+1414
+37. Which two numbers should
+be interchanged to make the
+given equation correct?
+2 x (153)+(28 ÷ 7) + (22 ×
+4) = 186
+(1) 2 and 7 (2) 7 and 4
+(3) 4 and 2 (4) 15 and 22
+H
+Pista
+38. If 'A' stands for '', 'B' stands
+for 'x', 'C' stands for '+' and
+'D' stands for '', what will
+come in place of the question
+mark (?) in the following equa-
+tion?
+(18 B 4) C (36 B4) A8 D (15 B
+3) = ?
+(1) 55
+(2) 60
+(3) 40
+(4) 45
+K5605/566
+SOLVED PAPER: 26
+39. Select the set in which the
+numbers are related in the
+same way as are the numbers
+of the following sets.
+(Note: Operations should be
+performed on the whole num-
+bers, without breaking down
+the numbers into their con-
+stituent digits. For example,
+13- Operations on 13 such as
+adding/subtracting/multiply-
+ing etc. to 13, can be per-
+formed. Breaking down 13
+into 1 and 3 and then per-
+forming mathematical opera-
+tions on 1 and 3 is not al-
+lowed.)
+(7,4,77)
+(18, 2, 140)
+(1) (15, 5, 123)
+(2) (19, 6, 135)
+(3) (13, 6, 133)
+(4) (12, 4, 89)
+40. Which of the following figures
+is the exact water image of the
+given problem figure?
+(Assume that the water is
+along XY.)
+Question Figure
+X
+Y
+Answer Figures
+5
+露西
+क 5
+(1)
+10
+(2) 36
+◉◉
+(4)
+юк
+(3)
+10
+25
+For Latest Books of
+KIRAN INSTITUTE OF
+CAREER EXCELLENCE
+Visit :
+bookstree.in
+
+SOLVED PAPER: 26
+GENERAL AWARENESS-1
+41. Singi Talav, a lower palae-
+olithic site yielded an assem-
+blage comprising of choppers,
+polyhedrons, bifaces, scrapers
+and points is found in which
+of the following states?
+(1) Madhya Pradesh
+(2) Tamil Nadu
+(3) Maharashtra
+(4) Rajasthan
+42. In May 2024, which Indian
+Institute of Technology has
+launched the world's first
+rocket with a single piece 3D
+printed engine from Sri-
+harikota?
+(1) IIT Goa
+(2) IIT Hyderabad
+(3) IIT Madras
+(4) IIT Palakkad
+43. Which of the following is NOT
+a problem faced by rural
+banks?
+(1) Inadequate attention to
+poor farmers
+(2) High repayment capacity
+of farmers
+(3) Insufficient volume of
+credit than demand
+(4) Growing overdues
+44. From when did RBI's revised
+bank locker rules came into
+effect?
+(1) December 2022
+(2) February 2023
+(3) January 2023
+(4) October 2022
+45. Which of the following was
+the first Palaeolithic tool dis-
+covered in India by Robert
+Bruce Foote?
+(1) Hand axe (2) Cleaver
+(3) Chopper (4) Scraper
+46. What is the impact of a sud-
+den and significant increase
+in the velocity of money on
+inflation and interest rates?
+(1) A surge in the velocity of
+money causes inflation to
+remain stable while inter-
+est rates decrease, result-
+ing in a balanced economic
+environment.
+5
+(2) A surge in the velocity of
+money results in lower in-
+flation and higher interest
+rates as individuals and
+businesses hoard money,
+reducing spending and in-
+vestment.
+5
+(3) An increase in the velocity
+of money leads to higher
+inflation and lower inter-
+est rates due to increased
+demand for goods and ser-
+vices.
+(4) Increased velocity enhances
+economic stability by re-
+ducing uncertainty.
+47. In which year did Sultan Il-
+tutmish's daughter, Raziyya,
+become Sultan?
+189
+(1)1236 (2) 1298
+(3) 1211 (4) 1314
+48. Which of the following is IN-
+CORRECT with respect to the
+role of NABARD as the facili-
+tator of microfinance initia-
+tives in India?
+(1) As on March 2023, the to-
+tai number of Women
+SHGS promoted, and cred-
+it linked are 2.11 lakh and
+1.29 lakh. respectively.
+(2) A total of 27,589 Village
+Level Programmes covering
+5.52 lakh participants
+were sponsored in India
+during 2022-23.
+(3) As of March 2023, cumu-
+latively 2.67 lakh SHG
+members were supported
+through 2149 LEDPS in
+India.
+(4) In the year 2019-20, NA-
+BARAD initiated 'Micro
+Enterprise Development
+model' in 3 districts of Ut-
+tar Pradesh for the promo-
+tion of micro enterprises.
+49. In the employment context,
+what does EPFO stand for?
+(1) Employees' Provident
+Fund Organisation
+(2) Employment Provident
+Fund Organisation
+(3) Employee Pension Fund
+Operations
+(4) Employee Provident Fund-
+ing Organisation
+K5605/567
+
+SOLVED PAPER: 26
+0. According to the Periodic La-
+bour Force Survey 2019-20,
+what was the Unemployment
+Rate (UR) for both Rural and
+Urban Persons combined?
+(1) 4.8% (2) 5.1%
+(3) 3.5% (4) 2.3%
+51. Which of the following is cor-
+rect about Jyotirao Govindrao
+Phule?
+(1) In 1882, he joined the
+Prarthana Samaj.
+(2) His main aim was to prop-
+agate the true knowledge
+of the Vedas
+(3) He started the Satya
+Shodhak Samaj in 1893.
+(4) He was born in Pune in a
+lower caste family.
+52. Which of the following
+launched the Service Areas
+Approach in 1989?
+(1) National Bank for Agricul-
+ture and Rural Develop-
+ment
+(2) Life Insurance Corpora-
+tion
+(3) State Bank of India
+(4) Reserve Bank of India
+53. Jawahar Rozgar Yojana was
+renamed as
+(1) Jawahar Gram Samridhi
+Yojana
+(2) Swarna Jayanti Shahari
+Rozgar Yojana
+(3) Sampoorna Grameen
+Rozgar Yojana
+(4) Integrated Rural Develop-
+ment Programme
+54. How many craters on Mars
+were named for physicist De-
+vendra Lal in June 2024?
+(1) 2
+(2)5
+(3) 3
+(4) 6
+55. In June 2024, Kedar Jadhav
+announced retirement. He is
+associated with which sport?
+(1) Wrestling (2) Hockey
+(3) Boxing (4) Cricket
+56. In July 2023, which country
+awarded the Elephant Family
+environmental award to Indi-
+an conservationist-filmmaker
+Kartiki Gonsalves and the
+20 al
+Real Elephant Collective
+Pater
+(TREC) of 70 Adivasi artists?..
+Cu
+SOLVED PAPER: 26
+(1) United Kingdom
+(2) Canada
+(3) United States
+(4) Australia
+57. How many players received the
+Major Dhyan Chand Khel
+Ratna Award 2023?
+(2) 1
+(1) 4
+(3) 3
+(4) 2
+58. Who has taken over as the
+50th Chief Justice of India
+from November 2022?
+(1) Sanjay Karol
+(2) Sharad Arvind Bobde
+(3) Pankaj Mithal
+(4) Dhananjaya Y Chandra-
+chud
+59. In April 2024, Alok Shukla
+was awarded the 2024 Gold-
+man Prize from Asia for his
+efforts in saving the forests of
+Hasedo Aranya located in
+which state?
+(1) Odisha
+(2) Jharkhand
+(3) Chhattisgarh
+(4) Madhya Pradesh
+60. Yadurwadi Paleolithic site is
+located in
+state.
+(1) Kerala
+(2) Tamil Nadu
+(3) Karnataka
+(4) Andhra Pradesh
+GENERAL AWARENESS-2
+61. What was the mother tongue
+of Rashtrakutas?
+(1) Kannada (2) Marathi
+(3) Telugu
+(4) Odia
+62. Which of the following op-
+tions identifies the point from
+where the Bhagirathi River
+originates and begins its flow?
+(1) Goumukh (2) Rishikesh
+(3) Haridwar (4) Yamunotri
+63. The book named 'My Confes-
+sion' is related to:
+(1) Karl Marks
+(2) Leo Tolstoy
+(3) Napoleon Bonaparte
+(4) Mussolini
+64. Which of the following is the
+natural habitat of the Asiatic
+lion?
+
+(1) Jim Corbett National Park
+(2) Pench National Park
+(3) Gir National Park
+(4) Valmiki National Park
+65. Two drops of copper sulphate
+solution and ten drops of
+caustic soda solution are add-
+ed to a test tube containing a
+mashed food item mixed with
+some water. After shaking the
+test tube and letting it stand
+for a few minutes, the colour
+of the contents of the test
+tube changes to violet. This
+indicates the presence of
+(1) proteins (2) vitamins
+(3) starch (4) fat
+66. In which part of the Indian
+Constitution are the Consti-
+tutional provisions related to
+municipalities discussed?
+(1) Part VIII B
+(2) Part IX A
+(3) Part IV B
+(4) Part VII B
+-
+-
+-
+-
+67. Which of the following is a
+micronutrient?
+(1) Vitamin
+(2) Fats
+(3) Carbohydrates
+(4) Protein
+68. Which of the following is an
+antacid?
+(1) Sinarest (2) Zantac
+(3) Crocin (4) Equanil
+69. Canning, pasteurisation,
+freezing, irradiation are the
+methods of:
+(1) food degradation
+(2) food hydration
+(3) food dehydration
+(4) food preservation
+70. Who among the following is
+the author of the book 'Ignit-
+ed Minds'?
+195
+(1) Khushwant Singh
+(2) Anita Desai
+(3) APJ Abdul Kalam
+(4) Raja Rao
+71. According to Census of India
+2011, the sex ratio refers to
+the number of females per
+males in a given area at
+a specified time period.
+K5605/568
+SOLVED PAPER: 26
+(1) 10,000 (2) 100
+(3) 1,00,000 (4) 1000
+72. In which year were the Bodo,
+Dogri, Maithili and Santhali
+languages included as official
+languages (8th Schedule to
+the Constitution of India)?
+(1) 2000 (2) 2004
+(3) 1967 (4) 2010
+73. According to the Indian Con-
+stitution, what is the tenure
+of the President in India?
+E
+(1) 7 years
+(2) 3 years
+(3) 5 years (4) 4 years
+74. Which Article of the Indian
+Constitution has provisions
+regarding the Rights of Citi-
+zenship of certain migrants to
+Pakistan?
+(1) Article 15 (2) Article 18
+(3) Article 9 (4) Article 7
+75. The Cheras rulers introduced
+which of the following lan-
+guages and scripts in their
+inscriptions?
+(1) Malayalam
+(2) Devnagiri
+(3) Sanskrit
+(4) Persian
+76. Which of the following is one
+of the harvest festivals of In-
+dia?
+(1) Holi
+(2) Janmashtami
+(3) Onam
+(4) Diwali
+77. Which type of forests are
+found in the foothills of the
+Himalayas?
+(1) Tropical rainforests
+(2) Deciduous forests
+(3) Mangrove forests
+(4) Alpine forests
+78. Which of the following rivers
+is a tributary of the Ganga riv-
+er?
+(1) Yamuna
+(2) Krishna
+(3) Tungabhadra
+(4) Jhelum
+79. Who appoints members of
+Union Public Service Com-
+mission?
+(1) President
+(2) Chief Justice
+
+SOLVED PAPER: 26
+(3) Lok Sabha Speaker
+(4) Prime Minister
+80. Who established the rules for
+pairing between the two
+strands of polynucleotide
+chains in DNA?
+(1) Rosalind Franklin
+(2) Erwin Chargaff
+(3) James Watson and Fran-
+cis Crick
+(4) Maurice Wilkins
+ARITHMETICAL
+& NUMERICAL ABILITY-1
+81. A, B and C can do a piece of
+work in 8, 3 and 24 days re-
+spectively. How long will they
+take to do it working togeth-
+er?
+(1) 5
+(2) 4
+(3) 3
+(4) 2
+82. A 200 m long train is running
+at a speed of 60 km/h. In how
+many seconds will it cross a
+pole?
+(1) 15
+(2) 10
+(3) 9
+(4) 12
+83. Pipe A can fill an empty cis-
+tern alone in 30 hours and
+pipe B can fill the same cis-
+tern alone in 45 hours. The
+time taken (in hours) by them
+to fill half of the cistern by
+operating together will be
+(1) 10
+(2) 9
+(3) 11
+20
+(4) 12
+84. The radius of a closed hemi-
+spherical bowl is decreased by
+12%. By what per cent will its
+total surface area decrease?
+(1) 22.56% (2) 26.25%
+(3) 25.26% (4) 25.62%
+85. One year before, population of
+a city was 354986, one year
+there after, it increased by
+68474. What was the total
+population of the city post giv-
+en increase?
+(1) 423460 (2) 423480
+(3) 423450 (4) 423430
+86. In what duration (in years)
+will Rs.3600 fetch a simple
+interest of Rs. 1080 at 5% per
+annum rate of interest?
+(1) 5
+(2) 12
+(3) 7
+(4) 6
+87. If 44.1 x:: x: 22.5, and x>0,
+then find the value of x
+(1) 34
+(2) 32.4
+(3) 30
+(4) 31.5
+88. The speed of a boat in still
+water is 10 km/h. If it covers
+30 km upstream in 4 hours,
+then the speed of the stream
+(in km/h) is
+(1) 2.2
+(2) 1.5
+(3) 2
+(4) 2.5
+89. The fourth proportionsl to 90,
+39 and 30 is:
+(1) 13
+(2) 10
+(3) 12
+(4) 15
+90. A shopkeeper allows succes-
+sive discounts of 15% and
+20% on an item of marked
+price Rs.2,000. At what price
+did he sell the item?
+(1) Rs.1,360 (2) Rs. 1,300
+(3) Rs.1,240 (4) Rs.1,200
+91. The average price of three.
+items of furniture is Rs 15330.
+If their prices are in the ratio
+3:5:7, the price of the costli-
+est item (in Rs) is
+(1) 5110 (2) 3066
+(3) 1022 (4) 7154ung
+92. If 30% of a number exceeds
+25% of it by 24, then the num-
+ber is:
+(1) 460 (2) 520
+(3) 500 (4) 480
+93. Akshat deposited a sum of
+Rs.76700 at 20% rate of in-
+terest per annum, compound-
+ed annually. The total
+amount (in Rs.) received by
+Akshat after 2 years is:
+(1) 110448 (2) 110139
+(3) 110473 (4) 110706
+94. The average of 13 numbers is
+11. If each number is multi-
+plied by 5, then what will the
+new average be:
+(1) 11
+(2)55
+(3) 13
+(4)5
+95. The average of 13 numbers is
+9. If each number is multi-
+plied by 7, then what will the
+new average be?
+(2)9
+(3) 63
+(4) 13
+(1) 7
+K5605/569
+
+SOLVED PAPER: 26
+96. Mukund's salary is Rs. 14000
+per month. He spends Rs.5500
+on house rent, Rs.2000 on
+VR bills and the rest of the
+amount is his monthly say-
+ings. Find his savings (in Rs.)
+in a year, if in the month of
+his birthday he spent his com-
+plete monthly saving for birth-
+day celebration.
+(1) 78000 (2) 65000
+(3) 58500 (4) 71500
+97. Find the surface area of a
+sphere whose diameter is
+equal to 90 cm.
+(1) 8828 cm² (2) 8104 cm²
+(3) 8100 cm² (4) 7960 cm²
+98. In what duration (in years)
+will Rs.3600 fetch a simple
+interest of Rs.1080 at 4% per
+annum rate of interest?
+(1) 6.5 (2) 15
+(3) 8.5
+(4) 7.5
+99. A sum of Rs.94600 is deposit-
+ed at 8% per annum for 2
+years. Find the difference
+(rounded off to two decimal
+places) in interests when it is
+compounded annually and
+when simple interest is ap-
+plied.
+(1) Rs.609.15 (2) Rs.602.66
+(3) Rs.600.25 (4) Rs.605.44
+100. The number of prime numbers
+lying between 478 and 492 is:
+(1) 4
+(2)2
+(3) 3
+(4) 5
+ARITHMETICAL
+& NUMERICAL ABILITY-2
+101. A boat goes downstream with
+a speed of 20 Km/h. If it takes
+1 hour 15 minutes to go 20
+km upstream, then find the
+speed of the boat in still wa-
+ter (in km/h).
+(1) 16
+(2) 15
+(3) 18
+(4) 13
+102. David spends 80% of his in-
+come. If he saves Rs.60000,
+then his income (in Rs.) is:
+(1) 48000
+(2) 301000
+(3) 299000
+(4) 300000
+SOLVED PAPER: 26
+103. The force of attraction be-
+tween two masses is directly
+proportional to the product of
+their masses (given in kg) and
+inversely proportional to the
+square of the distance (in m)
+between them. If the force is
+100 N when the two masses
+are 5 kg each and the distance
+between them is 2 m, find the
+force between these two mass-
+es when the distance between
+them is 4m.
+(2) 50 N
+(1) 25 N
+(3) 5 N
+(4) 75 N
+(55 x 4³ x 25)
+104. Simplify:
+(5¹ x 4¹ x 2³)
+(1) 40004
+(2) 40005
+(3) 40008, (4) 40000
+105. A man sells two articles for
+Rs.3960 each. He gains 32%
+on the first but loses 12% on
+the next. His total gain (in %)
+will be:
+(1) 32
+(2) 20
+(3) 5.6
+(4) 8.6
+106. By selling articles at 6 for a
+rupee, a man loses 30%. To
+gain 40% how many must he
+sell for a rupee?
+(1) 5
+(2) 4
+(3) 3
+(4) 2
+107. Pravin bought some rulers at
+the rate of Rs.180 for a doz-
+en. He sold them for Rs.39
+each. His profit percentage is
+%'.
+(1) 160 (2) 158
+(3) 164 (4) 162
+108. A typist takes 40 minutes to
+type 2 pages. How long (in
+minutes) will he take to type
+117 pages?
+(1) 2345 (2) 2350
+(3) 2330 (4) 2340
+109. A solid right circular cone of
+height 20 cm and base radius
+15 cm is melted and cast into
+smaller solid cones of equal
+sizes of height 2.5 cm and
+base radius 1.5 cm. The num-
+ber of cones cast are:
+(1) 800
+(2) 900
+(4) 1000
+(3) 700
+
+#LLS (3) 111.11
+110. If the new selling price of a bed
+is 9 times of its initial selling
+price, then the new nominal
+profit is 10 times of the ini-
+tial nominal profit. Find the
+initial profit (in %).
+(1) 11.11 (2) 800
+(4) 90
+111. Anand can complete a job
+alone in 18 days, Bhuvan can
+do it alone in 9 days, while
+Cheema can complete it alone
+in 6 days. While Anand works
+on all days, Bhuvan and
+Cheema work on alternate
+days, starting with Bhuvan.
+How long will it take the trio
+to complete the work in this
+manner?
+(1) 5 days
+(2)
+2) 5¹½ days
+3
+(3) 5 days (4) 5¹ days
+4
+*7
+112. A hemispherical basin having
+167
+an inner diameter of 180 cm
+holds 150 times as much wa-
+ter as a cylindrical tube. If the
+height of the tube is 18 cm,
+then the inner diameter (in
+cm) of the tube is:
+Mo
+(1) 18√5 (2)24√5
+ENSY
+(3) 12√5 (4)6√5
+113. By selling an article for
+Rs. 119, a man loses 15%. At
+0110
+what price (in Rs.) should he
+U-16
+sell it to gain 5%?
+(1) 137 (2) 147
+(3) 157 (4) 167
+114. The LCM of the numbers 3.5
+and 0.77 is:
+(1) 0.385 (2) 385
+(3) 38.5 (4) 3.85
+115. Find the simple interest (in
+Rs.) on Rs.900 at an interest
+rate of 3% per month in 3
+months.
+(1) 13.5
+(3) 26.75
+(2) 81
+(4) 6.75
+116. The ratio of the number of
+boys to the number of girls in
+a college of 2100 students is
+95. If the number of girls
+increased by 20%, then how
+much more boys should in-
+K5605/570
+SOLVED PAPER : 26
+creades in the class that ra-
+tio becomes 7: 4?
+(1) 225
+(2) 210
+(3) 190
+(4) 200
+117. Two students appeared in an
+examination. One of them
+secured 8 marks more than
+the other and his marks were
+66% of the sum of their marks.
+The sum of the marks ob-
+tained by them was:
+(1) 25
+(2) 33
+(3) 26
+(4) 17
+118. A man drives at a speed of
+62.4 kmph. How many meters
+does he cover in 10 minutes?
+(1) 10400 (2) 5200
+(3) 12480 (4) 6240
+119. A 725 m long train passes
+through a 235 m long tunnel
+in 48 sec. Find the speed of
+the train.
+(1) 82 km/h (2) 72 km/h
+(3) 54 km/h (4) 66 km/h
+120. If the cost price of an article
+is 75% of its selling price, then
+the profit percent is:
+(1) 25% (2) 33%
+F
+(3) 25-%
+(4) 33-%
+ENGLISH LANGUAGE
+& COMPREHENSION-1
+121. Select the most appropriate
+article to fill in the blank.
+Indian Nation is a re-
+puted newspaper.
+(1) No article required
+(2) A
+(3) An
+(4) The
+122. Select the most appropriate
+option to fill in the blanks.
+Animals
+human concep-
+tions of life on Earth not sim-
+ply by their size, richness, and
+sheer
+but also by their
+mobility, a trait that human-
+kind shares
+(1) forgive, monotony
+(2) handle, analogy
+(3) love, doppelganger
+(4) control, diversity
+
+SOLVED PAPER: 26
+123. Select the most appropriate
+option to fill in the blanks.
+Everyone has the right to free-
+dom of expression. This right
+shall include freedom to hold
+and to receive and im-
+part information and ideas
+without by public author-
+ity and regardless of frontiers.
+(1) rebellion, stipend
+(2) meetings, care
+(3) protests, support
+(4) opinions, interference
+124. Select the most appropriate
+ANTONYM of the given word.
+Braggadocio
+(1) Callous
+(2) Hopelessness
+(3) Excitement
+(4) Modesty
+125. Select the most appropriate
+synonym of the given word.
+Terrible
+(1) Uninterested
+(2) Insignificant
+(3) Outstanding
+(4) Severe
+126. Select the most appropriate
+meaning of the given proverb.
+A watched pot never boils.
+1. Time feels longer when
+waiting for something to
+happen.
+2. Continuous effort is re-
+quired to achieve results.
+3. It's better to monitor
+progress than sit idle.
+4. Hasty decisions often lead
+to disappointment.
+127. Select the most appropriate
+ANTONYM of the given word.
+Innocent
+(1) Faultless (2) Pure
+(3) Guilty (4) Naive
+128. Select the most appropriate
+verb to fill in the blank.
+Many a man
+ruined his
+life for want of a good life.
+(1) are (2) is
+(3) has (4) have
+129. Select the option that will
+improve the underlined part
+of the given sentence.
+The architect explained that
+it was very narrow an open-
+ing to construct in the build-
+ing.
+(1) replace very with too
+(2) add an indefinite article
+before very
+(3) replace very with much
+(4) replace very with so
+130. Select the most appropriate
+proverb that can substitute
+the underlined words in the
+given sentence.
+I offered Sarah a promotion to
+lead the marketing team, but
+she ultimately declined - You
+can provide someone with an
+opportunity, but you can't
+force them to take it.
+(1) Keep your friends close
+and your enemies closer.
+(2) You can lead a horse to
+water, but you can't make
+it drink.
+(3) God helps those who help
+themselves.
+(4) The grass is always green-
+er on the other side.
+131. Select the most appropriate
+adjective to fill in the blank.
+The _ skyscraper towered
+over the city skyline, casting
+long shadows in the evening
+sun.
+(1) colossal
+(2) diminutive
+(3) resplendent
+(4) intricate
+132. Select the most appropriate
+option to fill in the blanks.
+Mobility is often an important
+on how an organism
+obtains nutrients for
+and reproduction of animals.
+(1) impediment, density
+(2) factor, growth
+(3) opportunity, density
+(4) obstacle, growth
+133. Select the most appropriate
+verb to fill in the blank.
+Neither the old man nor his
+sons
+prepared to sell
+the house.
+(1) was
+(2) are
+(3) has
+(4) is
+K5605/571
+
+SOLVED PAPER: 26
+134. Fill in the blanks with the
+correct phrasal verb substi-
+tuting the meaning given in
+brackets, from the options giv-
+en below.
+Mina
+(rejected) the job
+offer.
+(1) turned off
+(2) turned in
+(3) turned up
+(4) turned down
+135. Select the most appropriate
+meaning of the given proverb.
+A chain is only as strong as
+its weakest link.
+(1) Consistent movement pre-
+vents attachments.
+(2) We should focus on the
+competent persons for the
+success of the group.
+(3) Incompetence of a member
+can lead to the downfall of
+a group.
+(4) It's hard to change some-
+one's habits or ways, es-
+pecially if they are older.
+136. Select the most appropriate
+meaning of the given proverb.
+Familiarity breeds contempt.
+(1) Finding humour in bad sit-
+uations can be the best
+way to cope with them.
+(2) Knowing someone very well
+may lead to a lack of re-
+spect for them.
+(3) Close relationships stren-
+gthen personal bonds and
+understanding.
+(4) You'll make mistakes if
+you rush through some-
+thing.
+137. Select the option that will
+improve the underlined part
+of the given sentence.
+She found the magic lamp on
+a wooden heavy ancient
+apothecary table.
+(1) heavy ancient wooden
+(2) wooden ancient heavy
+(3) heavy wooden ancient
+(4) ancient heavy wooden
+138. Select the most appropriate
+verb to fill in the blank.
+Prime Minister Benjamin Net-
+anyahu now to weigh his
+right-wing coalition's call for
+SOLVED PAPER: 26
+a strong reaction against the
+risk of further international
+isolation for Israel by widen-
+ing the war without interna-
+tional support.
+(1) was (2) have
+(3) has (4) is
+139. Select the most appropriate
+synonym of the given word.
+Grumble
+(1) Dread
+(2) Complain
+(3) Compliment
+(4) Encourage
+140. Select the most appropriate
+idiom that can substitute the
+underlined words in the given
+sentence.
+Investing in real estate can
+be very tricky, for if you do not
+do a background check and it
+turns out that it has a para-
+normal history, then you are
+in a very difficult situation.
+(1) robbing Peter to pay Paul
+(2) up a gum tree
+(3) in for a whale of a time
+(4) taking coals to Newcastle
+ENGLISH LANGUAGE
+& COMPREHENSION-2
+141. Select the most appropriate
+meaning of the given proverb.
+If you play with fire, you'll get
+burned.
+(1) Success often comes to
+those who are willing to
+take bold steps.
+(2) There is something good in
+every bad situation.
+(3) Engaging in risky behav-
+iour is likely to cause
+harm.
+(4) Planning and calculated
+risks can lead to eventual
+success.
+142. Select the most appropriate
+question tag to fill in the
+blank.
+She didn't purchase the book,
+?
+(1) did she (2) does she
+(3) had she (4) has she
+143. Select the most appropriate
+question tag to fill in the
+blank.
+
+He didn't remember you,
+?
+(1) did you
+(2) did he
+(3) can you (4) does he
+144. Select the most appropriate
+question tags to fill in the
+blank.
+She does not like you, ?
+(1) do she (2) does she
+(3) didn't she (4) did she
+145. Select the most appropriate
+question tag to fill in the
+blank.
+They will not arrive soon,
+?
+(1) will they
+(2) could they
+(3) would they
+(4) can they
+Directions: Read the given pas-
+sage and answer the question that
+follows.
+On the morning of 14 July
+1789, the city of Paris was in a state
+of alarm. The king had commanded
+troops to move into the city. Ru-
+mours spread that he would soon
+order the army to open fire upon the
+citizens. Some 7,000 men and wom-
+en gathered in front of the town hall
+and decided to form a peoples' mili-
+tia. They broke into a number of
+government buildings in search of
+arms.
+Finally, a group of several hun-
+dred people marched towards the
+eastern part of the city and stormed
+the fortress-prison, the Bastille,
+where they hoped to find hoarded
+ammunition. In the armed fight that
+followed, the commander of the
+Bastille was killed and the prison-
+ers released though there were only
+seven of them. Yet the Bastille was
+hated by all, as it stood for the des-
+potic power of the king. The fortress
+was demolished, and its stone frag-
+ments were sold in the markets to
+all those who wished to keep a sou-
+venir of its destruction..The days
+that followed saw more rioting both
+in Paris and the countryside.
+146. Which of the following is a
+fact mentioned in the pas-
+sage?
+K5605/572
+SOLVED PAPER: 26
+(1) The people of Paris were
+indifferent to the price of
+bread.
+(2) Thousands of prisoners
+were released from the
+Bastille.
+(3) The fortress of Bastille was
+demolished and its stones
+sold.
+(4) The king successfully sup-
+pressed the uprising.
+147. Which of the following would
+be the most appropriate title
+for the passage?
+(1) The Destruction of Gov-
+ernment Buildings
+(2) The Despotic Power of the
+King
+(3) The King's Troops in Paris
+(4) The Storming of the
+Bastille
+148. Which of the following was
+the main reason for the un-
+rest in Paris on 14 July 1789?
+(1) The citizens needed am-
+munition for protecting
+themselves against foreign
+invasion.
+(2) The citizens were unhap-
+py with the high number
+of prisoners in the
+Bastille.
+(3) The people feared the king
+would use military force
+against them.
+(4) The king ordered the con-
+struction of a new fortress.
+149. Select the most appropriate
+ANTONYM of 'despotic'.
+(1) Lenient
+(2) Intentional
+(3) Symbolical
+(4) Dictatorial
+150. Which of the following can be
+inferred from the passage?
+(1) The prisoners released
+from Bastille played a cru-
+cial role in the revolution.
+(2) The king was popular
+among the citizens.
+(3) The uprising had no sig-
+nificant impact on the
+French revolution.
+(4) The events at the Bastille
+sparked further riots in
+Paris and the countryside.
+
+SOLVED PAPER: 26
+Directions: Read the following to spr
+passage and answer the questions ful m
+that follow.
+rites.
+The history of perfume is defi- domu
+nitely not recent. The origin of per- that t
+fume is commonly attributed to the to ace
+tions
+ancient Egyptians. They utilised
+scents to celebrate prayers and reli- side
+Roma
+gious ceremony by burning essen-
+tial oils, resin and perfumed un-
+wash
+guents.
+ungu
+151
+This practice had several func-
+tions. First, the oils and unguents
+burned were necessary to ensure
+divinities' protection and benevo-
+lence. Besides, scents were also
+used to convey messages and
+prayers to the dead, to purify the
+body and to conduct embalming cer-
+emonies. Over time, scents were not
+only confined to the sacred aspects,
+but they were also introduced in
+daily hygiene. Already at the time
+of the ancient Egypt there was an
+152
+intense trade of spices, aromas and
+resins that were abundant in Egypt
+but also imported from distant
+lands such as the Middle East, Ara-
+bia and the Indian lands. From
+these trades were imported fine
+153
+woods, scented resins, myrrh (a kind
+of fragrant gum) and incense that
+made up some of the main ingredi-
+ents of the scents of the time.
+In ancient Greece, the perfume
+left its religious rituals and began
+to accompany everyday life of com-
+mon people. While continuing to
+accompany the sacred rituals and
+key moments like births, weddings
+15
+and funeral ceremonies, perfume
+also entered the profane sphere. It
+was linked to the myth of beauty
+and body care, and was precisely in
+this sense that it began to play a
+fundamental role in everyday life.
+Expeditions to the East through the
+spice trade then allowed the discov-
+ery of new exotic and precious ma-
+terials, facilitating an intense per-
+fume trade all over the world then
+known.
+15
+The Romans gathered the Ori-
+ental and Hellenistic heritage, and
+they associated perfumes both to
+the sacred and the profane sphere.
+From Etruscans, for example, they
+derived the habit of burning essenc-
+es in special containers or censers,
+read the perfume during play-
+moments, dances and funeral
+It is especially in the Roman
+as (town houses for upper class)
+the spread of fragrances began
+company daily convivial situa-
+and banquets. But even out-
+the private context, access to
+an baths allowed anyone to
+and apply perfumed oils and
+ents.
+. For which purpose did the
+Ancient Egyptians NOT use
+perfume?
+(1) To convey messages and
+prayers to the dead
+(2) To celebrate prayers and
+religious ceremony
+(3) To conduct embalming cer-
+emonies
+(4) To be spread during play-
+ful moments
+2. Who were the first people to
+use perfume?
+(1) Arabs
+(2) Romans
+(3) Greeks
+(4) Egyptians
+3. What is the central theme of
+the passage?
+(1) The use of perfume in reli-
+gious duties
+(2) Perfume in ancient Greece
+and Rome
+(3) The ancient history of per-
+fume
+(4) The origin of perfume
+4. Match the columns.
+Words
+Meantings
+a. Profane
+1. Friendly
+b. Convivial
+2. Kindness
+c. Benevolence 3. Irreverent
+(1) a-2, b-1, c-3
+(2) a-3, b-1, c-2
+(3) a-2, b-3, c-1
+(4) a-1, b-3, c-2
+55. Perfume 'began to play a fun
+damental role in everyday life
+Which statement shows tha
+perfume was being used in
+everyday life?
+1. Perfume was linked t
+beauty and body care.
+K5605/573
+
+SOLVED PAPER: 26
+2. Perfume was used in wed-
+dings and funeral ceremo-
+nies.
+3. Perfume accompanied the
+sacred rituals.
+4. Perfume was utilised to
+ensure divinities' protec-
+tion.
+Directions In the following
+passage, some words have been de-
+leted. Read the passage carefully and
+select the most appropriate option
+to fill in each blank.
+In many regions, tribal groups
+lived by hunting animals and gath-
+ering forest produce. They saw for-
+ests as essential for (156). The
+Khonds were such a community liv-
+ing in the forests of Orissa. They
+regularly went out on collective
+hunts and then divided the meat
+(157) themselves. They ate fruits
+and roots (158) from the forest and
+cooked food with the oil they ex-
+tracted from the seeds of the Sal
+and Mahua. They used many forest
+shrubs and herbs for medicinal pur-
+poses and sold forest (159) in the
+local markets. The local weavers and
+leather workers turned to the
+Khonds when they needed (157) of
+Kusum and Palash flowers to colour
+their clothes and leather.
+156. Select the most appropriate
+option to fill in blank num-
+ber 2.
+(1) amongst (2) throughout
+(3) between (4) within
+157. Select the most appropriate
+option to fill in blank num-
+ber 3.
+(1) exploited
+(2) collected
+(3) purchased
+(4) exchanged
+158. Select the most appropriate
+option to fill in blank num-
+ber 1.
+(1) recreation
+(2) survival
+t
+(3) exploration
+(4) development
+159. Select the most appropriate
+option to fill in blank num-
+ber 4.
+n
+Co
+(1) ingredients
+(2) waste
+SOLVED PAPER : 26
+(3) provisions
+(4) produce
+160. Select the most appropriate
+option to fill in blank num-
+ber 5.
+(1) resources
+(2) cargo
+(3) distributions
+(4) supplies
+हिन्दी भाषा - 1
+(4) उँगली
+161. नीचे दिए गए विकल्पों में तखव शब्द
+का चयन करें।
+(1) ग्राम (2) वाष्प
+(3) उज्ज्वल
+162. दिए गए किस वाक्य में वर्तनी संबंधी
+त्रुटि नहीं है-
+(1) त्रिलोचन एकाएक उत्कंठित हो उठे
+(2) तुम कूटनीती की भाषा बोल रहे हो
+(3) औपचारीकता का निर्वाह मत करो
+(4) संदेसवाहक को आने की अनुमति दो
+163. वाक्य विन्यास की दृष्टि से दिए गए
+वाक्य के किस अंश में त्रुटि है-
+नाव के डूब जाने पर यात्रियों को बचा
+गया लिया।
+(1) यात्रियों को (2) बचा गया लिया
+(3) डूब जाने पर (4) नाव के
+164. निम्नलिखित वाक्य को पूर्ण कीजिए-
+यह
+साड़ी है।
+(1) श्रेष्ठ
+(2) अच्छे
+(3) सुंदर (4) सुंदरतम
+165. निम्न में से अनेकार्थी शब्द है-
+(1) आत्मा
+(2) गति
+(3) अनुराग
+(4) अस्त्र
+166. अपनी करनी पार उतरनी लोकोक्ति का
+उचित अर्थ बताएँ?
+(1) दूसरों का बुरा स्वयं का लाभ
+(2) अच्छा बुरा किस्मत का खेल है
+(3) अपने कर्म का फल स्वयं भोगना
+पड़ता है।
+(4) अच्छा कार्य करने पर भला होता है।
+167. निम्नलिखित वाक्य का शुद्ध रूप पहच
+नें।
+रोहन गेंद से खलता है।
+(1) रोहन गेद से खेलता है।
+(2) रोहन गेंद से खेलता है।
+
+(3) रोहन गेंद से खेलते है।
+(4) रोहन गेंद सी खेलता है।
+168. निम्न वाक्य में शुद्ध करके लिखिए।
+पौन घंटा में पैंतालीस मिनट होती है।
+(1) पौन घंटा में पैंतालीश मीनट होता है।
+(2) पौनी घंटों में पैंतालीस मिनिट होते हैं।
+(3) पौन घंटे में पंडतालीस मिनटें होती हैं।
+(4) पौन घंटे में पैंतालीस मिनट होते हैं।
+169. वाक्य क्रम में लिखें और उत्तर के रूप
+में सही विकल्प चुनें।
+बाद में बालू से ईंधन तैयार किया जाने
+लगा यहीं।
+(1) बाद में यहीं पर बालू से ईंधन तैयार
+होने लगा।
+(2) इसके बाद में
+बालू
+से यहाँ ईंधन
+तैयार किया जाने लगा।
+(3) बाद में बालू से यहीं ईंधन तैयार होने
+लगा।
+(4) इसके बाद यहाँ पर बालू से ईंधन
+तैयार किया जाने लगा।
+170. रिक्त स्थान भरें।
+मैंने
+फूल देखा ।
+(1) उसका
+(2) दूर
+(3) पास
+(4) पीला
+गया है।
+171. वह कुरता
+उपर्युक्त वाक्य में रिक्त स्थान की पूर्ति के
+लिए उचित क्रिया शब्द का चयन करें-
+(1) डालकर (2) पहनकर
+(3) पहिनकर
+(4) बाँधकर
+172. 'कान पर जूँ न रेंगना' मुहावरे का क्या
+अर्थ है?
+(1) चैन न पड़ना (2) असर होना
+(3) असर न होना (4) बहुत दुख होना
+173. किसी बच्चे का ही देखकर
+बता देते हैं कि यह कोई है'
+उपर्युक्त वाक्य के रिक्त स्थान में कौन-से
+उचित शब्द प्रयोग होंगे?
+व्यवहार सामान्य
+माथा / महापुरुष
+शरीर / जादूगर
+चाल-चलन / सामान्य
+(1) 3
+(2) 4
+(3) 2
+(4) 1
+K5605/574
+SOLVED PAPER: 26
+174. निम्न वाक्य को शुद्ध कीजिए |
+खूब मन देकर पढ़ो जिसमें कि परीक्षा में
+अच्छे अंक मिल सके।
+(1) मन खूब देकर पढ़ो ताकि परीक्षा में
+अच्छा अंक मिलें।
+(2) खूब मन लगाकर पढ़ना जिससे परीक्षा
+में अच्छे अंक मिल सकना ।
+(3) खूब मन लगाकर पढ़ो जिससे कि
+परीक्षा में अच्छे अंक मिल सकें।
+(4) परीक्षा में अच्छे अंक रखने को मन
+लगाकर खूब पढ़ो।
+175. दिये गये वाक्य के किस भाग में त्रुटि
+है-
+रमा ने अध्यापक से प्रार्थना पत्र लिखा।
+(1) अध्यापक से (2) रमा ने
+(3) प्रार्थना पत्र (4) लिखा।
+176. " भारत में क्रिकेट का भविष्य उजबल
+है" उपर्युक्त वाक्य में रेखांकित शब्द की
+"
+शुद्ध वर्तनी है—
+(1) उज्बल
+(2) उज्ज्वल
+(3) उज्जबल (4) उज्जवल
+177. 'रौला मचना' मुहावरे के उचित अर्थ का
+चयन कीजिए-
+(1) हलचल मचना
+(2) शान जमाना
+(3) शान दिखाना
+(4) भय मानना
+178. वाक्य क्रम में लिखें और उत्तर के रूप
+में सही विकल्प चुनें।
+आप चुने गये अध्यक्ष उसके।
+(1) आप उसके ही चुने गये अध्यक्ष।
+(2) अध्यक्ष चुने गये आप उसके।
+(3) आप उसके अध्यक्ष चुने गये।
+(4) आप ही अध्यक्ष चुने गये।
+179. निम्न विकल्पों में से अनेकार्थी शब्द की
+पहचान करें-
+(1) मेघ
+(3) सूर्य
+(4) कालिका
+180. " सूर्य आकाश
+चमकता है। "
+सही कारक का प्रयोग कर इस वाक्य
+को पूर्ण कीजिए ।
+(2) पुत्र
+(1) पर
+(2) #
+(3) #
+(4) द्वारा
+
+SOLVED PAPER : 26
+हिन्दी भाषा - 2
+(2) सेंधी
+(4) सेंध
+181. वर्तनी की दृष्टि से दिए गए वाक्य के
+किस अंश में त्रुटि है पहचान करें-
+हृदयपक्छशून्य सामान्य अंतस्साधना का
+मार्ग निकालने का प्रयत्न नाथपंथी पहले
+कर चुके थे।
+(1) नाथपंथी पहले कर चुके थे।
+(2) हृदयपक्छशून्य सामान्य
+(3) अंतस्साधना का मार्ग
+(4) निकालने का प्रयत्न
+182. दिए गए वाक्यांश के लिए निम्न में से
+एक शब्द होगा-
+'चोरी के लिए मकान की दीवार में
+किया गया बड़ा-सा छेद'
+(1) सेंधुर
+(3) सेंधा
+183. निम्नलिखित में से किस विकल्प में मुहावरे
+का अर्थ सही नहीं है? चयन करें-
+(1) कौए उड़ाना-निरंतर काम में लगे
+रहना
+(2) मिट्टी का माधो निरा मूर्ख
+(3) चक जमाना-प्रभुत्व स्थापित करना
+(4) पिष्टपेषण करना
+कही बात को फिर कहना
+184. वर्तनी की दृष्टि से दिए गए वाक्य के
+किस अंश में त्रुटि है पहचान करें-
+मध्यकालीन काव्य में केशवदास की
+स्थिति बहुत कुछ उनके पांडित्य और
+तज्ज्नय आतंक के कारण है।
+(1) आतंक के कारण है।
+(2) उनके पांडित्य और तज्ज्नय
+(3) मध्यकालीन काव्य में केशवदास
+अच्छी तरह
+-
+(4) की स्थिति बहुत कुछ
+185. निम्नलिखित गद्य भाग में अतिरिक्त वाक्य
+'अंकित कीजिए।
+आजकल ड्रोन शब्द सभी के लिए परिि
+चत है। यह बिना पायलट के उड़ने वाला
+विमान है। इंटरनेट प्रोफाइल्स बनाने में
+सक्षम है। इसका नियंत्रण रिमोट कंट्रोल
+द्वारा किया जाता है।
+(1) आजकल ड्रोन शब्द सभी के लिए
+परिचित है।
+( 2 ) यह बिना पायलट के उड़ने वाला
+विमान है।
+4
+(3) इसका नियंत्रण रिमोट कंट्रोल द्वारा
+किया जाता है।
+(4) इंटरनेट प्रोफाइल्स बनाने में सक्षम है।
+186. निम्न में से तखव शब्द पहचानें-
+(1) उड्ड
+(2) उजड्ड
+(3) उद्रत (4) उत्साह
+187. 'काठ की हांडी बार-बार नहीं चढ़ती
+लोकोक्ति का उचित अर्थ बताएँ?
+(1) लकड़ी की हांडी में पकवान संभव
+नहीं।
+(2) कपटपूर्ण व्यवहार एक बार ही संभ
+व है।
+(3) एक गलती को बार बार नहीं दुहराना
+चाहिए
+(4) अच्छा व्यवहार व्यक्ति को सद्गुण
+188. 'मैं इसका यह अर्थ नहीं समझता जो कि
+आप समझ रहे हैं' वाक्य में प्रयुक्त
+अतिरिक्त शब्द है-
+(1) कि (2) यह
+(3) इसका (4) समझ
+189. दिए गए वाक्यांश के लिए सार्थक शब्द
+का चयन करें-
+'जो दूर की बात सोच न सके '
+(1) अनाग्रसोची (2) अदूरदर्शी
+(3) दूरदर्शी (4) अग्रसोची
+190. दिए गए वाक्यांश के लिए निम्न में से
+एक शब्द होगा-
+'जिसकी कामना पूर्ण हो चुकी हो'
+(1) पूर्णांक (2) पूर्णकाम
+(3) संतुष्ट
+(4) संन्यासी
+निर्देश दिए गए गद्यांश के आधार पर
+निम्नांकित प्रश्नों के उत्तर दीजिए-
+परवर्ती जैन साहित्य में रास ग्रंथों की प्र.
+चुरता दिखाई पड़ती है। वस्तुतः रास नृत्य गीत
+और अभिनय के सम्पृक्त मनोभाव को सूचित
+करता है। रूप गठन की दृष्टि से प्रबंध और
+मुक्तक दोनों में रास काव्य लिखे गए हैं। प्रमुख
+रास ग्रंथों में 'भरतेश्वर बाहुबली रास' (1184
+ई। ), 'चंदनबाला रास' तथा 'उपदेश रसायन
+रास' के नाम गिनाये जा सकते हैं। 'भरतेश्वर
+बाहुबली रास' शालिभद्र सूरि की रचना है। इसे
+हम कथा काव्य कह सकते हैं जिसमें कथा और
+गायन का विशिष्ट सम्मिश्रण है। इसमें रचनाकार
+ने हिंसा का विरोध किया है। 'चंदनबाला रास '
+में कवि आसगु ने नारी जीवन की करुणा को
+बड़ी सहृदयता से रचा है। इस काव्य से पता
+K5605/575
+
+SOLVED PAPER: 26
+चलता है कि सामंती समाज में नारी की स्थिति
+कितनी दयनीय होती थी। रास काव्य में दूसरे
+प्रकार की रचना का उद्देश्य साहित्य का अंग है।
+इस प्रकार के रास साहित्य में सामाजिक व्यवस्था
+को सामने रखकर गृहस्थ को अपने धर्म का
+पालन करने का उपदेश दिया जाता था। जिनदत्तसूरि
+का उपदेश रसायन रास' इसी प्रकार की कृति
+है। इसका काव्य रूप चर्चरी कहा गया है। जैन
+साहित्य के मुक्तक काव्य में फागु की रचना भीमें
+मिलती है। फागु का संबंध फाल्गुन से है। वास्तव
+में फागु लोकगीत है। राजशेखर कृत 'नेमिना.
+थफागु' फागु काव्य का श्रेष्ठ उदाहरण है।
+191. गद्यांश के लिए उपयुक्त शीर्षक होगा -
+(1) जैन मुक्तक साहित्य
+(2) जैन पौराणिक तथा चरित काव्य
+(3) जैन रहस्यात्मक साहित्य
+(4) जैन रास साहित्य
+192. निम्न में से किस काव्य ग्रंथ में सामंती
+समाज में स्त्री की दुर्दशा पर प्रकाश
+डाला गया है?
+(1) नेमिनाथ फागु
+(2) भारतेश्वर बाहुबली रास
+(3) चंदनबाला रास
+(4) उपदेशरसायन रास
+193. 'भारतेश्वर बाहुबली रास' के रचयिता
+निम्न में से हैं-
+(1) जिनदत्त सूरि (2) आसगु
+(3) राजशेखर (4) शालिभद्र सूरि
+194. 'उपदेश रसायन रास' का काव्य रूप
+निम्न में से है-
+(1) फागु
+(2) चर्चरी
+(4) रमैनी
+(3) हिंडोला
+195. 'गृहस्थ' का विलोम शब्द निम्न में से
+है-
+(1) अकिंचन
+(2) संन्यासी
+(3) सनातनी
+(4) सन्नत
+निर्देश दिए गए गद्यांश के आधार पर
+निम्नांकित प्रश्नों के उत्तर दीजिए-
+भारतेंदु शिक्षा के जिस मकसद को सर्वोपरि
+बताते हैं। वह है स्वाधीनता के भाव जगाना। वे
+इंग्लैण्ड और यूरोप के लोगों का सभ्यता में हमसे
+बहुत आगे होने का कारण वहाँ प्राथमिक शिक्षा
+के अनिवार्य होने और शिक्षा के मामले सरकार
+ले हाथों में होने को मानते हैं। भारतेंदु स्त्री शिक्षा
+क समर्थक थे और चाहते थे कि उनके लिए
+अलग स्कूल खोले जाएँ। वे गाँव और शहर के
+SOLVED PAPER : 26
+20
+लिए अलग-अलग किस्म की शिक्षा का सुझाव
+देते हैं। बंगला में स्त्री शिक्षा के समर्थन और
+प्रचार हेतु गौरमोहन विद्यालंकार ने 'स्त्री शिक्षा
+विधायक' नामक पुस्तक लिखी। पं। गौरीशंकर
+की रचना 'देवरानी जेठानी की कहानी' में ऐसी
+दो बहुओं की कहानी कही गई है जिसमें से एक
+शिक्षित है और दूसरी अनपढ़। पं श्रद्धाराम
+फिल्लौरी की रचना 'भाग्यवती' को शुक्ल जी ने
+सामाजिक उपन्यास की संज्ञा दी है। इसके 1917
+में प्रकाशित पंचम संस्करण में यह सूचना भी
+प्रकाशित हुई कि इसके लिखे जाने का मकसद
+स्त्री शिक्षा के प्रचार के साथ-साथ बाल विवाह
+का विरोध करना, विवाह में फिजूलखर्ची रोकना
+आदि है। 1882 में प्रकाशित एक अनाम शिक्षित
+महिला द्वारा लिखित 'सीमंतनी उपदेश' को भारतीय
+नारी की आजादी का घोषणापत्र कहा जा सकता
+है। यह स्त्री जाति की क्रांतिकारी चेतना का
+दस्तावेज है। इसने स्त्री शिक्षा के ठोस परिणामों
+को उजागर किया।
+196. 'दस्तावेज' शब्द का अर्थ है-
+(1) ऐतिहासिक लेख्य
+(2) विधिक लेख्य
+(3) साहित्यिक लेख्य
+(4) प्रशंसात्मक लेख्य
+197. निम्न में से किस पुस्तक को 'भारतीय
+नारी की आजादी का घोषणा पत्र' कहा
+-
+गया?
+(1) भाग्यवती
+(2) स्त्री शिक्षा विधायक
+(3) सीमंतनी उपदेश
+(4) देवरानी जेठानी की कहानी
+198. भारतेंदु के शिक्षा संबंधी विचारों के
+संदर्भ में असत्य कथन है -
+(1) उनके अनुसार शिक्षा का सर्वोपरि
+उद्देश्य स्वाधीनता का भाव जगाना
+( 2 ) वह यूरोप के लोगों का सभ्यता में
+आगे होने का कारण प्राथमिक शिक्षा
+का अनिवार्य होना मानते हैं।
+(3) भारतेंदु स्त्री शिक्षा के पक्ष में नहीं थे
+और उनके लिए भिन्न शिक्षा की
+बात करते थे।
+(4) वे गाँव और शहर के लिए अलग-
+अलग प्रकार की शिक्षा के समर्थक
+थे।
+199. निम्न में से स्त्री शिक्षा विधायक' के
+लेखक हैं-
+56 7922
+
+(1) गौरमोहन विद्यालंकार
+(2) डॉ. धर्मवीर
+(3) गौरीशंकर
+( 4 ) श्रद्धाराम फिल्लौरी
+00. 'भाग्यवती' उपन्यास के पंचम संस्करण
+से उसके लिखे जाने का मकसद निम्न में
+से किसे नहीं बताया गया ?से
+(1) स्त्री शिक्षा का प्रचार करना
+(2) स्त्री को पुरुष से अधिक बुद्धिमान
+5
+घोषित करना
+-
+(3) बाल विवाह का विरोध करना
+(4) विवाह में फिजूलखर्ची पर रोक लगाना
+ANSWERS
+1. (3)
+2. (3)
+3. (4)
+4.(3)
+5.(4)
+6. (3)
+7. (4)
+8.(3)
+9. (2) 10. (1) 11. (3)
+12. (4)
+13. (1) 14. (4)
+15. (3)
+16. (1)
+17.(4)
+18. (4) 19. (1)
+20. (4)
+21. (2) 22. (2) 23. (3)
+24. (2)
+25. (3) 26. (4) 27. (2)
+28. (3)
+29. (2) 30. (3) 31. (3)
+32. (2)
+33. (1) 34. (3) 35. (2)
+36. (3)
+37. (1) 38. (4) 39. (3)
+40. (2)
+41. (4) 42. (3) 43. (2)
+44. (3)
+45. (1) 46. (3) 47. (1)
+48.(4)
+49. (1) 50. (1) 51. (4)
+52. (4)
+53. (1)
+54. (3) 55. (4) 56. (1)
+57. (4) 58. (4) 59. (3)
+60. (3)
+61. (1) 62. (1) 63. (2)
+64. (3)
+65. (1) 66. (2) 67. (1)
+68. (2)
+69. (4) 70. (3)| 71. (4)
+72. (2)
+73. (3) 74. (4) 75. (1)
+76. (3)
+77. (2) 78. (1)| 79. (1)
+80. (2)
+81. (4) 82. (4) 83. (2)
+84. (1)
+85. (1) 86. (4) 87. (4)
+88. (4)
+89. (1) 90. (1) 91. (4)
+92. (4
+93. (1) 94. (2) 95. (3)
+96. (4
+97. (3) 98. (4) 99. (4) 100. (3
+101. (3) 102. (4) 103. (1) 104. (4
+105. (3) 106. (3) 107. (1) 108. (4
+109. (1) 110. (2) 111. (4) 112. (S
+113. (2) 114. (3) 115. (2) 116. ()
+117. (1) 118. (1) 119. (2) 120. (4
+K5605/576
+SOLVED PAPER: 26
+121. (4) 122. (4) 123. (4) 124. (4)
+125. (4) 126. (1) 127. (3) 128. (3)
+129. (1) 130. (2) 131. (1) 132. (2)
+133. (2) 134. (4) 135. (3) 136. (2)
+137. (1) 138. (3) 139. (2) 140. (2)
+141. (3) 142. (1) 143. (2) 144. (2)
+145. (1) 146. (3) 147. (4) 148. (3)
+149. (1) 150. (4) 151. (4) 152. (4)
+153. (3) 154. (2) 155. (1) 156. (1)
+157. (2) 158. (2) 159. (4) 160. (4)
+161. (4) 162. (1) 163. (2) 164. (3)
+165. (2) 166. (3) 167. (2) 168. (4)
+169. (3) 170. (4) 171. (2) 172. (3)
+173. (3) 174. (3) 175. (1) 176. (4)
+177. (1) 178. (3) 179. (4) 180. (3)
+181. (2) 182. (4) 183. (1) 184. (2)
+188.(1)
+185. (2) 186. (2) 187. (2)
+189. (1) 190. (2) 191. (4) 192. (3)|
+193. (4) 194. (2) 195. (2) 196. (2)
+197. (3) 198. (1) 199. (1) 200. (2)
+EXPLANATIONS
+1. (3) 1
+Box-K
+2 Box-Z
+23
+3 Box-M
+4 Box-W
+5 Box-A
+6 Box-V
+7 Box-D
+Two boxes-W and A-are kept
+between boxes M and V.
+2. (3) G-K: G is brother of K.
+K #L: K is daughter of L.
+LXRL is wife of R.
+R%N: Ris father of N.
+NxF: N is wife of F.
+0
+0
+•
+-)
+R is father G, K and N.
+3. (4) First and second state-
+ments are Universal Affirma-
+tive (A-type).
+Third statement is Particular
+Affirmative (I-type).
+=)
+5)
+3)
+All seas are planets.
+4)
+B)
+1)
+Some planets are mountains.
+4)
+A+I No Conclusion

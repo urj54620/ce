@@ -1,0 +1,34 @@
+{% extends "cms/base.html" %}
+{% block title %}Application Detail{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>{{ app.requested_role.name }}</h1>
+    <p><strong>Status:</strong> {{ app.get_status_display }}</p>
+    <p><strong>Full name:</strong> {{ app.full_name }}</p>
+    <p><strong>Email:</strong> {{ app.email|default:"—" }}</p>
+    <p><strong>Phone:</strong> {{ app.phone|default:"—" }}</p>
+    <p><strong>Bio:</strong><br>{{ app.bio|linebreaks }}</p>
+    <p><strong>Location:</strong>
+        {{ app.city|default:"" }}
+        {% if app.city and app.state %}, {% endif %}
+        {{ app.state|default:"" }}
+        {% if app.country %}, {{ app.country }}{% endif %}
+    </p>
+
+    {% if app.decision_note %}
+        <hr>
+        <p><strong>Decision note:</strong><br>{{ app.decision_note|linebreaks }}</p>
+    {% endif %}
+</div>
+
+<div class="card">
+    {% if app.status == "DRAFT" %}
+        <a class="btn btn-primary" href="{% url 'cms:application_edit' app.pk %}">Edit Draft</a>
+        <a class="btn btn-secondary" href="{% url 'cms:application_submit' app.pk %}">Submit</a>
+        <a class="btn btn-danger" href="{% url 'cms:application_withdraw' app.pk %}">Withdraw</a>
+    {% elif app.status == "SUBMITTED" %}
+        <a class="btn btn-danger" href="{% url 'cms:application_withdraw' app.pk %}">Withdraw</a>
+    {% endif %}
+</div>
+{% endblock %}

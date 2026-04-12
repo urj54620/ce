@@ -1,0 +1,84 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>{% block title %}PYQ Manager{% endblock %}</title>
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- HTMX -->
+<script src="https://unpkg.com/htmx.org@1.9.12"></script>
+
+{% block extra_head %}{% endblock %}
+
+</head>
+
+<body class="bg-slate-100 min-h-screen text-slate-800">
+
+<!-- NAVBAR -->
+<nav class="bg-white shadow-sm border-b border-slate-200">
+
+<div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+
+<div class="flex items-center space-x-6">
+
+<a href="{% url 'pyq:home' %}" class="text-lg font-semibold text-indigo-600">
+PYQ CMS
+</a>
+
+<a href="{% url 'pyq:pyp_upload' %}" class="text-sm text-slate-700 hover:text-indigo-600">
+Upload PYQ
+</a>
+
+<a href="{% url 'pyq:mock_upload' %}" class="text-sm text-slate-700 hover:text-indigo-600">
+Upload Mock
+</a>
+
+</div>
+
+
+<div class="text-sm text-slate-600">
+
+{% if request.user.is_authenticated %}
+Logged in as {{ request.user.username }}
+{% endif %}
+
+</div>
+
+</div>
+
+</nav>
+
+
+<!-- PAGE CONTENT -->
+<div class="max-w-5xl mx-auto py-10 px-4">
+
+{% if messages %}
+<div class="mb-6 space-y-2">
+
+{% for message in messages %}
+<div class="bg-green-100 text-green-800 px-4 py-3 rounded-xl">
+{{ message }}
+</div>
+{% endfor %}
+
+</div>
+{% endif %}
+
+
+{% block content %}
+{% endblock %}
+
+</div>
+
+
+{% block extra_js %}{% endblock %}
+
+</body>
+</html>

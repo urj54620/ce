@@ -1,0 +1,29 @@
+[project]
+name = "cecms"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=0.84.0",
+    "celery>=5.6.2",
+    "django>=6.0.2",
+    "docling>=2.78.0",
+    "dotenv>=0.9.9",
+    "google-cloud-documentai>=3.11.0",
+    "google-genai>=1.67.0",
+    "google-generativeai>=0.8.6",
+    "hf-transfer>=0.1.9",
+    "img2pdf>=0.6.3",
+    "numpy>=2.4.3",
+    "opencv-python-headless>=4.13.0.92",
+    "pdf2image>=1.17.0",
+    "pdfplumber>=0.11.9",
+    "pillow>=12.1.1",
+    "pyinstaller>=6.19.0",
+    "pypdf>=6.8.0",
+    "pytesseract>=0.3.13",
+    "python-dotenv>=1.2.2",
+    "redis>=7.3.0",
+    "scipy>=1.17.1",
+]

@@ -1,0 +1,54 @@
+<!-- templates/cms/home.html -->
+{% extends "cms/base.html" %}
+{% block title %}Home · CE-CMS{% endblock %}
+
+{% block content %}
+<div class="grid gap-6 lg:grid-cols-2">
+  <div class="rounded-2xl border bg-white p-6 shadow-sm">
+    <h1 class="text-2xl font-semibold tracking-tight">CE-CMS</h1>
+    <p class="mt-2 text-slate-600">
+      A modular content-ops system for onboarding exams: roles → workflows → jobs → audit trail.
+    </p>
+
+    <div class="mt-6 flex flex-wrap gap-3">
+      {% if user.is_authenticated %}
+        <a href="{% url 'cms:dashboard' %}"
+           class="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700">
+          Go to Dashboard
+        </a>
+      {% else %}
+        <a href="{% url 'cms:login' %}"
+           class="rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-semibold hover:bg-slate-50">
+          Login
+        </a>
+        <a href="{% url 'cms:register' %}"
+           class="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700">
+          Register & Apply
+        </a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="rounded-2xl border bg-white p-6 shadow-sm">
+    <h2 class="text-lg font-semibold">How access works</h2>
+    <ol class="mt-3 space-y-2 text-slate-700">
+      <li class="flex gap-3">
+        <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-lg bg-slate-100 text-xs font-semibold">1</span>
+        <span>Create a user account and apply for a role (Contributor / QAE / SME / Exam Head).</span>
+      </li>
+      <li class="flex gap-3">
+        <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-lg bg-slate-100 text-xs font-semibold">2</span>
+        <span>An admin reviews your application in the admin panel.</span>
+      </li>
+      <li class="flex gap-3">
+        <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-lg bg-slate-100 text-xs font-semibold">3</span>
+        <span>On approval, you become a Member and get access to the dashboard.</span>
+      </li>
+    </ol>
+
+    <div class="mt-5 rounded-xl bg-slate-50 p-4 text-sm text-slate-700">
+      <span class="font-medium">Tip:</span> For now, approvals happen via Django Admin → Role Applications.
+    </div>
+  </div>
+</div>
+{% endblock %}

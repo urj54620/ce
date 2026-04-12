@@ -1,0 +1,41 @@
+<!-- templates/cms/dashboard.html -->
+{% extends "cms/base.html" %}
+{% block title %}Dashboard · CE-CMS{% endblock %}
+
+{% block content %}
+<div class="rounded-2xl border bg-white p-6 shadow-sm">
+  <div class="flex flex-wrap items-start justify-between gap-4">
+    <div>
+      <h1 class="text-xl font-semibold">Dashboard</h1>
+      <p class="mt-1 text-sm text-slate-600">
+        Visible only to approved Members.
+      </p>
+    </div>
+
+    <a href="/admin/" class="rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-semibold hover:bg-slate-50">
+      Open Admin
+    </a>
+  </div>
+
+  <div class="mt-6 grid gap-4 sm:grid-cols-2">
+    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+      <h2 class="text-sm font-semibold text-slate-800">Member</h2>
+      <div class="mt-3 space-y-1 text-sm text-slate-700">
+        <div><span class="text-slate-500">Name:</span> {{ member.profile.full_name }}</div>
+        <div><span class="text-slate-500">Username:</span> {{ member.user.username }}</div>
+        <div><span class="text-slate-500">Primary Role:</span> {{ member.primary_role.name }}</div>
+        <div><span class="text-slate-500">Approved At:</span> {{ member.approved_at }}</div>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+      <h2 class="text-sm font-semibold text-slate-800">Next</h2>
+      <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-700">
+        <li>Create WorkTypes + Workflows</li>
+        <li>Create Jobs and assign to roles</li>
+        <li>Show your job queue here</li>
+      </ul>
+    </div>
+  </div>
+</div>
+{% endblock %}

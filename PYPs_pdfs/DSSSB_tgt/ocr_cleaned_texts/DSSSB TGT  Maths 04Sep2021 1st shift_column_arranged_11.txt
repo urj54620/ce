@@ -1,0 +1,934 @@
+DSSSB TC
+EXAM HELD ON 4 SEPTE
+GENERAL ABILITY
+1.
+2.
+Out of the given options, three are similar in a certain
+manner. However, one option is NOT like the other
+three. Select the option which is different from the
+rest.
+(a) F90
+(b) D1F
+(c) E3H (d) A3D
+Find the missing number in the given series:
+125, 102, 81, 62, 45,
+(a) 30
+(b) 31
+(c) 32
+(d) 33
+In the following Venn Diagram, the triangle
+represents 'poets', the circle represents 'teachers' and
+the rectangle represents 'writers'. The number given
+in the diagram represents the number of persons of
+that particular category. How many teachers are
+poets but not writers?
+3.
+(a) 5
+(b) 3
+(c) 9
+(d) 7
+4.
+From the given answer figures, select the one in which
+the question figure is hidden/embedded.
+100
+(a)
+(b)
+GT MATHS
+(c)
+(d)
+5.
+Which of the following cube in the answer figure
+cannot be made based on the unfolded cube in the
+question figure?
+00(
+(a)
+(b)
+(c)
+(d)
+6.
+7.
+Find the wrong term in the given series.
+0, -6, -24, -65, -120, -210
+(a) -210
+(b) -24
+(c) -6
+(d) -65
+Read the following statements and answer the
+question on their basis.
+A B means that A is the mother of B.
+A# B means that A is the father of B.
+A $ B means that A is B's brother.
+A % B means that A is sister of B.
+In expression A $B #C@D, how is B related to D?
+(a) Brother
+(b) Maternal uncle
+(b) Maternal Grandfather
+(d) Father
+8.
+Out of the given options, three are similar in a certain
+manner. However, one option is NOT like the other
+three. Select the option which is different from the
+rest.
+(a)
+(b)
+(c)
+(d)
+9. The loss incurred by selling an article for Rs. 11596 is
+equal to the profit incurred when the same article is
+sold for Rs. 16040. What should be the selling price to
+make 50% profit?
+(a) Rs. 13818
+(b) Rs. 20277
+(c) Rs. 20727
+(d) Rs. 20027
+How many such pairs of letters are there in the word
+"NORM" each of which has as many letters between
+them in the word (in both forward and backward
+directions), as they have between them in the English
+alphabetical series?
+(a) Two
+(b) Four
+(c) Three
+(d) One
+11. The following question is based on the five three-
+digit numbers given below.
+625 463 875 327 136
+If the second and third digits of each of the numbers
+are added, the resulting sum of which of the following
+numbers will not be exactly divisible by 3?
+(a) 463
+(b) 625
+(c) 327
+(d) 875
+12. There are six players Rubi, July, Mitu, Prita, Aman,
+and Rohan in a team. Prita is shorter than only 3
+players. Aman is taller than Rohan but not the tallest.
+Rohan is taller than Prita. Rubi is taller than July.
+July is not the shortest. How many players are taller
+than July?
+(a) 4
+(b) 2 (c) 3
+(d) 1
+13. For selection in IT companies through campus
+placement certain eligibility criteria has been set up.
+Following are some requirements as IT companies
+are looking for some decent candidates for
+recruitment.
+(i) Candidate should have at least 8 CGPA as average
+of all the semester exams. CGPA is the score which
+a student gets in semester exams out of 10.
+(ii) Candidate should not have any backlog in the
+semester exams.
+(iii) Candidate should have done Bachelor of
+Technology in computer science.
+(iv) Candidate should not be less than 21 years of agea
+and also not more than 24 years of age. In the
+case of a student fulfilling all the conditions except
+(a) At (ii) above, a candidate has CGPA of more than
+8.2, then he would be eligible for interview.
+(b) At (i) above, a candidate has managed to score at
+least 7.5 CGPA and has no backlog, then he will
+be eligible for written test.
+In question below, details of one candidate are
+provided. You have to take one of the following course
+of actions based on the conditions given above and
+the information provided in the question and mark
+the number of that course of action as your answer.
+Nishu, a 22-year-old girl has an average CGPA of 8 in
+all semesters and has one backlog. She is a graduate
+in Bachelor of Technology in Mechanical Engineering.
+(a) She will not be selected.
+(b) She will be eligible for written test
+(c) She will be eligible for interview.
+(d) She will be selected.
+14. Which of following is true if the expression M> N <
+D=S<F>I<U is definitely true?
+(a) S<U (b) FN (c) M>S (d) F> M
+15. Complete the following letter series:
+NPY, KNX, HLW,
+(a) EJV (b) FJV
+(c) EKV
+(d) FKV
+16. Select the option that is related to the third term on
+the same basis as the second term is related to the
+first term.
+FM:IJ :: EP:?
+(a) HL
+(b) HM
+(c) MH
+(d) GM
+17. Following are the conditions for selecting a candidate
+for MBA in a top college. The candidate must-
+(i) Be not more than 26 years of age on 1 July 2021.
+(ii) Be a 10th pass with minimum 90% marks.
+(iii) Be a 12th pass in any discipline with minimum
+90% marks.
+(iv) Have secured minimum 70% in Group Discussion.
+(v) Have secured minimum 75% in Personal
+Interview. In the case of candidate who fulfils all
+the conditions except
+(a) At (iii) above, but has secured at least 85% in
+class 12th with science stream,his/her case is to
+be referred to department head of MBA.
+(b) At (v) above, but has secured at least 70% in
+Personal Interview, his/her case is to be referred
+to admission committee.
+In question below, details of one candidate are
+provided. You have to take one of the following
+courses of action based on the conditions given above
+and mark the number of that course of action as your
+answer. All these cases are given to you as on 1st July
+2021.
+Neha scored 87% in 12th in Science stream and 92%
+in 10th class. She scored 75% in personal interview
+and 75% in Group Discussion. She was born on 24th
+April 1997.
+(a) The case is referred to department head of MBA.
+(b) The candidate is not selected.
+(c) The candidate is selected..
+(d) The case is referred to Admission Committee.
+18.
+Out of the given options, three are similar in a certain
+manner. However, one option is NOT like the other
+three. Select the option which is different from the
+rest.
+(a) 21-6
+(b) 46-16 (c) 42-12 (d) 84-24
+19. Six persons A, B, C, D, E and F are sitting in a row
+facing North. B sits to the left of D who sits to the
+immediate right of E. F sits to the immediate left of C
+who sits to the right of D. A sits at the left most
+position. Which of the following option is correct
+about the arrangement?
+(a) C is sitting fifth to the right of B
+(b) A is sitting fifth to the right of F
+(c) E sits third to the left of C.
+(d) F is fourth to the left of B
+20. If a mirror is placed on the line AB, then which of the
+answer figure is the correct mirror image of the given
+figure
+2019
+5019-50ld
+2013 510리
+(a)
+(b)
+(c)
+(d)
+GENERAL AWARENESS
+222
+23.
+21. The Head Office of the United Nations Conference on
+Trade and Development (UNCTAD) is located at:
+(a) Geneva, Switzerland
+(b) Shanghai, China
+(c) Kathmandu, Nepal
+(d) Washington, D.C., United States
+22. Who was the Chairman of the Drafting Committee of
+the Indian Constitution?
+(a) Dr. Sachchidananda Sinha
+(b) Dr. Rajesh Prasad
+(c) Dr. Rajendra Prasad
+ba(d) Dr. B. R. Ambedkar
+Which book the Greek writer Megasthenes wrote?
+(a) Hindu Civilization (b) History of India
+(c) Indus Country
+(d) Indika
+24. Current (As on 22 May 2020) Repo Rate is:
+(a) 0.045
+(b) 0.03
+(c) 0.08
+(d) 0.04
+25. As salt water, what percentage of the earth's water
+is found in oceans?
+(a) 0.97
+(d) 0.57
+(c) 0.67
+(d) 0.99
+26. Bihar is popular for which of the following style of
+paintings?
+(a) Gond
+(b) Warli
+(b) Kalamkari
+(d) Madhubani
+27. The WHO has declared this country as Malaria free.
+Which country is this?
+(a) China
+(b) Japan
+(c) Nepal
+(d) India
+28. Mohiniyattam dance form belongs to which state of
+India?
+(a) Gujarat
+(b) Maharashtra
+(c) Punjab
+(d) Kerala
+29. The ozone layer helps to protect life from which
+harmful radiation?
+(a) Beta radiation
+(b) Ultraviolet radiation
+(c) Ultrared radiation (d) RF radiation
+30. Who is the Indian with the most number of Oscar
+awards?
+(a) Ranveer Singh
+(b) Amir Khan
+(c) Bhanu Athaiya (d) A.R. Rahman
+31. In the Bafta TV Awards 2021 who won the best actress
+(drama) award?
+(a) Molly Windsor (b) Hayley Squires
+(c) Billie Piper
+(d) Michaela Coel
+32. According to researchers from Spain, which Vitamin
+supplements can decrease the Covid-19 admission
+rate in ICU?
+(a) D
+(b) A
+(c) B12
+(d) C
+33. The name of the National sports of Pakistan is:
+(a) Hockey
+(b) Cricket
+(c) Football
+(d) Volleyball
+34. Which female won the Nobel Peace Prize in 2014?
+(a) Marie Curie
+(b) Mother Teresa
+(c) Malala Yousafzai (d) Louise Glück
+35. Select the right location of World's longest river.
+(a) Europe
+(b) Asia
+(c) Africa
+(d) America
+36. Sixteen great powers (Mahajanpadas) existed in
+which century?
+(a) 3rd and early 4th centuries BC.
+(b) 8th and early 9th centuries BC.
+(c) 7th and early 6th centuries BC.
+(d) 1st and early 2nd centuries BC.
+37. Which is the first anti-satellite (ASAT) missile has
+tested by India?
+(a) Mission Bhakti (b) Mission Shakti
+(c) Mission Ganga (d) Mission Shanti
+38. In 1985, Olympics (National Games) were held in
+which city of India?
+(a) New Delhi
+(b) Surat
+(c) Bombay
+(d) Kochi
+39. Who is the Vice-president of India (as on August
+2021)?
+(a) Venkaiah Naidu
+(b) Bhairon Singh Shekhawat
+(c) Kocherli Raman Narayanan
+(d) Mohammad Hamid Ansari
+40. The cooking gas acronym LPG stands for:
+(a) Light petroleum gas
+(b) Loose petroleum gas
+(c) Liquefied petroleum gas
+(d) Liquefied purpose gas
+ARITHMETIC ABILITY
+41.
+A man sold two tables for Rs. 55450 each. On one he
+gains 18% and on the other he loses 18%. What is the
+gain or loss percentage in the entire transaction?
+(a) 3.2% loss
+(b) 3.4% gain
+(c) 3.24% loss
+(d) 3.42% gain
+What is the single equivalent discount of 16%, 20%
+and 24% successive discounts?
+(a) 48.39% (b) 48.90% (c) 48.00% (d) 48.93%
+42.
+43. There are three numbers given: 27, 42, 57. Find the
+largest number that divide and give a remainder of
+10, 8 and 6.
+(a) 17
+(b) 11
+(c) 19
+(d) 13
+44. In a school trip, the ratio of students to teachers are
+16:1. What is the number of teachers required in the
+trip if there are 112 students?
+(a) 6
+(b) 8 (c) 5
+(d) 7
+45. There are 3 numbers. If second number is 7 times the
+third number and second number is twice the first
+number. The average of 3 numbers is 23. What is the
+smallest number?
+(a) 6
+(b) 21
+(c) 3
+(d) 12
+46. Suresh can do a piece of work in 9 days and Nimesh
+can do the same work in 18 days. They both work
+together for 4 days and Suresh left after that, how
+long will now Nimesh take to complete the work?
+(a) 6 days
+(b) 4 days
+(c) days
+(d) 7 days
+47. The simple interest and compound interest on a
+certain sum of money is Rs. 80100 and Rs. 81902.25.
+The duration for which the interest was calculated is
+2 years. Find the sum of money?
+(a) Rs. 900000
+(b) Rs. 980000
+(c) Rs. 800000
+(d) Rs. 890000
+48.
+A man sold an article at Rs. 279 at a loss of 10%. What
+would be the gain percentage if he sells the same
+article at Rs.
+(a) 19%
+(b) 18%
+(c) 20%
+(d) 21%
+s. 372?
+49.
+The sum of cube of 3 numbers that are in the ratio
+4:5:6 is 50625. What are the numbers?
+(a) 25, 20, 30
+(b) 20, 30, 25
+(c) 20, 25, 30
+(d) 30, 25, 20
+50.
+What is the average number of students in maths
+subject?
+Maths
+English
+Science
+400-
+356
+350-
+314
+300
+280
+324
+303
+299
+300-
+288
+250-
+246
+Number of Students
+200-
+150-
+100-
+50-
+School A
+School B
+School C
+School
+(a) 295
+(b) 290
+(c) 279
+(d) 297
+51.
+Find the quotient when the biggest 4-digit number
+divisible by 16 is divided by 28.
+(a) 375
+(b) 356
+(c) 350
+(d) 370
+52. A train is 135m long. The speed of the train is 45kmph.
+How many seconds will the train take to pass a pole?
+(a) 10 secs
+(b) 10.8 secs
+(c) 11 secs
+(d) 11.8 secs
+53. 11 people went on a lunch together to a hotel. The
+expenses for 10 of them is Rs. 400 each. The expense of
+10th person is Rs 100 more than the average of all the
+11 people. What is the expense of the 11th person?
+(a) 510 rupees
+(b) 410 rupees
+(c) 490 rupees
+(d) 500 rupees
+54. 30% of a number is 12 more than 1/6th of that number.
+What is that number?
+(a) 90
+(b) 60
+(c) 70
+(d) 80
+55. Convert the following into fractions:
+2.0006, 4.0088
+(a) 10003/5000, 5000/1250
+(b) 10003/5000, 5011/1520
+(c) 10003/2500, 5011/1250
+(d) 10003/5000, 5011/1250
+56. A sphere of diameter 18 cm is drawn into a wire of
+1cm radius. What is the length of the wire?
+(a) 927 cm
+(b) 792 cm
+(c) 972 cm
+(d) 729 cm
+57. Find the smallest 4 digit number when divided by
+15, 24, 30 leaves a common remainder 9.
+(a) 1209
+(b) 1203 (c) 1201 (d) 1200
+58. What percent 12 mm is of 18 cm?
+(a) 7.0%
+(b) 6.67%
+(c) 6%
+(d) 6.7%
+59. If p/q-7/4 then what is (p²-q²)/(p²+q²)?
+(a) 0.50
+(b) 0.49
+(c) 0.52
+(d) 0.51
+60. The graph shows the production of cars in different
+countries over two year. In how many countries the
+production of car has increased by less than 10% in
+the year 2020 over the last year?
+2019 2019
+860-
+848
+840
+838
+834
+840-
+820-
+774
+Production of cars
+800-
+780-
+760-
+740-
+754
+744
+744
+736
+770
+720-
+700-
+680-
+India
+China
+Nepal
+Pakistan Sri Lanka
+Country
+(a) 1
+(b) 3
+(c) 4
+(d) 2
+GENERAL ENGLISH
+61. Select the most appropriate meaning of the given
+proverb.
+Shards bring luck
+(a) A single positive event does not mean that the
+turnaround has been made.
+(b) The younger ones let the older ones go first.
+(c) A favour is followed by a consideration.
+(d) If something breaks, you will be lucky.
+62. Select the most appropriate meaning for the word
+given below.
+Torrent
+(a) Sudden cyclone.
+(d) A surprise violent attack.
+(c) Single track carved out of the mountain.
+(d) A violent or forceful flow of fluid.
+63. Select the word that is similar in meaning
+(SYNONYM) to the word given below.
+LIBERTY
+(a) REFUSAL
+(b) INCARCERATION
+(c) AUTARCHY
+(d) DEPENDENCE
+64. Some parts of a sentence have been jumbled up, and
+labelled P, Q, R and S. Select the option that gives the
+correct sequence in which these parts can be
+rearranged to form a meaningful and grammatically
+correct sentence.
+The EE British Academy Film Awards
+P. British Academy of Film and
+Q. or BAFTA Film Awards are presented in
+R. Television Arts (BAFTA) to honour the
+S. an annual award show hosted by the best British
+and international contributions to film.
+(a) RQSP (b) PQRS (c) QSPR (d) SRQP
+65. Select the word that is similar in meaning
+(SYNONYM) to the word given below.
+PRIVILEGE
+(a) RESPONSIBILITY (b) DETRIMENT
+(c) DISPENSATION (d) PREROGATIVE
+66. Select the word segment that substitutes the
+bracketed word segment correctly and completes the
+sentence meaningfully. Select the option 'No
+correction required' if the sentence is correct as given.
+I'm keenly aware of (Principal of Priority, that states;
+you should) know the difference between what is
+urgent and what is important, and, you must do
+what's important first.
+(a) the Principal of Priority, which states; you must
+(b) that Principle of Priority, which states; you
+should
+(c) the Principle of Priority, which states that you
+must
+(d) No correction required.
+67. The sentence below has been divided into three parts.
+Select the part of the sentence that has an error. If the
+sentence has no error, select the option 'No Error'.
+The first preliminary criteria to be fulfilled before /
+the state can claim moral right to fight against all
+these things is that the young /generation should be
+afforded facilities for contracting an early marriage.
+(a) The first preliminary criteria to be fulfilled before
+(b) the state can claim moral right to fight against
+all these things is that the young
+(c) No Error
+(d) generation should be afforded facilities for
+contracting an early marriage.
+68. Fill in the blank with the most appropriate choice.
+They offered
+and manifestly crazy productions
+to their amazed contemporaries.
+(a) moony
+(b) incomprehensive
+(c) lackadaisical
+(c) inert
+69. The question below consist of a set of labelled
+sentences. Out of four options given, select the most
+logical order of the sentences which form a
+paragraph.
+The Grammys had their origin in the Hollywood
+Walk of Fame project in the 1950s.
+P. They determined to rectify this by creating
+awards given by their industry similar to the
+Oscars and the Emmys.
+Q. After deciding to go forward with such awards,
+a question remained what to call them.
+R. One working title was the 'Eddie', to honour
+Thomas Edison, the inventor of the phonograph.
+S. As recording executives on the Walk of Fame
+committee compiled a list of significant recording
+industry people who might qualify for a Walk of
+Fame star, they realized that many leading people
+in their business would not earn a star on
+Hollywood Boulevard.
+Eventually, the name was chosen after a mail-in
+contest whereby approximately 300 contestants
+submitted the name 'Grammy', with the earliest
+postmark from contest winner Jay Danna of New
+Orleans, Louisiana, as an abbreviated reference to
+the gramophone.
+(a) PQRS (b) RSQP (c) QSRP (d) SPQR
+70.
+Select the word segment that substitutes (replaces)
+the bracketed word segment correctly and completes
+the sentence meaningfully. Select the option 'no
+correction required' if the sentence is correct as given.
+Our values determine (those metrics under which
+we measure) ourselves and everyone else.
+(a) the metrics from which we measure
+(b) those metrics from which we measure
+(c) No correction required.
+(d) the metrics by which we measure
+71. Select the most appropriate meaning of the given
+idiom.
+Loose talk
+(a) Uninhibited, indiscreet talk or conversation.
+(b) Behaving freely. (c) Keeping secrets.
+(d) Treat someone badly.
+72. The sentences below are not complete. There are four
+options for each question.
+Choose the best word to complete the sentence
+The best other workers can give is to fight
+together for better pay ourselves.
+(a) dissemination
+(b) adoption
+(c) discord
+(d) solidarity
+73. The sentence below has been divided into three parts.
+Select the part of the sentence that has an error. If the
+sentence has no error, select the option 'No Error'.
+Only after such preparatory measures-if/necessarily
+spreading over a period of many years- will public /
+attention and public resolution be fully aroused.
+(a) No Error
+(b) necessarily spreading over a period of many
+years will public
+(c) attention and public resolution be fully aroused.
+(d) Only after such preparatory measures- if
+74. Select the word that is opposite in meaning
+(ANTONYM) to the word given below.
+HYPOCRITE
+(a) INGENUOUS
+(b) CHARLATAN
+(c) IMPOSTER
+(d) PHONY
+75. Four words are given, out of which only one word is
+spelt correctly. Choose the correctly spelt word.
+(a) RECCESION
+(b) RECESION
+(c) RECESSION
+(d) RECCESSION
+Direction (Q.No. 76-80): A passage is given with 5
+questions following it. Read the passage carefully and
+choose the best answer to each question out of the four
+alternatives.
+Most people use social media in one form or another. While
+there is nothing inherently wrong with that, and while
+social media can sometimes be beneficial, it's important to
+be aware that social media is associated with a number of
+issues and potential dangers, including stress, anxiety,
+loneliness, and depression. Understanding the dangers of
+social media is important, both so you can deal with them
+yourself, and so you can help others deal with them. As
+such, in the following article you will learn about the issues
+that are associated with social media, see who is most
+vulnerable to them, and find out what you can do to deal
+with them effectively. There are many reasons why people
+keep using social media even when it's bad for them, and
+these reasons vary across individuals and across
+circumstances. One notable reason why people continue
+to use social media even though it affects them negatively
+is that they're simply unaware of its harmful influence.
+Furthermore, in some cases, people are aware of the harmful
+influence that social media has on them, but they don't
+care enough about these dangers to want to change their
+behaviour. However, many people continue to use social
+media even though they know it's bad for them and even
+though they want to stop, because they're psychologically
+predisposed to keep using it. For example, one study found
+that people keep using Facebook despite the fact that it
+makes them feel bad, because they keep expecting it to make
+them feel better.
+76. Three assertions are given below (A, B & C) on the
+basis of your understanding of the passage, which
+one of the options is correct?
+A. There are a number of potential dangers and
+issues associated with social media.
+B. People continue using social media despite
+knowing its ill effects.
+C. People use Facebook with the expectation that it
+will make them feel better.
+(a) All are correct. (b) B & C are correct.
+(c) Only B is correct. (c) A & B are correct
+77. On the basis of your reading of the above passage,
+select the most appropriate heading for the same.
+(a) Dangers of Social Media and How to Avoid Them
+(b) Subconscious Mind
+(c) Ban Facebook
+(d) Life threatening effects of social media
+78. What is the meaning of 'psychologically predisposed'
+from the above passage?
+(a) Mentally or emotionally inclined to the use of
+social media.
+(b) Mentally preoccupied with the contents of social
+media.
+(c) Emotionally or mentally unavailable to other
+people around them.
+(d) Emotional addiction to the use of social media.
+79. Three assertions are given below (A, B & C) on the
+basis of your understanding of the passage, which
+one of the options is correct?
+A. Understanding the dangers of social media is
+important so that one can help themselves and
+others around them.
+B. People do not care enough about the dangers of
+social media so as to change their own behaviour.
+C. Social media is always unhealthy and dangerous.
+(a) A & B are correct (b) B & Care correct.
+(c) Only A is correct. (d) All are correct.
+80. Which of the following is not associated with health
+issues and potential dangers of using social media?
+(a) Anxiety
+(b) Sleeplessness
+(c) Depression
+(d) Stress
+GENERAL HINDI
+81.
+(a) इत्यादी
+निम्नलिखित प्रश्न में में, चार विकल्पों में से उस विकल्प का चयन
+करें जो दिए गए लोकोक्ति का सही अर्थ हो।
+टके की मुर्गी नौ टके महसूल
+(a) कम कीमती वस्तु अधिक मूल्य पर देना
+(b) परिणाम कुछ नहीं निकलना, बात वहीं की वहीं रहना
+(c) धन-दौलत से ही सब कार्य सिद्ध होते हैं।
+(d) शांत प्रकृति वाला मनुष्य क्रोधी मनुष्य को हरा देता है।
+82. निम्नलिखित प्रश्न में, चार विकल्पों में से उस विकल्प का चयन करें
+जो दिये गए संधि-विच्छेद शब्द का सही संधि का विकल्प हो ।
+इती + आदि -
+(b) इत्याद
+(c) इत्यदि
+(d) इत्यादि
+83. निम्नलिखित प्रश्न में, चार विकल्पों में से उस विकल्प का चयन करें
+जो शुद्ध शब्द का सही विकल्प हो ।
+(a) अनुदित (b) सार्वजनिक (c) आधुनीक (d) मोलिक
+निम्नलिखित प्रश्न में, चार विकल्पों में से उस विकल्प का चयन करें
+जो दिए गए मुहावरे का सही विकल्प हो ।
+अढाई दिन की हुकूमत
+(a) कुछ दिनों की शानो-शौकत
+(b) मौत के समीप होना
+(c) मौके की तलाश में होना
+(d) बात से फिर जाना
+85. निम्नलिखित प्रश्न में, चार विकल्पों में से उस विकल्प का चयन करें
+जो दिए गए शब्द का समानार्थी शब्द नहीं है।
+दिल्लगी -
+(a) तरफ
+(b) परिहास (c) मजाक
+निम्नलिखित प्रश्न में में, चार विकल्पों में से उस विकल्प का चयन
+करें जो दिये गए संधि शब्द का सही संधि-विच्छेद का विकल्प हो ।
+84.
+(d) ठिठोली
+86.
+87.
+(a) तैराक
+(c) भारी
+88.
+89.
+वधूर्जा
+(a) वधू + और्जा
+(b) वधू + ऊर्जा.
+(c) वधू + ओर्जा
+(d) वधू + उर्जा
+निम्नलिखित प्रश्न में, चार विकल्पों में से उस विकल्प का चयन करें
+जो उपसर्ग शब्द का सही विकल्प हो ।
+(b) सहर्ष
+(d) दयावंत
+निम्नलिखित प्रश्न में, चार विकल्पों में से उस विकल्प का चयन करें
+जो दिए गए वाक्य के प्रकार के भेद का सही विकल्प है।
+अब आप जा सकते हैं
+(a) इच्छावाचक
+(b) संकेत वाचक
+(c) विस्मयादि वाचक
+(d) आज्ञावाचक वाक्य
+निम्नलिखित प्रश्न में, चार विकल्पों में से उस विकल्प का चयन करें
+जो दिए गए वाक्य के भेद का सही विकल्प है।
+रीना अस्वस्थ होने के कारण कल विद्यालय नहीं गई थी ।
+(a) विधान वाचक वाक्य (b) सरल वाक्य
+(c) संयुक्त वाक्य
+(d) मिश्र वाक्य
+90. निम्नलिखित प्रश्न में, चार विकल्पों में से उस विकल्प का चयन करें
+जो दिये गए शब्द का सही तत्सम शब्द है।
+उलाहना
+(a) उपालंभ
+(b) शिकायत
+(c) शिकवा
+(d) अवक्षेपण
+91. निम्नलिखित प्रश्न में, चार विकल्पों में से उस विकल्प का चयन करें
+जो दिए गए वाक्य के काल के भेद का सही विकल्प है।
+लड़कियां गाना रही हैं।
+(a) पूर्ण भूत काल
+(b) सामान्य वर्तमान काल
+(c) अपूर्ण वर्तमान काल (d) संभाव्य भविष्यत् काल
+92. निम्नलिखित प्रश्न में, चार विकल्पों में से उस विकल्प का चयन करें
+जो दिए गए शब्द-युग्म का सही अर्थ वाला विकल्प हो ।
+ताप- तप
+(d) अज्ञ, शोभा
+(a) सधवा, सनातन
+(b) कंधा, आग
+(c) आंच, तपस्या
+93. निम्नलिखित प्रश्न में, चार विकल्पों में से उस विकल्प का चयन करें
+जो सही विराम चिह्न युक्त वाक्य का सही विकल्प है।
+(a) पानी पीकर राधा की माँ बोली- महाराज, इसमें तो दवाई की
+गंध आ रही है। "
+(b) पानी पीकर राधा की माँ बोली- “महाराज, इसमें तो दवाई की
+गंध आ रही है;
+(c) पानी पीकर राधा की माँ बोली- “महाराज, इसमें तो दवाई की
+गंध आ रही है। "
+(d) पानी पीकर राधा की माँ बोली- “महाराज, इसमें तो दवाई की
+गंध आ रही है।
+94. निम्नलिखित में से सही तद्भव तत्सम युग्म की पहचान कीजिये।
+(a) कूदना- कुक्षि
+(b) कंकती- कंघी
+(c) इलायची- अम्लिका
+(d) कई-कति
+95. निम्नलिखित प्रश्न में, चार विकल्पों में से उस विकल्प का चयन करें
+जो वाक्यांश के लिए प्रयुक्त एक शब्द का सही विकल्प हो ।
+दुसरों के काम में हाथ डालना
+(b) हस्तक्षेप
+(a) पाथेय
+(c) अडंगा
+(d) चालबाज
+निर्देश (प्र.सं. 96-100 ): नीचे दिए गए गद्यांश को ध्यानपूर्वक पढ़ें और
+पूछे गए प्रश्नों का सर्वोत्तम उत्तर चुनें।
+अहिंसा और कायरता कभी साथ नहीं चलती। मैं पूरी तरह शस्त्र-सज्जित
+मनुष्य के हृदय से कायर होने की कल्पना कर सकता हूँ। हथियार रखना
+कायरता नहीं तो डर का होना तो प्रकट करता ही है, परन्तु सच्ची अहिंसा
+शुद्ध निर्भयता के बिना असम्भव है।
+क्या मुझमें बहादुरों की वह अहिंसा है? केवल मेरी मृत्यु ही इसे बताएगी।
+अगर कोई मेरी हत्या करे और मैं मुँह से हत्यारे के लिए प्रार्थना करते
+हुए
+तथा ईश्वर का नाम जपते हुए और हृदये मन्दिर में उसकी जीती-जागती
+उपस्थिति का भान रखते हुए मरूं तो ही कहा जाएगा कि मुझमें बहादुरों की
+अहिंसा थी। मेरी सारी शक्तियों के क्षीण हो जाने से अपंग बनकर मैं एक
+हारे हुए आदमी के रूप में नहीं मरना चाहता। किसी हत्यारे की गोली मले
+मेरे जीवन का अन्त कर दे, मैं उसका स्वागत करूंगा। लेकिन सबसे ज्यादा
+तो मैं अन्तिम श्वास तक अपना कर्तव्य पालन करते हुए ही मरना पसंद
+करूँगा।
+मुझे शहीद होने की तमन्ना नहीं है। लेकिन अगर धर्म की रक्षा का उच्चतम
+कर्तव्य पालन करते हुए मुझे शहादत मिल जाए तो मैं उसका पात्र माना
+जाऊँगा। भूतकाल में मेरे प्राण लेने के लिए मुझ पर अनेक बार आक्रमण
+किए गए हैं; परन्तु आज तक भगवान ने मेरी रक्षा की है और प्राण लेने का
+प्रयत्न करने वाले अपने किए पर पछताए हैं। लेकिन अगर कोई आदमी यह
+मानकर मुझ पर गोली चलाए कि वह एक दुष्ट का खात्मा कर रहा है, तो
+वह एक सच्चे गाँधी की हत्या नहीं करेगा, बल्कि उस गाँधी की करेगा जो
+उसे दुष्ट दिखाई दिया था।
+उपस्थिति का विलोम शब्द क्या है।
+(a) अनुपस्थिति
+(c) आभाव
+भूतकाल
+में लेखक के साथ क्या हुआ था ?
+(a) सरकार द्वारा पुरष्कार से सम्मानित किया गया था।
+(b) बहुत अत्याचार हुआ था
+(c) उनके ऊपर अनेक बार आक्रमण हुए थे
+(d) अनहोनी हुई थी
+98. अनुच्छेद के लिए उचित शीर्षक दीजिए।
+(a) अहिंसा वादी लेखक (b) निर्भीकता और अहिंसा
+96.
+(c) कमी
+(d) गैरहाजिरी
+97.
+(c) लेखक का अहिंसा आचरण को अपनाना
+(d) बहादुर ही अहिंसा धर्म को अपना सकता है।
+99. अनुच्छेद के अनुसार सच्चे रूप में अहिंसा वादी बनना किसके बिना
+संभव नहीं है?
+(a) निराश्रित हुए बिना
+(b) कायरता के बिना
+(c) असहायता के बिना
+(d) शुद्ध निर्भयता के बिना
+100. लेखक को क्या होने की तमन्ना नहीं है?
+(a) जीने की
+(c) जीवन में अहिंसावादी होने की
+(d) बड़ा क्रांतिकारी
+(b) शहीद
+ANSWERS
+4.(d)
+34. (c) 3
+35.(c)
+1.(b)
+2.(a) 3.(b)
+5.(d) 6.(d) 7.(b)
+8.(d) 9.(c) 10.(a) 11.(b) 12.(a) 13.(a) 14.(b)
+15.(a) 16.(b) 17.(a) 18.(b) 19.(c) 20.(b) 21.(a)
+22.(d) 23.(d) 24.(d) 25.(a) 26.(d) 27.(a) 28.(d)
+29.(b) 30.(d) 31.(d) 32.(a) 33.(a)
+36.(c) 37.(b) 38.(a) 39.(a) 40.(c) 41.(c) 42.(d)
+43.(a)a
+) 44.(d) 45.(a) 46.(a) 47.(d) 48.(c) 49.(c)
+50.(d) 51.(b) 52.(b) 53.(a) 54.(a) 55.(d) 56.(c)
+57.(a) 58.(b) 59.(d) 60.(a) 61.(d) 62.(d) 63.(c)
+64.(c) 65.(d) 66.(c) 67.(a) 68.(b) 69.(d) 70.(d)
+71.(a) 72.(d) 73.(b) 74.(a) 75.(c) 76.(a) 77.(a)
+78.(a) 79.(a) 80.(b) 81.(a) 82.(d) 83.(b) 84.(a)
+85.(a) 86.(b) 87.(b) 88.(d) 89.(b) 90.(a) 91.(c)
+92.(c) 93.(c) 94.(d) 95.(b) 96.(a) 97.(c) 98.(a)
+99.(d) 100.(b)
+HINTS & SOLUTIONS
+1.(b) The pattern followed here is:
+The middle number is the difference between
+the positions of the alphabets.
+F90 15 6=9
+D1F6-4-2
+E3H 8-5=3
+A3D 4-1-3
+.. D1F is odd one here.
+2.(a) Pattern of the given series is;
+125, 102, 81, 62, 45, 30
+LL AL AL L
+-23 -21 -19 -17 -15
+3.(b) Since, rectangle represents 'writers'. therefore the
+number comes in both circle and triangle but not
+in rectangle, represents the teachers who are poets
+but not writers.

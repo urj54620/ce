@@ -1,0 +1,158 @@
+{% extends "cms/base.html" %}
+{% block title %}Review Application #{{ application.id }} — CMS Staff{% endblock %}
+
+{% block content %}
+<div class="page-narrow">
+  <div class="page-header">
+    <div class="page-header-left">
+      <div class="page-label">staff · review <span class="mono">#{{ application.id }}</span></div>
+      <h1>{{ application.full_name }}</h1>
+    </div>
+    <div style="display:flex;gap:8px;align-items:center">
+      <span class="badge badge-{{ application.status|lower }}">{{ application.get_status_display }}</span>
+      <a href="{% url 'cms:review_queue' %}" class="btn btn-secondary btn-sm">← Queue</a>
+    </div>
+  </div>
+
+  <!-- Applicant info -->
+  <div class="card" style="margin-bottom:16px">
+    <div class="card-header"><h3>Applicant</h3></div>
+    <div class="card-body">
+      <div class="dl-grid">
+        <span class="dl-label">Username</span>
+        <span class="dl-value mono">{{ application.user.username }}</span>
+
+        <span class="dl-label">Auth Email</span>
+        <span class="dl-value">{{ application.user.email|default:"—" }}</span>
+
+        <span class="dl-label">Date Joined</span>
+        <span class="dl-value mono" style="font-size:12px">{{ application.user.date_joined|date:"d M Y" }}</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application payload -->
+  <div class="card" style="margin-bottom:16px">
+    <div class="card-header">
+      <h3>Application Details</h3>
+      <span class="text-muted" style="font-size:12px">
+        Requested role: <strong class="text-accent">{{ application.requested_role.name }}</strong>
+        <span class="mono">[{{ application.requested_role.code }}]</span>
+      </span>
+    </div>
+    <div class="card-body">
+      <div class="dl-grid">
+        <span class="dl-label">Full Name</span>
+        <span class="dl-value">{{ application.full_name }}</span>
+
+        <span class="dl-label">Email</span>
+        <span class="dl-value">{{ application.email|default:"—" }}</span>
+
+        <span class="dl-label">Phone</span>
+        <span class="dl-value">{{ application.phone|default:"—" }}</span>
+
+        <span class="dl-label">Location</span>
+        <span class="dl-value">
+          {% if application.city or application.state or application.country %}
+            {{ application.city }}{% if application.city and application.state %}, {% endif %}
+            {{ application.state }}{% if application.state and application.country %}, {% endif %}
+            {{ application.country }}
+          {% else %}—{% endif %}
+        </span>
+
+        {% if application.bio %}
+        <span class="dl-label">Bio</span>
+        <span class="dl-value" style="color:var(--text-muted)">{{ application.bio }}</span>
+        {% endif %}
+
+        <span class="dl-label">Submitted</span>
+        <span class="dl-value mono" style="font-size:12px">
+          {% if application.submitted_at %}{{ application.submitted_at|date:"d M Y H:i" }}{% else %}—{% endif %}
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Already reviewed? -->
+  {% if application.reviewed_at %}
+  <div class="card" style="margin-bottom:16px">
+    <div class="card-header"><h3>Decision</h3></div>
+    <div class="card-body">
+      <div class="dl-grid">
+        <span class="dl-label">Decision</span>
+        <span class="dl-value">
+          <span class="badge badge-{{ application.status|lower }}">{{ application.get_status_display }}</span>
+        </span>
+
+        <span class="dl-label">Reviewed by</span>
+        <span class="dl-value">{{ application.reviewed_by }}</span>
+
+        <span class="dl-label">Reviewed at</span>
+        <span class="dl-value mono" style="font-size:12px">{{ application.reviewed_at|date:"d M Y H:i" }}</span>
+
+        {% if application.decision_note %}
+        <span class="dl-label">Note</span>
+        <span class="dl-value" style="font-style:italic;color:var(--text-muted)">{{ application.decision_note }}</span>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+  {% endif %}
+
+  <!-- Decision form -->
+  {% if can_decide and form %}
+  <div class="card">
+    <div class="card-header">
+      <h3>Make a Decision</h3>
+    </div>
+    <div class="card-body">
+      <form method="post" novalidate
+            onsubmit="return confirm('Confirm your decision: ' + document.querySelector('input[name=action]:checked')?.value?.toUpperCase() + '?')">
+        {% csrf_token %}
+
+        {% if form.non_field_errors %}
+        <div class="alert alert-error">{{ form.non_field_errors }}</div>
+        {% endif %}
+
+        <!-- Action radio -->
+        <div class="form-group" style="margin-bottom:20px">
+          <label class="form-label" style="margin-bottom:10px">Decision</label>
+          <div style="display:flex;gap:24px">
+            {% for radio in form.action %}
+            <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:13px">
+              {{ radio.tag }}
+              <span style="font-weight:500">
+                {% if radio.choice_value == 'approve' %}
+                  <span class="text-accent">✓ Approve</span>
+                {% else %}
+                  <span class="text-danger">✗ Reject</span>
+                {% endif %}
+              </span>
+            </label>
+            {% endfor %}
+          </div>
+          {% if form.action.errors %}
+          <span class="form-error">{{ form.action.errors.0 }}</span>
+          {% endif %}
+        </div>
+
+        <!-- Note -->
+        <div class="form-group" style="margin-bottom:20px">
+          <label class="form-label" for="{{ form.decision_note.id_for_label }}">
+            {{ form.decision_note.label }}
+          </label>
+          {{ form.decision_note }}
+        </div>
+
+        <hr class="divider">
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Submit Decision</button>
+          <a href="{% url 'cms:review_queue' %}" class="btn btn-secondary">Cancel</a>
+        </div>
+      </form>
+    </div>
+  </div>
+  {% endif %}
+
+</div>
+{% endblock %}

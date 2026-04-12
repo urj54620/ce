@@ -1,0 +1,102 @@
+{% extends "pyq/pyq-base.html" %}
+
+{% block title %}Upload Mock Paper{% endblock %}
+
+{% block content %}
+
+<div class="bg-white rounded-2xl shadow p-8">
+
+<h1 class="text-2xl font-bold mb-6">
+Upload Mock Test
+</h1>
+
+
+<form method="post" enctype="multipart/form-data" class="space-y-5">
+
+{% csrf_token %}
+
+
+<div>
+<label class="text-sm">Institute</label>
+{{ form.institute }}
+</div>
+
+
+<div>
+<label class="text-sm">Target Exam</label>
+
+<select
+name="target_exam"
+class="w-full border rounded-xl px-3 py-2"
+
+hx-get="{% url 'pyq:load_target_papers' %}"
+hx-target="#target-paper-wrapper"
+hx-trigger="change"
+hx-include="[name='target_exam']"
+
+>
+
+<option value="">Select exam</option>
+
+{% for exam in form.fields.target_exam.queryset %}
+<option value="{{ exam.id }}">{{ exam.name }}</option>
+{% endfor %}
+
+</select>
+
+</div>
+
+
+<div id="target-paper-wrapper">
+{% include "pyq/partials/target_paper_dropdown.html" with papers=form.fields.target_paper.queryset %}
+</div>
+
+
+<div>
+<label class="text-sm">Target Year</label>
+{{ form.target_year }}
+</div>
+
+
+<div>
+<label class="text-sm">Test Code</label>
+{{ form.test_code }}
+</div>
+
+
+<div>
+<label class="text-sm">Test Name</label>
+{{ form.test_name }}
+</div>
+
+
+<div>
+<label class="text-sm">PDF File</label>
+{{ form.pdf_file }}
+</div>
+
+
+<div>
+<label class="text-sm">Total Questions</label>
+{{ form.total_questions_declared }}
+</div>
+
+
+<div>
+<label class="text-sm">Notes</label>
+{{ form.notes }}
+</div>
+
+
+<button
+class="bg-indigo-600 text-white px-6 py-2 rounded-xl hover:bg-indigo-700"
+type="submit"
+>
+Upload Mock Test
+</button>
+
+</form>
+
+</div>
+
+{% endblock %}

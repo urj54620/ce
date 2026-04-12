@@ -1,0 +1,2591 @@
+SET
+DSSSB
+13
+MENTAL ABILITY-1
+1. Three of the following four
+word-pairs are alike in a cer-
+tain way while one is differ-
+ent. Select the odd one from
+the following alternatives:
+(1) Pedology Soil
+(2) Craniology: Skull
+(3) Cytology: Cells
+(4) Haematology: Blood
+2. Three statements are given,
+followed by four Conclusions
+numbered I to IV. Assuming
+the statements to be true,
+even if they seem to be at
+variance with commonly
+known facts, decide which of
+the Conclusions logically
+follow(s) from the given state-
+ments.
+Statements :
+All cycles are vehicles.
+Some vehicles are dustbins.
+All packets are vehicles.
+Conclusions :
+I. Some dustbins are cycles.
+II. Some cycles are packets.
+III. Some vehicles are cycles.
+IV. No cycle is packet.
+(1) Only Conclusions II and III
+follow.
+(2) Either Conclusion II or
+Conclusion IV follows.
+(3) Conclusion III and either
+Conclusion II or IV follow.
+(4) Conclusion III and either
+Conclusion I or IV follow.
+3. Three of the following four
+number-pairs are alike in a
+certain way while one of them
+is different. Select the odd one
+from the following alterna-
+tives :
+(1) 442: 84
+(2) 152:52
+(3) 226:47
+(4) 234 83
+SOLVED PAPE
+DASS GRADE-II P
+Held on: 23.07.201
+4. Five teachers Aarti, Lubna,
+Pratiksha, Rajesh and Vimal
+teach one of the five subjects,
+Physics, Chemistry, Botany,
+Biology and Mathematics.
+Rajesh does not teach Chem-
+istry and Biology. Vimal does
+not teach Physics and Biology.
+Pratiksha does not teach Bi-
+ology and Physics. Lubna
+teaches Botany. Which of the
+following subjects does Aarti
+teach?
+(1) Physics
+(2) Mathematics
+(3) Chemistry
+(4) Biology
+5. Which number will come at
+the place of question-mark in
+the given matrix?
+547499
+62 87 120
+55 116
+?
+(1) 164 (2) 172
+(3) 168 (4) 170
+6. Two different positions of the
+same dice are shown below.
+Which number is opposite to
+the face showing '1' ?
+1
+2
+62
+45
+(1) 5
+(2) 1
+(3) 4
+(4)2
+7. A team of six is to be selected
+from amongst five doctors A,
+B, C, D, and E and five engi-
+neers P, Q, R, S and T in such
+a manner that the team must
+include maximum two engi-
+neers and must satisfy the fol-
+lowing criteria:
+K5605/254
+R
+PRELIM EXAM
+19
+(i) A and D have to be together.
+(ii) B and R cannot go together.
+(iii) P and S cannot go together.
+(iv) Q and R have to be together.
+(v) B and P have to be together.
+Which of the following alter-
+natives may form a team?
+1. BACDQR
+2. PBSCDA
+3. APEDBT
+4. PDABEC
+(1) Only 4
+(2) 1 and 3
+(3) Only 3 (4) 3 and 4
+8. Following are the criteria for
+selection of 'Economics-Lec-
+turer' :
+The candidate must
+1. have completed Ph. D in Eco-
+nomics
+2. be a post-graduate in Eco-
+nomics and have secured at
+least 75% marks
+3. be more than 28 years and
+less than 45 years as on 1st
+January, 2019
+However if the candidate sat-
+isfies all the criteria Except
+(a) at (1) above but has passed
+UGC NET in Economics, the
+case may be referred to the
+Principal
+(b) at (3) above but has secured
+more than 90% marks in MA
+Economics, the case may be
+referred to the Director.
+You have to decide the appro-
+priate course of action. You
+are not to assume anything
+other than the given informa-
+tion and criteria.
+Dr. Yuvraj has passed UGC
+NET and pursuing Ph. D in
+Economics. He was born on
+March 22, 1986. He has se-
+cured 90% marks in Econom-
+ics.
+SOLVED PAPER: 13
+(1) He cannot be selected
+(2) His case is to be referred
+to the Principal
+(3) His case is to be referred
+to the Director
+(4) He can be selected.
+9. Three of the following four let-
+ter-clusters are alike in a cer-
+tain way while one is differ-
+ent. Select the odd one from
+the following alternatives:
+(1) FXOD GRAH
+(2) PILA DOLS
+(3) FIXT: WALI
+(4) LOGI: ORJM
+10. How many triangles are there
+in the given figure?
+-
+(1) 46
+(2) 44
+(3) 45
+(4) 42
+11. Eight persons P, Q, R, S, T,
+U, V and Ware sitting around
+· a circular table facing the cen-
+tre and at equal distance be-
+tween adjacent persons.
+If P is in North-east direc-
+tion, in which direction is S?
+(1) South - East
+(2) North West
+(3) South
+(4) North
+12. Arbuda starts from her house
+and walks 78 metre to the
+west. From there she turns
+right and walks 22 metre.
+Then she turns right and
+walks 32 metre. Again she
+turns right and walks 41
+metre. Then she turns right
+again and walks 34 metre.
+Finally she turns left and
+walks 41 metre. Find the
+shortest distance between the
+present position of Arbuda
+and her house.
+(1) 120 metre (2) 140 metre
+(3) 100 metre (4) 80 metre
+13. Four statements are given fol-
+lowed by three Conclusions.
+The meanings of the symbols
+used are as follows:
+P@Q means P is neither
+smaller nor greater than Q.
+P #23 Q means P is neither
+greater than nor equal to Q.
+P&Q means P is neither
+smaller nor equal to Q.
+P% Qmeans P is not greater
+than Q.
+P $ Q means P is not smaller
+than Q.
+Now, study the following
+statements and decide which
+of the Conclusions is/are
+true ?
+Statements :
+D @ E
+D# A
+A# B
+C & D
+Conclusions:
+I. D $ B
+II. B % D
+III. C & E
+(1) Only Conclusions I and III
+are true
+(2) Only Conclusion I is true
+(3) Only Conclusion III is true
+(4) Only Conclusion II is true
+14. Following are the criteria for
+selection of candidate to the
+post of Doctor.
+The candidate must.
+1. be MD (Medicine) and have
+more than 75% marks
+2. have secured minimum 85%
+marks in MBBS
+3. be more than 32 years and
+less than 45 years as on 1st
+January 2019
+However, if the candidate sat-
+isfies all the criteria Except:
+(a) at (2) above but has secured
+more than 90% marks in MD
+(Medicine), his case may be
+referred to the Head (HR)
+(b) at (3) above but has secured
+90% marks in both MBBS
+K5605/255
+SOLVED PAPER: 13
+and MD (Medicine), his case
+may be referred to the Admin-
+istrative Head.
+You have to decide the appro-
+priate course of action. You
+are not to assume anything
+other than the given informa-
+tion and criteria.
+Dr. Arpit has secured 91%
+marks in both MBBS and MD
+(Medicine). He was born on
+14 January 1979.
+(1) His case may be referred
+to the Head (HR)
+(2) He cannot be selected
+(3) He can be selected
+(4) His case may be referred
+to the Administrative
+Head.
+15. Select the figure from the fol-
+lowing answer figures which
+has similar properties as that
+of the two problem figures:
+Problem Figures :
+Answer Figures:
+(1)
+(2)
+A
+(3)
+(4)
+16. Select the figure from the fol-
+lowing answer figures which
+can complete the given figure
+matrix:
+MA
+A
+?
+(2)
+(3)
+(4)
+SOLVED PAPER: 13
+17. Eight friends K, L, M, N, O,
+P, Q and R are sitting around
+a circular table at equal dis-
+tance between adjacent per-
+sons facing the centre. K is
+sitting just opposite to O. L
+is sitting between M and P. P
+is sitting opposite N. N is to
+the immediate right of K.
+M and Q are sitting opposite
+to each other.
+Which of the following state-
+ments is not true?
+(1) O is sitting between P and Q.
+(2) L is sitting opposite to R.
+(3) L is sitting third to the left
+of K.
+(4) K is sitting between M and N.
+18. Select the number that is re-
+lated to the third number in
+the same way as the second
+number is related to the first
+number.
+2211 10 1423 : ?
+(1) 28
+(2) 29
+(3) 30
+(4) 27
+19. Select the letter-cluster that
+is related to the third letter-
+cluster in the same way as
+the second letter-cluster is
+related to the first letter-clus-
+ter.
+ROGUE: ULJRB: CASUAL
+: ?
+(1) FXVRXO (2) EXVRXO
+(3) FYVRYO (4) FXVQXO
+20. When the given sheet is
+folded, which pattern of the
+dice can be formed?
+&
+!
+-
+<
++
+#
+&
+^
+*
+0444
+#
++
+#
+#
+4
+1
+2
+3
+(1) All 1, 2, 3 and 4
+(2) Only 1 and 3
+(3) Only 2 and 4
+(4) Only 2 and 3
+MENTAL ABILITY-2
+-
+21. A total of 360 students take
+parts in one or more than one
+programmes out of three
+programmes Literature, Mu-
+sic and Dance. Only 15% of
+them take part in all the
+three programmes. The num-
+ber of students taking part in
+any
+two
+or only two
+programmes is 20% of the to-
+tal number. The number of
+students who take part in
+dance only is 28. Find the
+number of students who take
+part in literature only or
+music only.
+(1) 203 (2) 204
+(3) 206
+(4) 202
+22. Which of the following pairs
+of numbers and signs should
+be interchanged to make the
+given equation correct?
+228÷12 x 14 + 38-57 = 129
+(1) 12 and 38, + and
+(2) 12 and 38, x and ÷
+(3) 57 and 38, + and ÷
+(4) 14 and 38, × and ÷
+23. 'A+B' means 'A is daughter of B'.
+'A-B', means 'A is sister of B’.
+'A × B' means 'A is mother of B'.
+'A÷B' means 'A is son of B'.
+'A @ B' means 'A is father of B'.
+If K@O@P-U÷Lx M @
+QN+R then which of the
+following statements is not
+true ?
+(1) O is paternal grandfather
+of Q.
+(2) Q and N are daughters of R.
+(3) L is wife of K.
+(4) U and M are brothers.
+24. Which of the following figures
+when fitted into one another
+can form a square. Select the
+appropriate combination from
+the given ones.
+4 調
+B
+A
+E
+F
+(1) BCEF
+(3) ABCF
+(2) BCDF
+(4) ABDF
+K5605/256
+SOLVED PAPER: 13
+25. Select the correct mirror im-
+age of the given group if the
+mirror is placed to the right
+of the word vertically
+tGuREdfhN98KScd
+(1) Бог>86NrbэЯu t
+(2) Ровеить и
+(3) БеимЬэЯu91
+(4) ьохеитьзя от
+26. Select the option which will
+replace the question-mark (?)
+in the series correctly :
+26, 55, 99, 165, 260, ?
+(1) 393 (2) 391
+(3) 392
+(4) 390
+27. A question is followed by four
+statements numbered I to IV.
+Each statement contains
+some information. Decide
+which of the following state-
+ments is/are sufficient to an-
+swer the question.
+Question:
+How Ragini is related to
+Kartik?
+Statements :
+I. Arpita is mother of Kartik.
+II. Aryan is brother of Veena.
+III. Veena is daughter of Ragini.
+IV. Kartik is father of Aryan.
+(1) Statements II and III to-
+gether are sufficient.
+(2) Statements I and II to-
+gether are sufficient.
+(3) Statements I, II and IV to-
+gether are sufficient.
+(4) Statements II, III and IV
+together are sufficient.
+28. Three of the four words given
+are alike in a certain way
+while one is different. Select
+the odd one from the follow-
+ing alternatives :
+(1) Innovation
+(2) Novelty
+(3) Creativity
+(4) Conventional
+29. Select the option which will
+replace the question-mark (?)
+in the series correctly :
+19, 28, 34, 64, ?
+(1) 129 (2) 131
+(3) 130 (4) 128
+SOLVED PAPER: 13
+30. Three of the four figures
+given are alike in a certain
+way while one is different.
+Select the odd one.
+旧 e
+DOA+O
++00
+(1) (2) (3) (4)
+31. Amongst five articles A, B, C,
+D and E, A is 5 times heavier
+than D; B is three and one-
+half times heavier than C; D
+is two times heavier than E.
+C is three times heavier than
+A. Which of the following
+statements is not true?
+(1) B is heavier than D.
+(2) A is 10 times heavier than E.
+(3) B is 5 times heavier than A.
+(4) C is 15 times heavier than D.
+32. Which of the following figures
+depicts the water image of
+the given figure?
+e GBt
+t5
+152
+(1)
+(2)
+f2
+12 125
+f2
+125
+6 CB
+605
+(3)
+(4)
+12 125
+f2
+12125
+6 CB
+6 CB
+33. Below are given eight clus-
+ters of symbols - numbers,
+three of which are alike. Find
+the three similar clusters.
+(A) #4% 43@8*7*% $34
+% 4
+(B) #4% 43 @ 7^8*% $ 34
+% 4
+(C) #4% 43@7^7*% $34
+% 4
+(D) % 4% 43 @ 7^ 7 * % $34
+% 4
+(E) #4% 43@7^7* % #34
+% 4
+(F) #4% 43@7^7*% $35
+% 4
+(G)#4% 53@7^7*% $34
+% 4
+(H)#4% 43@7^ 7 * % $ 34
+%.4
+(1) B, C and E
+(2) C, F and H
+(3) C, D and H
+(4) A, C and E
+34. In the venn diagram given
+below, the pentagon repre-
+sents 'Doctors'; the triangle
+represents 'salaried persons';
+the rectangle represents
+'women' and the oval repre-
+sents ‘morning walkers'. The
+numbers given in the differ-
+ent segments represent the
+number of persons.
+48
+16 5
+42
+57
+36
+45
+36
+51
+D: 8:45
+10 8
+24
+15
+27
+6 21
+Which of the following state-
+ments is not true?
+(1) The number of such
+woman doctors is 8 who
+are salaried persons but
+not morning walkers.
+(2) The number of such sala-
+ried persons is 24 who are
+morning walkers but nei-
+ther doctors nor women.
+(3) The number of such doc-
+tors is 24 who are morn-
+ing walkers and salaried
+persons but not women.
+(4) The number of such sala-
+ried doctors is 20 who are
+neither women nor morn-
+ing walkers.
+35. Mala is daughter of Lata.
+Vijay is father of Sumit. Divya
+is daughter of Rashmi. Aarti
+is mother of Sumit. The
+mother of Urja is wife of
+Sumit. Divya is wife of the
+only son of Vijay. How Rashmi
+is related to Urja?
+(1) Grandmother (Maternal)
+(2) Grandmother (Paternal)
+(3) Mother
+(4) Granddaughter
+K5605/257
+SOLVED PAPER : 13
+36. Select the option which will
+replace the question-mark (?)
+in the series correctly :
+13, 14, 14, 16, ?, 35
+(1) 32
+(2) 18
+(3) 26
+(4) 28
+37. Select the option that is re-
+lated to the third word in the
+same way as the second word
+is related to the first word.
+CatMew:: Goat:
+(1) Bleat
+(2) Chirp
+(3) Cackle
+(4) Squeak
+38. If in a certain code language
+"TABLOID' is coded as 82,
+then how will PEACOCK be
+coded in the same code lan-
+guage?
+(1) 92
+(2) 91
+(3) 94
+(4)93
+39. Select the figure from the fol-
+lowing in which the figure X
+is a part of it:
+Figure - X
+(1).
+(2)
+(3)
+(4)
+40. Which of the following figures
+will complete of the pattern
+of the given figure?
+?
+(1)
+(2)
+(3)
+(4)
+SOLVED PAPER: 13
+GENERAL AWARENESS-1
+41. Which of the following is not
+correctly matched?
+(1) Equality of opportunity in
+matters of public employ-
+ment: Article 29
+(2) Protection of Life And Per-
+sonal Liberty: Article 21
+(3) Right to freedom of religion:
+Article 26
+(4) Prohibition of discrimina-
+tion: Article 15
+1
+42. The concept of political sov-
+ereignty has been supported
+by
+(1) Plato (2) John Locke
+(3) Austen (4) Rousseau
+43. With which of the following
+dynasties was the famous
+ruler Harshavardhana asso-
+ciated?
+(1) Pratihara
+(2) Pushyabhuti
+(3) Shunga
+(4) Maukhari
+44. Which journalist received
+the V. Krishna Menon award
+2019 in England for his con-
+tribution as pioneer of decol-
+onized journalism?
+(1) GD Robert Govender
+(2) Ravish Kumar
+(3) Rajdeep Sardesai
+(4) Burkha Dutt
+won the men's title of
+Asian Individual Squash
+Championship that was or-
+ganized in Malaysia in May
+2019.
+(1) Tarek Momen
+(2) Harindra Pal Sindhu
+(3) Ramit Tandon
+(4) Saurav Ghoshal
+46. Which amendment of Indian
+constitution is considered as
+anti-defection amendment?
+(1) 52nd amendment
+(2) 74th amendment
+(3) 91st amendment
+(4) 82nd amendment
+45.
+'
+47. Gadgil Commission is relat-
+ed to
+(1) Andaman and Nicobar
+(2) Western Ghat
+(3) Eastern Ghat
+(4) Lakshadweep
+48. By which amendment of the
+Indian constitution was the
+word 'Socialist' added to its
+Preamble?
+(1) 27th amendment
+(2) 36th amendment
+(3) 42nd amendment
+(4) 41st amendment
+49. Which of the following is not
+one of the seats of National
+Green Tribunal (NGT)?
+(1) Pune
+(2) Chennai
+(3) Bhubaneshwar
+(4) Bhopal
+50. Roger Federer made a come-
+back at
+in the ATP
+Men's ranking released in
+May 2019.
+(1) Third rank
+(2) Eighth rank
+(3) Sixth rank
+(4) Second rank
+51. INS Ranjit, a Rajput class de-
+stroyer, was decommissioned
+at
+(1) Mumbai
+(2) Kolkata
+(3) Kochi
+(4) Visakhapatnam
+52. In the context of medieval
+Indian history, the term
+was used for land revenue.
+(1) Iqta
+(2) Zakat
+(3) Jizya (4) Kharaj
+53. Which article authorizes the
+Parliament to protect indi-
+viduals in the service of the
+Union or the State with ref-
+erence to any actions taken
+by them during military
+rule?
+(1) Article 10-11
+(2) Article 33-34
+(3) Article 23-24
+(4) Article 9-10
+K5605/258
+
+SOLVED PAPER : 13
+54. The headquarters of Central
+Pollution Control Board is
+situated at
+(1) Kolkata (2) New Delhi
+(3) Chennai (4) Mumbai
+55. According to the study of In-
+dian Meteorological Depart-
+ment, which of the following
+cyclones in April 2019 was
+the longest-lasting cyclone
+over Bay of Bengal in a cen-
+tury?
+(1) Cyclone Fani
+(2) Cyclone Hud Hud
+(3) Cyclone Gaza
+(4) Cyclone Phailin
+56. Who was appointed as the
+brand ambassador of Myntra
+in 2019?
+(1) Akshay Kumar and Twin-
+kle Khanna
+(2) Abhishek Bachchan and
+Aishwarya Rai
+(3) Virat Kohli and Anushka
+Sharma
+(4) Ritesh Deshmukh and
+Genelia D'Souza
+57. The Harappan site of Lothal
+is situated in
+(1) Rajasthan
+(2) Gujarat
+(3) Haryana
+(4) Punjab
+58. The study of inscriptions is
+known as
+(1) Ethnography
+(2) Epigraphy
+(3) Archaeology
+(4) Numismatics
+59. Where did the meeting of en-
+vironment ministers of G7
+countries for discussing cli-
+mate crisis conclude in May
+2019?
+(1) India
+(2) Japan
+(3) Germany (4) France
+60. Which schedule of Indian
+constitution specifies the
+power, authority and respon-
+sibility of Panchayats?
+(1) Twelfth
+(2) Eleventh
+(3) Ninth
+(4) Tenth
+SOLVED PAPER: 13
+GENERAL AWARENESS-2
+{
+61. Who propounded the Theo-
+ry of Continental Drift in
+1912?
+(1) Antonio Pellegrini
+(2) Arthur Holmes
+(3) Abraham Ortelius
+(4) Alfred Wegner
+62. Paithani is the traditional
+weaving art of
+(1) West Bengal
+(2) Maharashtra
+(3) Bihar
+(4) Karnataka
+63. The first woman honoured
+with Rajiv Gandhi Khel rat-
+na is
+(1) Poonam Yadav
+(2) Karnam Malleswari
+(3) P.T. Usha
+(4) Mary Kom
+64. The aim of Sansad Adarsh
+Gram Yojana is
+(1) Adoption of villages by the
+members of parliament.
+(2) Adoption of teenage girls
+of villages
+(3) Adoption of rural heritage
+(4) Adoption of rural children
+by industrialists
+65. Which state has received GI
+tag for Navara rice variety?
+(1) Uttarakhand
+(2) Telangana
+(3) Chhattisgarh
+(4) Kerala
+66. Fog is a
+(1) Compound
+(2) Element
+(3) Colloid
+(4) Solution
+67. What is the SI unit of lumi-
+nous intensity?
+(1) Ampere (2) Candela
+(3) Mole (4) Kelvin
+68. Which of the following is In-
+dia's first multi-wavelength
+observatory?
+(1) Planck
+(2) Astrosat
+(3) Herschel
+(4) Lemur
+69. The headquarters of Interna-
+tional Court of Justice is lo-
+cated at
+"
+(1) Prague
+(2) Brussels
+(3) The Hague
+(4) Paris
+70. The Kalpakkam Mini Reac-
+tor is operated for
+(1) Radiotherapy
+(2) Cryogen distribution
+(3) Neutron radiograph
+(4) Development of radio iso-
+tope
+71. The duration of Fifth Five
+Year Plan is
+(1) 1956-61
+(2) 1974-79
+(3) 1992-97
+(4) 1980-85
+72. Which of the following is not
+a part of SAARC?
+(1) Afghanistan
+(2) Nepal
+(3) Myanmar
+(4) India
+73. Post-Independence, which
+Economic Model was adop:-
+ed by India?
+(1) Socialist economy
+(2) Mixed Economy
+(3) Closed Economy
+(4) Capitalist Economy
+74. In which city is the National
+Institute of Nutrition locat-
+ed?
+(1) Bengaluru
+(2) Hyderabad
+(3) Pune
+(4) Chandigarh
+75. From which plant is litmus
+obtained?
+(1) Geranium
+(2) Cirsium Vulgar
+(3) Petunia
+(4) Lichen
+76. The first Interplanetary
+space mission of India is
+(1) Mars Orbiter mission
+(2) Venus Orbiter mission
+(3) Jupiter Orbiter mission
+(4) Saturn Orbiter mission
+K5605/259
+SOLVED PAPER: 13
+77. With which of the following
+states is Gotipua dance asso-
+ciated?
+(1) Goa
+(2) Odisha
+(3) Jharkhand
+(4) Assam
+78. The spherical mirror in
+which the reflective surface
+is curved inward is known as
+(1) Opaque mirror
+(2) Plane mirror
+(3) Convex mirror
+(4) Concave mirror
+79. Sanjay Gandhi national
+Park is situated in
+(1) Tamil Nadu
+(2) West Bengal
+(3) Maharashtra
+(4) Odisha
+80. The natural habitat of Os-
+trich is found in
+(1) Africa (2) Asia
+(3) Europe (4) America
+ARITHMETIC ABILITY–1
+81. If the sum of two positive
+numbers is 11.5 and their
+product is 27.54, find the
+smaller number of the two.
+(1) 4.3 (2) 3.4
+(3) 4.5
+(4) 5.4
+82. There are '120 employees in
+a firm. The average weight
+of male employees is 61 kg
+and that of female employ-
+ees is 58 kg. If the average
+weight of all employees is 59
+kg; find the respective ratio
+of the number of males and
+females.
+(1) 2:3 (2) 2:1
+(3) 1:2 (4) 3:2
+83. Sukhadev's salary is Rs.
+980000. If there is no tax
+chargeable upto Rs. 250000
+and upto Rs. 500000, 5% tax
+is charged and upto Rs.
+1000000 20% tax is charged,
+what amount of tax was paid
+by Sukhadev?
+(1) Rs. 2,08,500
+(2) Rs. 1,80,500
+(3) Rs. 2,80,500 !
+(4) Rs. 1,08,500 !
+SOLVED PAPER: 13
+84.1 read
+3
+th part of a book on
+a certain day. On other day I
+5
+read
+3th part of the re-
+maining book. If there are 60
+pages still left to be read,
+how many pages are there in
+the book ?
+(1) 260 (2) 180
+(3) 240 (4) 280
+85. A contractor pays at the rate
+of Rs. 65 per day to his work-
+ers. If a worker is jobless on
+a certain day, Rs. 15 is de-
+ducted from his earlier wag-
+es on that day. A worker got
+Rs. 2150 as total wages after
+70 days. Calculate that for
+how many days the worker
+was jobless ?
+(1) 28 days (2) 25 days
+(3) 30 days (4) 35 days
+86. A sum of Rs. 12400 is distrib-
+uted among Arjun, Babul
+and Chaman such that Arjun
+gets 40% of what Chaman
+2
+gets and Babul gets 3rd of
+what Chaman gets. After dis-
+tribution, Arjun, Babul and
+Chaman donate 10%, 20%
+amd 30% of their shares re-
+spectively. Calculate the to-
+tal donated amount by them.
+(1) Rs. 2,780 (2) Rs. 2,840
+(3) Rs. 2,850 (4) Rs. 2,800
+87. Find the smallest number
+which when diminished by 9,
+is exactly divisible by 12, 18,
+28 and 36.
+(1) 261 (2) 252
+(3) 361 (4) 245
+88. The price of sugar is in-
+creased by 25%. By what per
+cent should the consumption
+of sugar be decreased by a
+family such that the expen-
+diture remains unchanged
+(1) 25% (2) 15%
+(3) 20% (4) 10%
+89. A sum of Rs. 9400 was dis-
+tributed among Arjun, Ban-
+ty and Charu in the inverse
+proportion of 3: 4: 5. Find
+the sum of the shares of Ban-
+ty and Charu.
+(1) Rs. 4,500 (2) Rs. 6,400
+(3) Rs. 7,000 (4) Rs. 5,400
+90. Simplify the following equa-
+tion:
+-
++
+3 2 3 4 9
+5
+×15+2
+5 7 4 7 7
+= ?
+3 8 15 1
+of 7
++2
+4 9 2 4
+-
+-
+3
+(1) JF
+E
+(2)
+677
+22
+655
+32
+(4) 5/65
+(3)
+5
+91. Books were distributed free
+1 of cost among the students
+of a class. The number of
+books got by each student
+was one-sixth of the total
+number of students. If the
+number of students were half
+of their present strength,
+each student would get 18
+books. How many books
+were distributed ?
+(1) 486 (2) 684
+(3) 648 (4) 468
+92. Find the sum of the largest
+4-digit number and the
+smallest 5-digit number
+whose H.C.F is 28.
+(1) 20040 (2) 20024
+(3) 20200 (4) 20020
+93. Solve the following :
+15.6x15.67.8 x 7.8
+= ?
+23.4 x 7.8
+(1) 1
+(2) 31.2
+(3) 23.4 (4) 7.8
+94. The sum of two numbers is
+672 and their HCF is 28. How
+many pairs of such numbers
+can be formed?
+(1) 5
+(2) 3
+(3) 2
+(4) 4
+95. Simplify the following equa-
+tion :
+3
+16.45+of 32-4+2.55
+8
+5
+7x 6.5 of (32.2-3.5) +14.8+7.4(32.2-3.5)+14.8+7.4
+= ?
+(1) 1
+(3) 0
+(2)5
+(4) 2
+K5605/260
+SOLVED PAPER: 13
+96. A woman sells half of her
+stock and half of an apple to
+the first customer, half of the
+remaining stock and half of
+an apple to the second cus-
+tomer. She does the same
+with the third customer. In
+the end she saves 8 apples.
+How many apples did she
+have in the beginning?
+(1) 72
+(2)71
+(3) 61
+(4) 76
+97. A sum of Rs. 2680 was dis-
+tributed among Arindham,
+Badal and Kaveri such that
+3
+Arindham gets
+th of what
+Badal gets and Badal gets
+4
+th of what Kaveri gets.
+Find Badal's share.
+(1) Rs. 900 (2) Rs. 800
+(3) Rs. 700 (4) Rs. 750
+98. There were 50 members in
+a project. Due to joining of
+10 new members to this
+project, the expenditure on
+breakfast per day increased
+by Rs. 210 and the average
+expenditure decreased by Rs.
+9 per day. What was the to-
+tal expenditure per day be-
+fore new members joined?
+(1) Rs. 3,700
+(2) Rs. 3,850
+(3) Rs. 3,750
+(4) Rs. 3,570
+99. Solve the following:
+(536+268)²-(536-268) ²
+?
+536x268
+(1) 4
+(2) 3
+(3) 8
+(4)2
+100.60% of a number is 28 less
+than a century. To convert it
+into a double century, which
+of the following numbers
+should be added to it?
+(1) 120 (2)40
+(3) 80
+(4)60
+SOLVED PAPER: 13
+3
+84. I read
+7
+th part of a book on
+a certain day. On other day I
+read
+5
+th part of the re-
+8
+| maining book. If there are 60
+pages still left to be read,
+how many pages are there in
+the book?
+(1) 260
+(2) 180
+(3) 240
+(4) 280
+85. A contractor pays at the rate
+of Rs. 65 per day to his work-
+ers. If a worker is jobless on
+a certain day, Rs. 15 is de-
+ducted from his earlier wag-
+es on that day. A worker got
+Rs. 2150 as total wages after
+70 days. Calculate that for
+how many days the worker
+was jobless ?
+(1) 28 days (2) 25 days
+(3) 30 days (4) 35 days
+86. A sum of Rs. 12400 is distrib-
+uted among Arjun, Babul
+and Chaman such that Arjun
+gets 40% of what Chaman
+2
+gets and Babul gets
+3rd of
+1
+1
+what Chaman gets. After dis-
+tribution, Arjun, Babul and
+Chaman donate 10%, 20%
+amd 30% of their shares re-
+spectively. Calculate the to-
+tal donated amount by them.
+(1) Rs. 2,780 (2) Rs. 2,840
+(3) Rs. 2,850 (4) Rs. 2,800
+87. Find the smallest number
+which when diminished by 9,
+is exactly divisible by 12, 18,
+28 and 36.
+(1) 261
+(2) 252
+(3) 361
+(4) 245
+88. The price of sugar is in-
+creased by 25%. By what per
+cent should the consumption
+of sugar be decreased by a
+family such that the expen-
+diture remains unchanged?
+(1) 25% (2) 15%
+(3) 20% (4) 10%
+89. A sum of Rs. 9400 was dis-
+tributed among Arjun, Ban-
+ty and Charu in the inverse
+proportion of 3 4 5. Find
+the sum of the shares of Ban-
+ty and Charu.
+(1) Rs. 4,500 (2) Rs. 6,400
+(3) Rs. 7,000 (4) Rs. 5,400
+90. Simplify the following equa-
+tion
+-
+-
++2
+1
+3 2 3 4 9
+5-
+x 15.
++
+5 7 4
+7
+= ?
+3
+8 15
+of 7
++2.
+4 9 2
+72
+14
+655
+(1)
+(2)
+577
+22
+.
+(3)
+(4)
+5
+6
+91. Books were distributed free
+1 of cost among the students
+of a class. The number of
+books got by each student
+was one-sixth of the total
+number of students. If the
+number of students were half
+of their present strength,
+each student would get 18
+books. How many books
+were distributed ?
+(1) 486 (2) 684
+(3) 648
+(4) 468
+92. Find the sum of the largest
+4-digit number and the
+smallest 5-digit number
+whose H.C.F is 28.
+(1) 20040 (2) 20024
+(3) 20200 (4) 20020
+93. Solve the following:
+3
+･
+15.6x15.6 7.8 x 7.8
+= ?
+23.4 x 7.8
+(1) 1
+(2) 31.2
+(3) 23.4 (4) 7.8
+94. The sum of two numbers is
+672 and their HCF is 28. How
+many pairs of such numbers
+can be formed'?
+(1)5
+(2) 3
+(3) 2
+(4) 4
+95. Simplify the following equa-
+tion :
+2
+3
+16.45 of 32-4+2.55
+8
+5
+7x6.5- of (32.2-3.5)+14,8+7.4
+= ?
+(1) 1
+(3) 0
+(2) 5
+(4) 2
+K5605/260
+SOLVED PAPER: 13
+96. A woman sells half of her
+stock and half of an apple to
+the first customer, half of the
+remaining stock and half of
+an apple to the second cus-
+tomer. She does the same
+with the third customer. In
+the end she saves 8 apples.
+How many apples did she
+have in the beginning?
+(1) 72
+(2) 71
+(3) 61
+(4) 76
+97. A sum of Rs. 2680 was dis-
+tributed among Arindham,
+Badal and Kaveri such that
+3
+Arindham gets
+th of what
+5
+Badal gets and Badal gets
+4
+th of what Kaveri gets.
+Find Badal's share.
+.FM
+(1) Rs. 900 (2) Rs. 800
+(3) Rs. 700 (4) Rs. 750
+98. There were 50 members in
+a project. Due to joining of
+10 new members to this
+project, the expenditure on
+breakfast per day increased
+by Rs. 210 and the average
+expenditure decreased by Rs.
+9 per day. What was the to-
+tal expenditure per day be-
+fore new members joined?
+(1) Rs. 3,700
+(2) Rs. 3,850
+(3) Rs. 3,750
+(4) Rs. 3,570
+99. Solve the following:
+(536+(536 
++268)²-(536-268) ²
+= ?
+536x268
+31
+(1) 4
+(2) 3
+(3) 8
+(4)2
+100.60% of a number is 28 less
+than a century. To convert it
+into a double century, which
+of the following numbers
+should be added to it?
+(1) 120
+(3) 80
+(2) 40
+(4)60
+SOLVED PAPER: 13
+ARITHMETIC ABILITY-2
+Directions (101–102): The
+following pie-chart shows the ex-
+penditure of a country on differ-
+ent games during a certain year.
+Study the graph carefully and an-
+swer the questions.
+Hockey
+63°
+Cricket
+81°
+Football:
+JOOOK
+tox
+JOOK
+54°
+Basketball
+50°
+Others
+31°
+Tennis
+45°
+Golf
+36°
+101. If the total expenditure on
+all games in a certain year
+was Rs. 1080000, by what
+amount was the expenditure
+on cricket more than that on
+basketball?
+(1) Rs. 93,000
+(2) Rs. 83,000
+(3) Rs. 85,000
+(4) Rs. 90,000
+102. By what per cent is the ex-
+penditure on football more
+than that on tennis?
+(1) 35% (2) 40%
+(3) 25% (4) 20%
+103. Anita and Bittu together can
+do a certain work in 15 days.
+Bittu and Kalra together can
+do the same work in 20 days.
+If Anita is twice as efficient
+as Kalra, in how many days
+can Bittu alone do the same
+work?
+(1) 28 days (2) 30 days
+(3) 25 days (4) 32 days
+104.5 men and 8 women togeth-
+er can do a work in 10 days.
+3 men and 6 women togeth-
+er can do the same work in
+15 days. How many days will
+be taken by 20 women in
+doing this work?
+(1) 7 days (2) 8 days
+(3) 10 days (4) 9 days
+105. A sum of Rs. 8000 was in-
+vested at simple interest for
+the same number of years as
+the numerical value of the
+rate of simple interest. If at
+the end of decided period, an
+interest of Rs. 11520 was re-
+ceived, find the rate of inter-
+est per annum.
+(1) 9% (2) 14%
+(3) 10% (4) 12%
+106. The respective ratio of length,
+width and height of a cuboid
+is 32 5. If the difference
+between the amounts re-
+quired to paint it at the rate
+of Rs. 10 per sq. metre and
+that at Rs. 12 per sq. metre
+is Rs. 3100. Find the height
+of the cuboid.
+(1) 25 metre (2) 36 metre
+(3) 32 metre (4) 30 metre
+107. 1200 pens were bought at the
+rate of Rs. 50 per dozen. 500
+pens of them were sold at
+the rate of 3 pens for Rs. 18.
+Remaining pens were sold at
+the rate of 5 pens for Rs. 40.
+Find the profit per cent.
+(1) 60% (2) 72%
+(3) 70% (4) 62%
+108. A shopkeeper has a spheri-
+cal laddoo of radius 10 cm.
+Without changing the quan-
+tity of material, how many
+laddoos of radius 2.5 cm.
+each can be formed ?
+(1) 68
+(2) 65
+(3) 64
+(4) 60
+109. A trader mixes two varieties
+of rice-15kg of first variety
+available at the rate of Rs.
+60 per kg and 85 kg of other
+variety available at Rs. 50
+per kg and sells the mixture
+at the rate of Rs. 59 per kg.
+Find the profit per cent of
+trader (Correct to one place
+of decimal)
+(1) 10.5% (2) 14.6%
+(3) 12.5% (4) 15.4%
+K5605/261
+SOLVED PAPER: 13
+110. A certain sum amounts to Rs.
+6655 in 3 years and to Rs.
+6050 in 2 years at a certain
+rate of compound interest.
+Find the invested amount.
+(1) Rs. 5,000 (2) Rs. 5,500
+(3) Rs. 6,000 (4) Rs. 4,500
+111. If each side of an equilateral
+triangle is increased by 5 cm,
+its area increases by 10√3
+cm². Find the side of equilat-
+eral triangle.
+(1) 2.5 cm (2) 2 cm
+(3) 1.5 cm (4) 1.6 cm
+112. A shopkeeper sold a radio for
+Rs. 336 after allowing a dis-
+count of 4% on its marked
+price. If no discount were al-
+lowed, he would get a profit
+of 12%. Find the cost price
+of the radio.
+(1) Rs. 318
+(2) Rs. 321.50
+(3) Rs. 312.50
+(4) Rs. 300.50
+113. A sum of Rs. 16820 was dis-
+tributed between Abhishek
+and Rajkumar such that the
+amounts received after in-
+vesting Abhishek's share for
+4 years at the rate of 5% p.a.
+compound interest and the
+amount received after in-
+vesting Rajkumar's share for
+2
+years at the rate of 5% p.a.
+compound interest, both are
+equal. Find the Abhishek's
+share.
+(1) Rs. 10,000
+(2) Rs. 9,500
+(3) Rs. 8,000
+(4) Rs. 9,000
+114. The respective ratio of the
+speeds of a scooter, a car and
+a horse is 2:3:5. The aver-
+age speed of all three is 80
+kmph. Find the average
+speed of car and scooter.
+(1) 60 kmph (2) 65 kmph
+(3) 64 kmph (4) 70 kmph
+SOLVED PAPER: 13
+15% p.a.
+115. A boat takes 3 hours to cov-
+er a certain distance down-
+stream from A to B and it
+takes 5 hours to cover the
+same distance from B to A
+upstream. The speed of cur-
+rent is 2 kmph. Find the dis-
+tance between A and B.
+(1) 35 km (2) 32 km
+(3) 25 km (4) 30 km
+116. A fruit seller sel's 25 orang-
+es for Rs. 340 and loses equal
+to the cost price of 8 orang-
+es. Find the cost of one or-
+ange..
+(1) Rs. 28 (2) Rs. 20
+(3) Rs. 25 (4) Rs: 30
+117. Srivatsan borrowed a sum of
+Rs. 8000 from a bank at sim-
+ple interest at the rate of
+After 5 years he paid
+Rs. 7000. As he was not re-
+paying the loan, the bank
+seized his cow and sold it for
+Rs. 19000. Bank adjusted the
+amount received by selling
+the cow with the payable
+amount and returned the
+remaining amount to Srivat-
+san. What amount was re-
+turned to him by the bank?
+(1) Rs. 12,000
+(2) Rs. 13,000
+(3) Rs. 7,000
+(4) Rs. 10,000
+118. In a flight of 1080 km, an
+aeroplane slowed its speed
+due to bad weather. Its aver-
+age speed for the journey was
+reduced by 360 kmph and the
+duration of flight increased.
+by 30 minutes. What was the
+original duration of the
+flight?
+(1) 3 hours (2) 2 hours
+(3) 1 hour
+(4) 2
+2
+hours
+119. A sum of Rs. 12500 gives si-
+ple interest of Rs. 3125 in 2
+years and 6 months. Find the
+rate of interest per annum.
+(1) 10% (2) 8%
+(3) 9%
+(4) 11%
+
+120. The marked price of an item
+is Rs. 800 and it is sold to
+Ashok after allowing two suc-
+cessive discounts of 10% and
+20%. An expenditure of Rs.
+24 incurs on its transporta-
+tion. If Ashok sells this item
+at a profit of 20%, find the
+selling price of that article.
+(1) Rs. 700 (2) Rs. 740
+(3) Rs. 720 (4) Rs. 760
+GENERAL ENGLISH-1
+Directions (121-125): In the
+sentences given below, four words/
+phrases have been underlined.
+Select the group of words/phrase
+that contains an error.
+121. Many countries like. China,
+Singapore and Japan
+amongst others are routine-
+ly ranks in the number one
+spots in both, maths and sci-
+ence in standardised tests.
+(1) in the number one spots
+(2) in standardized tests
+(3) amongst others
+(4) routinely ranks
+122. Halfway up the mountain,
+we were find out that we
+were looking down at the
+scariest fall ever.
+(1) we were looking down
+(2) at the scariest fall
+(3) up the mountain
+(4) we were find out
+123. The Election Commission
+has that announcement that
+re - polling will take place in
+booths that reported 'booth
+capturing'.
+(1) will take place
+(2) that re-polling
+(3) has that announcement
+(4) that reported
+124. When you were memorise,
+try to understand what you
+are learning and set your pri-
+orities so that you learn only
+the most necessary informa-
+tion.
+K5605/262
+SOLVED PAPER: 13
+(1) you were memorise
+(2) set your priorities
+(3) try to understand
+(4) the most necessary infor-
+mation
+125. Rekha had skills that most
+girls of her age did not pos-
+sess but she does well in ex-
+ams to everyone's surprise.
+(1) but she does well
+(2) did not possess
+(3) that most girls
+(4) had skills
+Directions (126-128): Fill in
+the blank with the most appropri-
+ate idiom/phrase..
+126. Could you please.
+_ the
+arrangements that need to
+be made for the exhibition?
+(1) elaborate in
+(2) elaborate to
+(3) elaborate on
+1
+-
+(4) elaborate with.....
+127. All new" information is
+in the short-term
+memory, not in the long-
+term memory by the brain.
+(1) heaped
+(2) stored
+(3) maintained
+(4) shaped
+128. The doctor asked me many
+questions about my illness,
+I answered truthfully.
+(1) many of them
+(2) most of which
+(3) most of those
+(4) many of that
+Directions (129–30): Select
+the option that expresses the given
+sentence in passive voice.
+129. We had planned to visit
+Greece in the summer vaca-
+tion but have dropped the
+plan due to cancellation of
+many flights.
+(1) A visit to Greece was
+been planned by us but
+the plan is being dropped
+due to cancellation of
+many flights.
+'
+SOLVED PAPER : 13
+(2) A visit to Greece has been
+planned by us but the plan
+has been dropped due to
+cancellation of many
+flights.
+(3) We planned a visit to
+Greece but the plan was
+dropped due to cancella-
+tion of many flights.
+(4) A visit to Greece had been
+planned by us but the plan
+has been dropped due to
+cancellation of many flights.
+130. I am writing a book describ-
+ing my adventures. I am also
+inserting pictures of places I
+went to in the book.
+(1) A book is being written by
+me in which I am describ-
+ing my adventures as
+well as pictures of places
+I went to are also being
+inserted in the book.
+(2) A book is being written by
+me in which I am describ-
+ing my adventures. Pic-
+tures of places I went to
+are also being inserted in
+the book.
+(3) A book is written by me
+in which I am describing
+my adventures. I have
+also inserted pictures of
+places I went to in the
+book.
+(4) A book has been written
+by me in which I am de-
+scribing my adventures.
+Pictures of places I went
+to are also being inserted
+in the book.
+131. Fill in the blank with the
+most appropriate word.
+The drug peddler started sell-
+ing drugs
+but when
+he was found out and caught,
+he was jailed.
+(1) mysteriously
+(2) unknowingly
+(3) surreptitiously
+(4) simultaneously
+132. Select the option that ex-
+presses the given sentence
+in reported speech.
+Mr. Gupta said to Tanvi, "It
+will be dark by the time you
+reach the airport. Don't you
+think I should come to pick
+you up?"
+1
+(1) Mr. Gupta informed Tanvi
+that it would be dark by
+the time she reached the
+airport. He asked if she
+did not think he should
+pick her up.
+(2) Mr. Gupta said to Tanvi
+that it was will be dark
+by the time she reached
+the airport. He asked if
+she did not think he
+should pick her up.
+(3) Mr. Gupta told Tanvi that
+it would be dark by the
+time she would have
+reached the airport. He
+enquired that she did not
+think he should pick her
+up.
+(4) Mr. Gupta told Tanvi that
+it would be dark by the
+time she reaches the air-
+port. He suggested
+shouldn't he pick her up?
+Directions (133-139): Fill in
+the blank with the most appropri-
+ate idiom/phrase.
+133. The elections in India have
+many new controver-
+sies among different political
+parties.
+(1) kicked off
+(2) kicked back
+(3) kicked out
+(4) kicked at
+134. Hina and Ananya don't
+go
+for
+Maths classes,
+?
+(1) aren't they
+(2) do they
+(3) have they
+(4) don't they
+135. When the builder started
+we all protested as
+the quality of construction
+started going down.
+(1) cutting corners
+(2) giving everyone the cold
+shoulder
+(3) doing something at the
+drop of a hat
+(4) hitting the nail on the
+head
+136. After
+for my friend
+for 45 minutes, I realised
+that she was not coming.
+(1) have waited
+(2) waited
+(3) have been waiting
+(4) having waited
+C
+1
+1
+=
+K5605/263
+SOLVED PAPER: 13
+137. It
+hard. Please don't
+go out to play.
+(1) will have rained
+(2) is raining
+(3) rains
+(4) have been raining
+138. Increasingly worsening far-
+sightedness
+to switch between multiple
+pairs of glasses for various
+my uncle
+uses.
+(1) had been forced
+(2) is forced
+(3) forced
+(4) was forced
+139. You've been watching videos
+on YouTube four hours.
+You better stop now.
+(1) before (2) for
+(3) within (4) since
+140. Select the option that ex-
+presses the given sentence
+in reported speech.
+The keynote speaker, who
+was very late, said, "I know
+I'm late and we have lost 15
+minutes. I do assure you of
+a very motivating session."
+(1) The keynote speaker,
+who was very late, said
+that he knew he was late
+and we had lost 15 min-
+utes but he assured us
+that we would have a very
+motivating session.
+(2) The keynote speaker,
+who was very late, said
+that he knows he was late
+and we have lost 15 min-
+utes but he assured us
++hat we would have a very
+motivating session.
+(3) The keynote speaker,
+who had been very late,
+said that he knew he
+would have been late and
+we had lost 15 minutes
+but he assured us that we
+would have a very moti-
+vating session.
+(4) The keynote speaker,
+who have been very late,
+said that he knew he
+would have been late and
+Iwe has lost 15 minutes
+but he assured us that we
+would have a very moti-
+vating session.
+C
+SOLVED PAPER: 13
+GENERAL ENGLISH-2
+Directions (141-145): Indentify
+the most appropriate ANTONYM
+of the underlined word.
+141. Being a submissive person,
+Rita always listens to others'
+advice.
+(1) compassionate
+(2) humble
+(3) domineering
+(4) dishonest
+142. Sheela was quite suspicious
+when she found a stranger
+lurking around her back-
+yard.
+(1) adjusting (2) trusting
+(3) friendly (4) terrified
+143. The concert looked as if it
+would have varied perfor-
+mances, but it turned out to
+be quite boring.
+(1) dreary
+(2) ambiguous
+(3) monotonous
+(4) vague
+144. The appearance of the Yeti
+has been baffling all re-
+searchers.
+(1) coming
+(2) disappearance
+(3) sight
+(4) vision
+145. While I am outgoing, my sis-
+ter is quite reclusive.
+(1) adventurous
+(2) pleasing
+(3) withdrawn
+(4) friendly
+Directions (146-150): Iden-
+tify the most appropriate synonym
+of the underlined word.
+146. Cyclone Fani has caused a lot
+of damage and devastation in
+Odisha. The calamity has af-
+fected millions of villagers.
+(1) disease (2) event
+(3) outcome (4) adversity
+147. To ensure your privacy, you
+must make sure no one can
+wrest control of your gadgets
+from you.
+(1) release (2) dismantle
+(4) seize
+´(3) jerk
+148. It is very difficult to get a
+skeptic to think positively
+about the country.
+(1) wayward
+(2) hypocrite
+(3) cynic
+(4) professional
+149. We could ascertain that the
+story by the eccentric gentle-
+man was fabricated
+(1) worthless
+(2) strange
+(3) mysterious
+(4) delightful
+150. A thermostat is a device that
+automatically regulates tem-
+perature.
+(1) freezes (2) inspects
+(3) examines (4) controls
+Directions (151-155): Read
+the following passage and answer
+the questions that follow.
+How well countries adapt to
+the Fourth Industrial Revolution
+(4IR) will determine whether they
+'thrive' or 'stagnate' and could fur-
+ther divide workforces and in-
+crease social tensions, according to
+the latest version of the World Eco-
+nomic Forum's Global Competi-
+tiveness Report. Almost 40 years
+after its first annual assessment
+of the global economy, the Forum's
+2018 report uses new methodology
+to understand the full impact of
+the 4IR, and finds factors includ-
+ing human capital, agility, resil-
+ience, openness and innovation be-
+coming increasingly important.
+The new index measures 140
+economies against 98 indicators,
+organized into 12 'pillars' or driv-
+ers of productivity, to determine
+how close the economy is to the
+ideal state or 'frontier' of competi-
+tiveness.
+The US topped the rankings
+being 'closest to the competitive-
+ness frontier', with Singapore.
+Germany, Switzerland and Japan
+completing the top five. At the
+other end of the scale, Haiti
+Yemen and Chad were found to be
+the least competitive economies.
+K5605/264
+SOLVED PAPER: 13
+Competitiveness is not only
+associated with higher incomes,
+but also better socio-economic out-
+comes, including life satisfaction.
+The US scored 85.6 out of 100 to
+top the index, coming in the top
+three for seven of the 12 pillars.
+Its entrepreneurial culture saw it
+score highly in the business dyna-
+mism pillar. It also scored highly
+for its labour market and financial
+system. But, there was several
+areas which showed it still has
+more to do. It notably drops behind
+other advanced economies in the
+health pillar, with a life expectancy
+of 67.7 years, putting it in 46th
+place. And it was far from the fron-
+tier for checks and balances (40th
+place), judicial independence (15th)
+and corruption (16th).
+The top 11 countries all score
+above 80 points for competitive-
+ness. Second placed Singapore
+(83.5) is defined by its high score
+for openness and it leads the way
+for infrastructure, with a near
+perfect score of 95.7 for its world
+beating transport system.
+Germany, in third place, is the
+highest placed European economy
+for competitiveness, with particu-
+lar strength in innovation capabil-
+ity (first place, with 88), business
+dynamism (82, second behind the
+US) and health (94). One of the key
+findings from the report is that all
+economies could do better in cer-
+tain areas. For example, while
+Singapore might be the most ‘fu-
+ready' economy, Finland
+outdoes it for having a digitally
+skilled workforce.
+And while low and middle - in-
+come economies can leverage tech-
+nology to jumpstart growth, the
+report emphasises the importance
+of 'old' developmental pillars, such
+as governance, infrastructure and
+skills. Worryingly, of the 140
+economies surveyed, 117 still
+lagged behind for quality of insti-
+tutions, which impacted their over-
+all competitiveness.
+There was also widespread
+weakness at mastering the inno-
+vation process, with 108 countries
+scoring lower than 50 when it
+comes to following through from
+idea generation to commercial
+product.
+ture -
+e
+e
+n
+e
+SOLVED PAPER: 13
+151. Select the most appropriate
+synonym of the given word.
+EMINENT
+(1) dissimilar
+(2) distorted
+(3) distinguished
+(4) disreputed
+152. What does the World Eco-
+nomic Forum do?
+(1) It measures countries'
+economic progress and
+determines how they are
+faring competitively
+(2) It guides countries to di-
+vide their workforces and
+increase social gaps
+(3) It guides countries in
+their economic matters
+and enables them to
+achieve fast growth
+(4) It reports on the labour
+market and financial sys-
+tem of all countries.
+153. What important learning
+does the report give?
+(1) Majority of the countries
+are not generating new
+ideas and are doing quite
+badly compared to oth-
+ers.
+(2) A large number of coun-
+tries are ready for the fu-
+ture and are progressing
+digitally.
+(3) Having a skilled workforce
+is not a problem for most
+countries.
+(4) Commercial products of
+all countries are poor in
+quality.
+154. On which of the following in-
+dicators does Germany score
+the highest in the WEF re-
+port?
+(1) Skilled workers
+(2) Innovation
+(3) Progressive business cul-
+ture
+(4) Infrastructure
+155. Which parameters or indica-
+tors are important for the
+WEF report?
+A. Old infrastructure
+B. Innovation
+C. Resistance to change
+D. Commercial growth
+E. Human resource
+F. Digital awareness
+G. Increasing incomes
+(1) BDEG
+(2) ABCE
+(3) ADEF
+(4) BEFG
+Directions (156-160): Read
+the passage and answer the follow-
+ing questions.
+Annie Besant was a British
+social reformer, campaigner for
+women's rights and a supporter of
+Indian nationalism. Annie Woods
+was born in London on 1 October
+1847. She had an unhappy child-
+hood, undoubtedly partly due to
+her father's death when she was
+five. Annie's mother persuaded her
+friend Ellen Marryat, sister of the
+writer Frederick Marryat, to take
+responsibility for her daughter and
+Ellen ensured that Annie received
+a good education.
+In 1867, Annie married Frank
+Besant, a clergyman, and they had
+two children. But Annie's increas-
+ingly anti-religious views led to a
+legal separation in 1873. Besant
+became a member of the National
+Secular Society, which preached
+'free thought, and also of the
+Fabian Society, the noted socialist
+organisation.
+In the 1870s, Annie Besant and
+Charles Bradlaugh edited the
+weekly National Reformer, which
+advocated advanced ideas for the
+time on topics such as trade
+unions, national education,
+women's right to vote, and birth
+control. For their pamphlet on
+birth control the two were brought
+to trial for obscenity, but were sub-
+sequently acquitted.
+Besant supported a number of
+workers' demonstrations for bet-
+ter working conditions. In 1888,
+she helpèd organise a strike of the
+female workers at the Bryant and
+May match factory in East London.
+The women complained of starva-
+tion wages and the terrible effects
+on their health of phosphorus
+fumes in the factory. The strike
+eventually led to their bosses sig-
+nificantly improving their working
+K5605/265
+SOLVED PAPER: 13
+situation.
+Social and political reform
+seems not to have satisfied
+Besant's hunger for some all -em-
+bracing truth to replace the reli-
+gion of her youth. She became in-
+terested in Theosophy, a religious
+movement founded in 1875 and
+based on Hindu ideas of karma and
+reincarnation. As a member and
+later leader of the Theosophical
+Society, Besant helped to spread
+Theosophical beliefs around the
+world, notably in India.
+Besant first visited India in
+1893 and later settled there, be-
+coming involved in the Indian na-
+tionalist movement. In 1916 she
+established the Indian Home Rule
+League, of which she became
+president. She was also a leading
+member of the Indian National
+Congress.
+In the late 1920s, Besant trav-
+elled to the United States with her
+protege and adopted son Jiddu
+Krishnamurti, who she claimed
+was the new Messiah and incar-
+nation of Buddha. Krishnamurti
+rejected these claims in 1929.
+Besant died in India on 20 Septem-
+ber 1933.
+156. Raising issues such as
+women's right to vote and
+birth control are referred to
+as 'advanced ideas' by the
+writer because:
+(1) these were important na-
+tional issues for reforms
+and needed attention.
+(2) Annie and her associates
+were making a lot of
+progress in these mat-
+ters.
+(3) these were frequently dis-
+cussed by all national re-
+form movements.
+(4) these radical issues relat-
+ing to women were so far
+not being given priority.
+SOLVED PAPER: 13
+157. Choose the option that is
+NOT true.
+As a result of the Bryant and
+May match factory case the
+working women's
+(1) bosses changed their at-
+titude
+(2) work conditions im-
+proved
+(3) problems gained atten-
+tion
+(4) health got worse
+158. Ellen gave Annie great sup-
+port because she:
+(1) cared for Annie's mother
+when she was unwell
+(2) helped in her studies af-
+ter her father's death
+(3) took care of Annie when
+she was born
+(4) helped Annie in her free-
+dom struggle
+159. For which activity was Annie
+dragged to the court?
+(1) Joining the Home Room
+League
+(2) Supporting many work-
+ers' demonstrations
+(3) Raising her voice regard-
+ing birth control
+(4) Organizing a strike of
+women workers
+160. What difference of opinion
+did Annie have with Jiddu
+Krishnamurti?
+(1) He stated that he was
+God in a new form.
+(2) He denied that he was a
+messenger of God and
+Buddha reborn.
+(3) He rejected the idea of
+travelling to the US with
+her,
+(4) He refused to accept he
+was her adopted son.
+सामान्य हिन्दी 1
+(2) हँसकर
+(3) तुम
+(2) गोत्र
+(4) विदेशी
+'
+161. 'चतुराई' किस प्रकार की संज्ञा है ?
+(1) पदार्थवाचक
+(2) जातिवाचक
+(3) भाववाचक
+(4) व्यक्तिवाचक
+162. 'तुम हँसकर बात करते हो ।' वाक्य में
+क्रिया विशेषण है:
+(1) करते हो
+(4) बात
+163. निम्न में से कौन-सा शब्द तद्भव है ?
+(1) गोपाल
+(3) गोधूम (4) गाय
+164. 'डोंगा' कैसा शब्द है ?
+(1) तत्सम (2) तद्भव
+(3) देशज
+165. वह घर, जितना अच्छा था, यह भी
+उतना अच्छा है।' वाक्य में 'जितना अच्छा
+था' किस प्रकार का उपवाक्य है ?
+(1) क्रिया उपवाक्य
+(2) विशेषण उपवाक्य
+(3) क्रिया विशेषण उपवाक्य
+(4) संज्ञा उपवाक्य
+166. निम्न में कौन-सा शब्द स्त्रीलिंग है? ?
+(1) चप्पल (2) चन्द्रमा
+(3) चिकित्सा (4) चम्मच
+167. पदक्रम की दृष्टि से कौन-सा वाक्य शुद्ध
+है?
+(1) कृष्ण जा रहा है क्या?
+(2) क्या कृष्ण जा रहा है ?
+(3) क्या जा रहा है कृष्ण ?
+(4) जा रहा है क्या कृष्ण ?
+168. 'लोकसभा के अध्यक्ष' किस पदबन्ध
+का उदाहरण है?
+(1) संज्ञा पदबन्ध
+(2) सर्वनाम पदबन्ध
+(3) विशेषण पदबन्ध
+(4) क्रिया पदबन्ध
+169. अन्वय की दृष्टि से कौन-सा वाक्य शुद्ध
+है?
+(1) गोपाल ने एक गाय और एक भैंस
+,
+खरीदे।
+(2) गोपाल ने एक गाय और एक भैंस
+खरीदो।
+(3) गोपाल ने एक गाय और एक भैंस
+• खरीदा।
+(4) गोपाल ने एक गाय और एक भैंस
+खरीदी।
+K5605/266
+SOLVED PAPER: 13
+170. 'यद्यपि' का संधि विच्छेद होगा:
+(1) यदि
++ अपि
+(2) यदी
++ पि
+(3) यदी + अपि
+(4) यदि + आपि
+171. निम्न में अकर्मक धातु है:
+(1) घोलना
+(3) छेदना
+(4) जोड़ना
+172. निम्न में से कौन-सा शब्द तत्सम है?
+(2) मुड़ना
+(1) दूब
+(2) दूल्हा
+(3) देवर
+(4) दमन
+173. 'स्थानीय' किस प्रकार का विशेषण है?
+(1) परिमाण बोधक
+(2) सार्वनामिक
+(3) गुणवाचक
+(4) संख्यावाचक
+174. 'अगम-आगम' शब्द युग्म का सही अर्थ है:
+(1) दुर्लभ शास्त्र (2) दुर्लभ-कठिन
+(3) शास्त्र - दुर्लभ (4) सरल-लक्ष्य
+175. 'दीर्घबाहु' में कौन-सा समास है ?
+(1) द्विगु (2) अव्ययीभाव
+(3) बहुव्रीहि (4) द्वंद्व
+176. 'संगम' में किस उपसर्ग का प्रयोग
+हुआ
+है?
+(1) स
+(2) सम
+(3) सम्
+(4) गम
+177. 'सो' सर्वनाम का गुणवाचक विशेषण है:
+(1) तैसा
+(2) वैसा
+(4) जैसा
+(3) ऐसा
+178. निम्न में से शुद्ध वर्तनी वाला शब्द है:
+(1) प्रदेशिक
+(2) प्रादेसिक
+(3) प्रादेशिक (4) प्रादेशीक
+179. 'अरुणिमा' में किस प्रत्यय का प्रयोग
+हुआ है?
+(1) अ
+(2) म
+(3) मा (4) इमा
+180. 'जो लेखक लोकप्रिय होता है, उसका
+सम्मान सभी करते हैं।' किस प्रकार का
+वाक्य है ?
+(1) मिश्र वाक्य (2) उपवाक्य
+(3) सरल वाक्य (4) संयुक्त वाक्य
+
+SOLVED PAPER: 13
+(3) अनुकरण
+(2) नौका
+सामान्य हिन्दी 2
+181. 'हेम' किसका पर्यायवाची है ?
+(1) सूर्य (2) बादल
+(3) पर्वत
+(4) स्वर्ण
+182. 'अभिसरण' किसका विलोम है ?
+(1) प्रसारण
+(2) अपसरण
+(4) अपहरण
+183. 'विभावरी' किसका पर्यायवाची है?
+(1) रात्रि
+(3) किरण (4) नदी
+184. 'संसार गूढ़ रहस्यों से भरा है । पंक्ति
+रेखांकित शब्द का विलोम होगा:
+(2) कठिन
+(3) जटिल (4) बोधगम्य
+185. 'आगमन' का विलोम शब्द है:
+(1) प्रदेय
+(2) प्रदान
+(3) प्रकीर्णन (4) प्रस्थान
+186. 'विरह' का विलोम है:
+(1) मिलन
+(2) विछोह
+(3) वियोग
+(4) विप्रलम्भ
+187. 'बाण' का पर्यायवाची नहीं है:
+(1) शर (2) शिलीमुख
+(1) दुरूह
+(3) इषु
+(4) मयूख
+(1) नूतन
+188. 'जलज' किसका पर्यायवाची नहीं है
+(1) मोती
+(2) कमल
+(3) शंख
+(4) स्वर्ण
+189. 'अद्यतन' का विलोम होगा:
+(2) नवीन
+(3) समकालीन (4) पुरातन
+190. 'आकाश' का पर्यायवाची है?
+(1) अचल (2) वारिंद
+(3) व्योम
+(4) प्रसून
+नीचे दिए गए गद्यांश को पढ़कर
+गये प्रश्नों के उत्तर दीजिए।
+मीरा को साधु और असाधु समाज का
+था। वे सामंतवादी मनोवृत्ति से ग्रस्त वै
+संप्रदायी एवं मठाधीश साधुओं को साधु
+स्त्रीकारती, बल्कि उनको कूड़ा कहती हैं।
+उनके लिए दया, करुणा और प्रेम से भरा
+मनुष्य हो सकता है। भगवावस्त्रधारी, तिलक
+एवं फकीर साधु नहीं, साधु वह है जि
+मानवता पूंजी है, समाजकल्याण जिसका
+और स्वतंत्रता जिसका धर्म। मीरा ने मध्यक
+ही पर्दाप्रथा का विरोध किया। पर्दा प्रथा
+होने के अधिकारों का हनन है। रेगिस्तानी
+में मुँह ढकना, सिर बाँधना एवं घूँघट पय
+से बचने के लिए स्त्री पुरुष दोनों समान
+के
++8
+(3) भोगी
+•
+किया करते थे। रेतीली हवाएँ जीवन के लिए
+हानिकारक थीं, किन्तु धीरे धीरे उसे पवित्रता
+एवं धार्मिक संस्कार से जोड़कर स्त्री के लिए
+अनिवार्य बना दिया। लज्जा स्त्री के विशेष गुणों
+में गिना जाने लगा। अंगों का दिखना एवं सीधे
+देखना, बोलना, चलना, बैठना, बाहर निकलना,
+समाज में आना सबके आगे पर्दा और लज्जा को
+खड़ा कर दिया ।
+191. गद्यांश में किस प्रथा को मानवाधिकार
+का हनन कहा गया है ?
+(1) पर्दा प्रथा (2) अस्पृश्यता
+(3) बाल विवाह (4) सती प्रथा
+192. 'वैरागी' का अर्थ होता है-
+(1) विरक्त
+(2) संतप्त
+(4) अनुरक्त
+193. 'मठाधीश' का अर्थ है:
+(1) सामंत (2) ईश्वर
+(3) महंत
+(4) पुजारी
+194. 'हनन' का अर्थ होता है:
+(1) नियंत्रण करना
+(2) कम करना
+(3) खात्मा करना
+(4) बढ़ावा देना
+195. गद्यांश में किसका उल्लेख है?
+(1) महादेवी
+(2) मीरा
+(3) लक्ष्मी बाई (4) सुभद्रा चौहान
+196. द्विवेदी जी किस प्रवृत्ति को छोड़ने की
+बात करते हैं?
+(1) नवीन प्रवृत्ति
+( 2 ) शोधपरक प्रवृत्ति
+(3) सुधारवादी प्रवृत्
+(4) रीतिकालीन प्रवृत्ति
+197. द्विवेदी युगीन हिन्दी आलोचना की प्रमुख
+विशेषता कौन-सी है?
+(1) सुधारवादी धारा
+(2) परंपरावादी धारा
+(3) प्रगतिवादी धारा
+(4) क्रांतिकारी धारा
+198. 'सौम्यता' का आशय है :
+(1) अभद्रता (2) अलंकारिकता
+(3) रमणीयता
+199. गद्यांश में वर्णित विषय का केंद्र है:
+(1) द्विवेदी युग (2) रीतिकाल
+( 3 ) भारतेन्दु युग ( 4 ) छायावाद
+200. ' अन्वेषण' का अर्थ है-
+(1) पिष्टपेषण
+(2) उन्नयन
+(3) खोज
+(4) अनुकरण
+है?
+पूछे
+ज्ञान
+बैरागी,
+नहीं
+학
+साधु
+हुआ
+कधारी
+जसकी
+कर्तव्य
+(4) कुरूपता
+ल में
+मनुष्य
+क्षेत्रों
+वरण
+रूप से
+K5605/267
+SOLVED PAPER: 13
+ANSWERS
+1. (1) 2. (3) 3. (3) 4. (4)
+5. (4) 6. (3) 7.(4) 8.(2)
+9. (4) 1C. (2) 11. (3) 12. (3)
+13. (3) 14. (3) 15. (2) 16. (3)
+17. (3) 18. (3) 19. (1) 20.(4)
+21. (3) 22. (1) 23. (3) 24. (3)
+25. (4) 26. (2) 27.(4) 28.(4)
+29. (2) 30. (1) 31. (3) 32.(4)
+33. (3) 34. (2) 35. (1) 36. (1)
+37. (1) 38. (2)37.(1) 38.(2) 
+39. (3) 40.(3)
+41. (1) 42. (4)42.(4) 
+43.(2) 44. (1)
+45. (4) 46. (1) 47.(2) 48.(3)
+49. (3) 50. (1) 51.(4) 52.(4)
+53. (2) 54. (2) 55. (1) 56. (3)
+57. (2) 58. (2)58.(2) 
+59. (4)
+60. (2)
+61. (4) 62. (2) 63. (2) 64. (1)
+65. (4) 66. (3) 67.(2) 68.(2)
+69. (3) 70. (3) 71.(2) 72. (3)
+73. (2) 74. (2)74.(2) 
+75.(4) 76. (1)
+77.(2) 78.(4) 79.(3) 80. (1)
+81. (2) 82. (3) 83. (4) 84. (4)
+85. (3) 86. (2) 87.(1) 88.(3)
+89. (4) 90. (2) 91. (1)
+93. (1) 94. (4) 95. (1) 96. (2)
+97. (2) 98. (3) 99. (1) 100. (3)
+92. (4)
+101. (1) 102. (4) 103. (2) 104. (4)
+105. (4) 106. (1) 107. (2) 108. (3)
+27.
+109. (2) 110. (1) 111. (3) 112. (3)
+113. (3) 114. (1) 115. (4) 116. (2)
+ख
+117. (1) 118. (3) 119. (1) 120. (3)
+121. (4) 122. (4) 123. (3) 124. (1)
+125. (1) 126. (3) 127. (2) | 128. (2)
+129. (4) 130. (2) 131. (3) | 132. (1)
+133. (1) 134. (2) 135. (1) 136. (4)
+137. (2) 138. (3) 139. (2)| 140. (1)
+141. (3) 142. (2) 143. (3) 144. (2)
+145. (3) 146. (4) 147. (4) 148. (3)
+149. (2) 150. (4) 151. (3) 152. (1)
+153. (1) 154. (2) 155. (1) 156. (4)
+157. (4) 158. (2) 159. (3) 160. (2)
+161. (3) 162. (2) 163. (4) 164. (3)
+165. (2) 166. (3) 167. (2) 168. (1)
+169. (4) 170. (1) 171. (2) 172. (4)
+173. (3) 174. (1) 175. (3) 176. (3)
+177. (1) 178. (8) 179. (4) 180. (1)
+181. (4) 182. (2) 183. (1) 184. (4)
+185. (4) 186. (1) 187. (4) 188. (4)
+189. (4) 190. (8) 191. (1) 192. (1)
+193. (3) 194. (3) 195. (2) 196. (4)
+197. (1) 198. (3) 199. (1) 200. (3)

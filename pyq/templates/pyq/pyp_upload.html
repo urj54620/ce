@@ -1,0 +1,100 @@
+{% extends "pyq/pyq-base.html" %}
+
+{% block title %}Upload PYQ Paper{% endblock %}
+
+{% block content %}
+
+<div class="bg-white rounded-2xl shadow p-8">
+
+<h1 class="text-2xl font-bold mb-6">
+Upload PYQ Paper
+</h1>
+
+<form method="post" enctype="multipart/form-data" class="space-y-5">
+
+{% csrf_token %}
+
+<!-- EXAM -->
+<div>
+<label class="block text-sm font-medium mb-1">Exam</label>
+
+<select
+name="exam"
+class="w-full border rounded-xl px-3 py-2"
+
+hx-get="{% url 'pyq:load_streams' %}"
+hx-target="#stream-wrapper"
+hx-trigger="change"
+hx-include="[name='exam']"
+
+>
+
+<option value="">Select exam</option>
+
+{% for exam in form.fields.exam.queryset %}
+<option value="{{ exam.id }}">{{ exam.name }}</option>
+{% endfor %}
+
+</select>
+
+</div>
+
+
+<div id="stream-wrapper">
+{% include "pyq/partials/stream_dropdown.html" with streams=form.fields.stream.queryset %}
+</div>
+
+
+<div id="paper-wrapper">
+{% include "pyq/partials/paper_dropdown.html" with papers=form.fields.paper.queryset %}
+</div>
+
+
+<div class="grid grid-cols-3 gap-4">
+
+<div>
+<label class="text-sm">Year</label>
+{{ form.year }}
+</div>
+
+<div>
+<label class="text-sm">Shift</label>
+{{ form.shift }}
+</div>
+
+<div>
+<label class="text-sm">Set Code</label>
+{{ form.set_code }}
+</div>
+
+</div>
+
+
+<div>
+<label class="text-sm">PDF File</label>
+{{ form.pdf_file }}
+</div>
+
+<div>
+<label class="text-sm">Total Questions</label>
+{{ form.total_questions_declared }}
+</div>
+
+<div>
+<label class="text-sm">Notes</label>
+{{ form.notes }}
+</div>
+
+
+<button
+class="bg-indigo-600 text-white px-6 py-2 rounded-xl hover:bg-indigo-700"
+type="submit"
+>
+Upload PYQ
+</button>
+
+</form>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,24 @@
+<label class="block text-sm font-medium mb-1">
+Stream
+</label>
+
+<select
+name="stream"
+class="w-full border rounded-xl px-3 py-2"
+
+hx-get="{% url 'pyq:load_papers' %}"
+hx-target="#paper-wrapper"
+hx-trigger="change"
+hx-include="[name='stream']"
+
+>
+
+<option value="">Select stream</option>
+
+{% for stream in streams %}
+<option value="{{ stream.id }}">
+{{ stream.name }}
+</option>
+{% endfor %}
+
+</select>

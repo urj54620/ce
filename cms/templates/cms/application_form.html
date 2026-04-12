@@ -1,0 +1,15 @@
+{% extends "cms/base.html" %}
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>{{ page_title }}</h1>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button class="btn btn-primary" type="submit">Save Draft</button>
+        <a class="btn btn-secondary" href="{% url 'cms:application_home' %}">Cancel</a>
+    </form>
+</div>
+{% endblock %}

@@ -1,0 +1,18 @@
+<label class="block text-sm font-medium mb-1">
+Paper
+</label>
+
+<select
+name="paper"
+class="w-full border rounded-xl px-3 py-2"
+>
+
+<option value="">Select paper</option>
+
+{% for paper in papers %}
+<option value="{{ paper.id }}">
+{{ paper.name }}
+</option>
+{% endfor %}
+
+</select>

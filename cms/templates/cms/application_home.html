@@ -1,0 +1,26 @@
+{% extends "cms/base.html" %}
+{% block title %}My Applications{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>My Applications</h1>
+    <p class="muted">Apply for a role, track your applications, or edit a draft.</p>
+    <a class="btn btn-primary" href="{% url 'cms:application_create' %}">New Application</a>
+</div>
+
+<div class="card">
+    {% if applications %}
+        {% for app in applications %}
+            <div style="padding: 12px 0; border-bottom: 1px solid #eee;">
+                <h3 style="margin-bottom: 6px;">
+                    <a href="{% url 'cms:application_detail' app.pk %}">{{ app.requested_role.name }}</a>
+                </h3>
+                <p>Status: <strong>{{ app.get_status_display }}</strong></p>
+                <p class="muted">Created: {{ app.created_at }}</p>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>You have no applications yet.</p>
+    {% endif %}
+</div>
+{% endblock %}

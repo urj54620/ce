@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}CMS{% endblock %}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f7f7f9; color: #222; }
+        nav {
+            background: #111827;
+            color: white;
+            padding: 14px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav a { color: white; text-decoration: none; margin-left: 14px; }
+        .nav-right { display: flex; align-items: center; gap: 14px; }
+        .container { max-width: 960px; margin: 30px auto; padding: 0 16px; }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,.06);
+            margin-bottom: 18px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 14px;
+            border-radius: 8px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-primary { background: #2563eb; color: white; }
+        .btn-secondary { background: #e5e7eb; color: #111827; }
+        .btn-danger { background: #dc2626; color: white; }
+        .muted { color: #6b7280; }
+        .badge {
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            background: #eef2ff;
+        }
+        label { display: block; margin-bottom: 6px; font-weight: 600; }
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 14px;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+        .messages { margin-bottom: 18px; }
+        .message {
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            background: #ecfeff;
+        }
+        .logout-btn {
+            background: none;
+            border: none;
+            color: white;
+            cursor: pointer;
+            font: inherit;
+            padding: 0;
+            margin: 0;
+        }
+        .inline-form { display: inline; margin: 0; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div>
+            <a href="{% url 'cms:landing' %}" style="margin-left: 0;">CE CMS</a>
+        </div>
+
+        <div class="nav-right">
+           {% if request.user.is_authenticated %}
+    {% if has_member %}
+        <a href="{% url 'cms:staff_dashboard' %}">Dashboard</a>
+        <a href="{% url 'cms:staff_application_pending' %}">Pending Applications</a>
+    {% else %}
+        <a href="{% url 'cms:application_home' %}">My Applications</a>
+    {% endif %}
+
+    <form method="post" action="{% url 'cms:logout' %}" class="inline-form">
+        {% csrf_token %}
+        <button type="submit" class="logout-btn">Logout</button>
+    </form>
+{% else %}
+    <a href="{% url 'cms:login' %}">Login</a>
+    <a href="{% url 'cms:register' %}">Register</a>
+{% endif %}
+        </div>
+    </nav>
+
+    <div class="container">
+        {% if messages %}
+            <div class="messages">
+                {% for message in messages %}
+                    <div class="message">{{ message }}</div>
+                {% endfor %}
+            </div>
+        {% endif %}
+
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>
