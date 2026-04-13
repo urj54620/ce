@@ -41,9 +41,11 @@ class MCQPaper(models.Model):
         ("OTHER", "Other"),
     ]
     STATUS_CHOICES = [
+        ("opened", "Opened"),
         ("uploaded", "Uploaded"),
         ("parsing", "Parsing"),
         ("parsed", "Parsed"),
+        ("staged", "Staged"),
         ("review", "In Review"),
         ("approved", "Approved"),
         ("published", "Published"),
@@ -86,6 +88,7 @@ class MCQPaper(models.Model):
     pdf_file = models.FileField(
         upload_to="mcq_papers/%Y/",
         help_text="Path includes paper/year/shift/set.",
+        blank=True, null=True,
     )
 
     # Parsing cache
@@ -96,11 +99,12 @@ class MCQPaper(models.Model):
     )
     questions_extracted = models.JSONField(
         default=dict,
+        blank=True, null=True,
         help_text="Temporary parse cache. Cleared after Ques records are created.",
     )
 
     # Workflow
-    status = models.CharField(max_length=20, choices=STATUS_CHOICES, default="uploaded")
+    status = models.CharField(max_length=20, choices=STATUS_CHOICES, default="opnened")
     notes = models.TextField(blank=True, null=True)
     created_by = models.ForeignKey(
         settings.AUTH_USER_MODEL,
@@ -153,7 +157,22 @@ class ParseRun(models.Model):
     def __str__(self):
         return f"ParseRun [{self.engine}] on {self.paper} — {self.status}"
 
+class QuesGroup(models.Model):
+    GROUP_TYPE_CHOICES = [
+        ("passage", "Passage"),
+        ("direction", "Direction"),
+        ("case", "Case"),
+        ("data", "Data"),
+        ("other", "Other"),
+    ]
 
+    group_type = models.CharField(max_length=20, choices=GROUP_TYPE_CHOICES, default="passage")
+    number_of_questions = models.PositiveSmallIntegerField()
+    context_html = models.TextField(blank=True, null=True)
+
+    def __str__(self):
+        return self.title or f"Group {self.id}"
+    
 class Ques(models.Model):
     """
     Staged question extracted from an MCQPaper.
@@ -187,6 +206,19 @@ class Ques(models.Model):
     # ------------------------------------------------------------------
     q_no_int = models.PositiveIntegerField(blank=True, null=True)       # unique per paper
     q_no_raw = models.CharField(max_length=30, blank=True, null=True)   # as printed
+
+
+    # ------------------------------------------------------------------
+    # Grouping for passage/direction/case/data sets     
+    # ------------------------------------------------------------------
+    group = models.ForeignKey(
+    QuesGroup,
+    on_delete=models.SET_NULL,
+    null=True,
+    blank=True,
+    related_name="questions"
+)
+    group_order = models.PositiveSmallIntegerField(blank=True, null=True)
 
     # ------------------------------------------------------------------
     # Content
@@ -437,6 +469,7 @@ class Ques(models.Model):
             defaults=dict(
                 source_type="PYQ",
                 paper=self.paper,
+                mcq_paper=self.mcq_paper,
                 year=self.mcq_paper.year,
                 q_no=self.q_no_raw or str(self.q_no_int or ""),
                 question_html=self.question_html,

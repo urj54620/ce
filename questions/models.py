@@ -28,7 +28,7 @@ class QuestionGroup(models.Model):
     ]
 
     group_type = models.CharField(max_length=20, choices=GROUP_TYPE_CHOICES, default="passage")
-    title = models.CharField(max_length=200, blank=True, null=True)
+    number_of_questions = models.PositiveSmallIntegerField()
     context_html = models.TextField(blank=True, null=True)
 
     def __str__(self):
@@ -98,7 +98,17 @@ class Question(models.Model):
     # ------------------------------------------------------------------
     paper = models.ForeignKey(Paper, on_delete=models.SET_NULL, null=True, blank=True, related_name="questions")
     year = models.IntegerField(blank=True, null=True)
+    set = models.CharField(max_length=1, blank=True, null=True) # A/B/C/D
+    shift = models.CharField(max_length=10, blank=True, null=True)
     q_no = models.CharField(max_length=10, blank=True, null=True)
+
+    mcq_paper = models.ForeignKey(
+        "pyq.MCQPaper",
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name="questions"
+    )
 
     # ------------------------------------------------------------------
     # Grouping for passage/direction/case/data sets     
