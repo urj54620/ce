@@ -1,4 +1,5 @@
 from django.db import models
+from django.core.exceptions import ValidationError
 
 
 class Exam(models.Model):
@@ -22,26 +23,40 @@ class Exam(models.Model):
         ordering = ["name"]
 
     def __str__(self):
-        if self.stream:
-            return f"{self.parent} – {self.stream}"
+        if self.parent:
+            return f"{self.parent.name} – {self.stream or self.name}"
         return self.name
 
-    # ------------------------------------------------------------------
-    # Convenience properties
-    # ------------------------------------------------------------------
+    def clean(self):
+        errors = {}
+
+        if self.parent_id == self.id:
+            errors["parent"] = "An exam cannot be its own parent."
+
+        if self.parent and not self.stream:
+            errors["stream"] = "Stream is required for a variant exam."
+
+        if not self.parent and self.stream:
+            errors["stream"] = "Root exam should not have a stream value."
+
+        if errors:
+            raise ValidationError(errors)
 
     @property
-    def is_family(self):
-        """True if this exam has stream variants."""
+    def is_root(self):
+        return self.parent is None
+
+    @property
+    def is_variant(self):
+        return self.parent is not None
+
+    @property
+    def has_variants(self):
         return self.variants.exists()
 
     @property
-    def has_streams(self):
-        return self.is_family
-
-    @property
-    def is_single_stream(self):
-        return self.parent is None and not self.is_family
+    def family(self):
+        return self.parent if self.parent else self
 
     @property
     def stream_siblings(self):
@@ -58,7 +73,7 @@ class ExamStage(models.Model):
     ]
 
     exam = models.ForeignKey(Exam, on_delete=models.CASCADE, related_name="stages")
-    name = models.CharField(max_length=120)                          # e.g. Prelims, Tier 1
+    name = models.CharField(max_length=120)
     slug = models.SlugField(max_length=140)
     order = models.PositiveSmallIntegerField()
     stage_type = models.CharField(max_length=20, choices=STAGE_TYPE_CHOICES, default="mcq")
@@ -72,6 +87,10 @@ class ExamStage(models.Model):
     def __str__(self):
         return f"{self.exam} — {self.name}"
 
+    def clean(self):
+        if self.order < 1:
+            raise ValidationError({"order": "Order must be 1 or greater."})
+
 
 class Paper(models.Model):
     PAPER_TYPE_CHOICES = [
@@ -81,17 +100,26 @@ class Paper(models.Model):
     ]
 
     name = models.CharField(max_length=150)
-    code = models.CharField(max_length=50, blank=True, null=True)   # e.g. GS-1
+    code = models.CharField(max_length=50, blank=True, null=True)
     agency = models.CharField(max_length=120, blank=True, null=True)
-    exam_name = models.CharField(max_length=200, blank=True, null=True)   # human-readable, not FK
+
+    exam = models.ForeignKey(
+        Exam,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name="stream_papers",
+        help_text="Stream-specific paper. Leave blank for common papers.",
+    )
     exam_family = models.ForeignKey(
         Exam,
         on_delete=models.SET_NULL,
         null=True,
         blank=True,
         related_name="papers",
-        help_text="Top-level exam for provenance. Must not be a stream variant.",
+        help_text="Root exam to which this paper belongs.",
     )
+
     paper_type = models.CharField(max_length=20, choices=PAPER_TYPE_CHOICES, default="mcq")
     nature = models.CharField(max_length=150, blank=True, null=True)
     scheme = models.CharField(max_length=150, blank=True, null=True)
@@ -103,18 +131,40 @@ class Paper(models.Model):
         ordering = ["name"]
 
     def __str__(self):
-        return f"{self.exam_family}-{self.name}"
+        if self.exam:
+            return f"{self.exam} - {self.name}"
+        if self.exam_family:
+            return f"{self.exam_family} - {self.name}"
+        return self.name
+
+    def clean(self):
+        errors = {}
+
+        if not self.exam_family:
+            errors["exam_family"] = "Exam family is required."
+        elif self.exam_family.parent is not None:
+            errors["exam_family"] = "Exam family must be a root exam."
+
+        if self.exam:
+            if self.exam.parent is None:
+                errors["exam"] = "Exam must be a stream variant."
+            elif self.exam_family and self.exam.parent_id != self.exam_family_id:
+                errors["exam"] = "Stream exam must belong to the selected exam family."
+
+        if errors:
+            raise ValidationError(errors)
 
 
 class ExamPaper(models.Model):
-    """Junction table: assigns a Paper to an ExamStage."""
-
     stage = models.ForeignKey(ExamStage, on_delete=models.CASCADE, related_name="exam_papers")
     paper = models.ForeignKey(Paper, on_delete=models.CASCADE, related_name="exam_papers")
     order = models.PositiveSmallIntegerField()
 
     class Meta:
-        unique_together = ("stage", "paper")
+        unique_together = [
+            ("stage", "paper"),
+            ("stage", "order"),
+        ]
         ordering = ["stage", "order"]
 
     def __str__(self):
