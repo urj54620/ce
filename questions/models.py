@@ -32,7 +32,7 @@ class QuestionGroup(models.Model):
     context_html = models.TextField(blank=True, null=True)
 
     def __str__(self):
-        return self.title or f"Group {self.id}"
+        return f"Group {self.id}"
 
 class Question(models.Model):
     # ------------------------------------------------------------------

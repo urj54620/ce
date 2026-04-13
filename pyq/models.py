@@ -64,6 +64,7 @@ class MCQPaper(models.Model):
         blank=True, null=True,
         help_text="Exam year. Required for PYQ.",
     )
+    date=models.DateField(blank=True, null=True)
     shift = models.CharField(max_length=30, blank=True, null=True)
     set_code = models.CharField(max_length=30, blank=True, null=True)   # Set A / Set B
 
@@ -90,6 +91,11 @@ class MCQPaper(models.Model):
         help_text="Path includes paper/year/shift/set.",
         blank=True, null=True,
     )
+    answer_key_file = models.FileField(
+        upload_to="mcq_papers/%Y/answer_keys/", blank=True, null=True,
+        help_text="Optional answer key file. Used for auto-verification if present.",
+    )
+
 
     # Parsing cache
     total_questions_declared = models.PositiveSmallIntegerField(blank=True, null=True)
@@ -104,7 +110,7 @@ class MCQPaper(models.Model):
     )
 
     # Workflow
-    status = models.CharField(max_length=20, choices=STATUS_CHOICES, default="opnened")
+    status = models.CharField(max_length=20, choices=STATUS_CHOICES, default="opened")
     notes = models.TextField(blank=True, null=True)
     created_by = models.ForeignKey(
         settings.AUTH_USER_MODEL,
@@ -171,7 +177,7 @@ class QuesGroup(models.Model):
     context_html = models.TextField(blank=True, null=True)
 
     def __str__(self):
-        return self.title or f"Group {self.id}"
+        return f"Group {self.id}"
     
 class Ques(models.Model):
     """
