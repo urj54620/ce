@@ -1,15 +1,21 @@
 import hashlib
+import re
 import unicodedata
 
 from django.conf import settings
+from django.core.exceptions import ValidationError
 from django.db import models
 
-from syllabus.models import (
-    Subject, Section, Topic, SubTopic,
-    PaperSubTopic, PaperTopic,
-)
 from exams.models import Paper
 from questions.models import Question, OLT
+from syllabus.models import (
+    Subject,
+    Section,
+    Topic,
+    SubTopic,
+    PaperSubTopic,
+    PaperTopic,
+)
 
 
 class Institute(models.Model):
@@ -20,6 +26,9 @@ class Institute(models.Model):
     website = models.URLField(blank=True, null=True)
     is_active = models.BooleanField(default=True)
 
+    class Meta:
+        ordering = ["name"]
+
     def __str__(self):
         return f"{self.name} ({self.code})"
 
@@ -27,12 +36,10 @@ class Institute(models.Model):
 class MCQPaper(models.Model):
     """
     Physical administered instance of a Paper in a given year/shift/set.
-    Also acts as PaperEdition — no separate model needed.
 
-    Rules
-    -----
-    PYQ  → paper + year required.
-    MOCK / OTHER → institute + test_code required.
+    Rules:
+    - PYQ requires paper + year.
+    - MOCK / OTHER requires institute + test_code.
     """
 
     SOURCE_TYPE_CHOICES = [
@@ -40,6 +47,7 @@ class MCQPaper(models.Model):
         ("MOCK", "Mock / Test Series"),
         ("OTHER", "Other"),
     ]
+
     STATUS_CHOICES = [
         ("opened", "Opened"),
         ("uploaded", "Uploaded"),
@@ -52,69 +60,98 @@ class MCQPaper(models.Model):
         ("failed", "Failed"),
     ]
 
-    source_type = models.CharField(max_length=10, choices=SOURCE_TYPE_CHOICES, default="PYQ")
+    source_type = models.CharField(
+        max_length=10,
+        choices=SOURCE_TYPE_CHOICES,
+        default="PYQ",
+    )
 
     # PYQ fields
     paper = models.ForeignKey(
-        Paper, on_delete=models.SET_NULL, null=True, blank=True,
+        Paper,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
         related_name="mcq_papers",
         help_text="Required for PYQ.",
     )
     year = models.PositiveSmallIntegerField(
-        blank=True, null=True,
+        blank=True,
+        null=True,
         help_text="Exam year. Required for PYQ.",
     )
-    date=models.DateField(blank=True, null=True)
+    date = models.DateField(blank=True, null=True)
     shift = models.CharField(max_length=30, blank=True, null=True)
-    set_code = models.CharField(max_length=30, blank=True, null=True)   # Set A / Set B
+    set_code = models.CharField(max_length=30, blank=True, null=True)
 
     # Mock / Other fields
     institute = models.ForeignKey(
-        Institute, on_delete=models.SET_NULL, null=True, blank=True,
+        Institute,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
         related_name="mcq_papers",
         help_text="Required for MOCK / OTHER.",
     )
     test_code = models.CharField(
-        max_length=120, blank=True, null=True,
+        max_length=120,
+        blank=True,
+        null=True,
         help_text="Institute-specific test code. Required for MOCK / OTHER.",
     )
     test_name = models.CharField(max_length=250, blank=True)
     target_paper = models.ForeignKey(
-        Paper, on_delete=models.SET_NULL, null=True, blank=True,
+        Paper,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
         related_name="mock_papers",
         help_text="Real paper this mock simulates.",
     )
 
-    # File
+    # Direct JSON upload option
+    question_set_json = models.JSONField(blank=True, null=True)
+
+    # Files
     pdf_file = models.FileField(
         upload_to="mcq_papers/%Y/",
-        help_text="Path includes paper/year/shift/set.",
-        blank=True, null=True,
+        blank=True,
+        null=True,
+        help_text="Uploaded MCQ paper PDF.",
     )
     answer_key_file = models.FileField(
-        upload_to="mcq_papers/%Y/answer_keys/", blank=True, null=True,
+        upload_to="mcq_papers/%Y/answer_keys/",
+        blank=True,
+        null=True,
         help_text="Optional answer key file. Used for auto-verification if present.",
     )
-
 
     # Parsing cache
     total_questions_declared = models.PositiveSmallIntegerField(blank=True, null=True)
     raw_ocr_text = models.TextField(
-        blank=True, null=True,
+        blank=True,
+        null=True,
         help_text="Raw OCR output. Used by parsing agents.",
     )
     questions_extracted = models.JSONField(
         default=dict,
-        blank=True, null=True,
+        blank=True,
+        null=True,
         help_text="Temporary parse cache. Cleared after Ques records are created.",
     )
 
     # Workflow
-    status = models.CharField(max_length=20, choices=STATUS_CHOICES, default="opened")
+    status = models.CharField(
+        max_length=20,
+        choices=STATUS_CHOICES,
+        default="opened",
+    )
     notes = models.TextField(blank=True, null=True)
     created_by = models.ForeignKey(
         settings.AUTH_USER_MODEL,
-        on_delete=models.SET_NULL, null=True, blank=True,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
         related_name="uploaded_mcq_papers",
     )
     created_at = models.DateTimeField(auto_now_add=True)
@@ -122,20 +159,44 @@ class MCQPaper(models.Model):
 
     class Meta:
         ordering = ["-year", "paper"]
+        constraints = [
+            models.UniqueConstraint(
+                fields=["paper", "year", "shift", "set_code"],
+                condition=models.Q(source_type="PYQ"),
+                name="unique_pyq_mcqpaper_instance",
+            ),
+            models.UniqueConstraint(
+                fields=["institute", "test_code"],
+                condition=models.Q(source_type__in=["MOCK", "OTHER"]),
+                name="unique_mock_other_test_code_per_institute",
+            ),
+        ]
 
     def __str__(self):
         if self.source_type == "PYQ":
-            return f"{self.paper} — {self.year} (Shift: {self.shift or '–'}, Set: {self.set_code or '–'})"
+            return (
+                f"{self.paper} — {self.year} "
+                f"(Shift: {self.shift or '–'}, Set: {self.set_code or '–'})"
+            )
         return f"{self.test_name or self.test_code} [{self.institute}]"
 
     def clean(self):
-        from django.core.exceptions import ValidationError
+        errors = {}
+
         if self.source_type == "PYQ":
-            if not self.paper_id or not self.year:
-                raise ValidationError("PYQ papers require both 'paper' and 'year'.")
+            if not self.paper_id:
+                errors["paper"] = "PYQ papers require a paper."
+            if not self.year:
+                errors["year"] = "PYQ papers require a year."
+
         elif self.source_type in ("MOCK", "OTHER"):
-            if not self.institute_id or not self.test_code:
-                raise ValidationError("Mock/Other papers require both 'institute' and 'test_code'.")
+            if not self.institute_id:
+                errors["institute"] = "Mock/Other papers require an institute."
+            if not self.test_code:
+                errors["test_code"] = "Mock/Other papers require a test code."
+
+        if errors:
+            raise ValidationError(errors)
 
 
 class ParseRun(models.Model):
@@ -148,11 +209,19 @@ class ParseRun(models.Model):
         ("failed", "Failed"),
     ]
 
-    paper = models.ForeignKey(MCQPaper, on_delete=models.CASCADE, related_name="parse_runs")
-    engine = models.CharField(max_length=80)            # e.g. docling, pdfplumber, ocr
+    paper = models.ForeignKey(
+        MCQPaper,
+        on_delete=models.CASCADE,
+        related_name="parse_runs",
+    )
+    engine = models.CharField(max_length=80)
     config = models.JSONField(default=dict)
-    metrics = models.JSONField(default=dict)            # e.g. questions_found, confidence_avg
-    status = models.CharField(max_length=20, choices=STATUS_CHOICES, default="created")
+    metrics = models.JSONField(default=dict)
+    status = models.CharField(
+        max_length=20,
+        choices=STATUS_CHOICES,
+        default="created",
+    )
     started_at = models.DateTimeField(blank=True, null=True)
     completed_at = models.DateTimeField(blank=True, null=True)
     error = models.TextField(blank=True, null=True)
@@ -163,7 +232,10 @@ class ParseRun(models.Model):
     def __str__(self):
         return f"ParseRun [{self.engine}] on {self.paper} — {self.status}"
 
+
 class QuesGroup(models.Model):
+    """Common passage/direction/case/data group for staged questions."""
+
     GROUP_TYPE_CHOICES = [
         ("passage", "Passage"),
         ("direction", "Direction"),
@@ -172,21 +244,37 @@ class QuesGroup(models.Model):
         ("other", "Other"),
     ]
 
-    group_type = models.CharField(max_length=20, choices=GROUP_TYPE_CHOICES, default="passage")
+    mcq_paper = models.ForeignKey(
+        MCQPaper,
+        on_delete=models.CASCADE,
+        related_name="question_groups",
+    )
+    group_type = models.CharField(
+        max_length=20,
+        choices=GROUP_TYPE_CHOICES,
+        default="passage",
+    )
     number_of_questions = models.PositiveSmallIntegerField()
     context_html = models.TextField(blank=True, null=True)
+    q_serials = models.JSONField(
+        default=list,
+        help_text="List of question serials (q_no_int) that belong to this group.",
+    )
+
+    class Meta:
+        ordering = ["mcq_paper", "id"]
 
     def __str__(self):
-        return f"Group {self.id}"
-    
+        return f"{self.mcq_paper} | {self.group_type} group #{self.id}"
+
+
 class Ques(models.Model):
     """
     Staged question extracted from an MCQPaper.
 
     Questions land here first. Humans and AI agents fix formatting,
-    verify the correct answer, add explanations, and tag to the paper
-    syllabus tree before the question is promoted to questions.Question
-    via Ques.publish().
+    verify answers, add explanations, and tag them before a service layer
+    promotes them to the final Question bank.
     """
 
     STATUS_CHOICES = [
@@ -198,123 +286,195 @@ class Ques(models.Model):
         ("rejected", "Rejected"),
     ]
 
-    # ------------------------------------------------------------------
+    OPTION_CHOICES = [
+        ("A", "A"),
+        ("B", "B"),
+        ("C", "C"),
+        ("D", "D"),
+        ("E", "E"),
+        ("F", "F"),
+    ]
+
     # Source
-    # ------------------------------------------------------------------
-    mcq_paper = models.ForeignKey(MCQPaper, on_delete=models.CASCADE, related_name="staged_questions")
+    mcq_paper = models.ForeignKey(
+        MCQPaper,
+        on_delete=models.CASCADE,
+        related_name="staged_questions",
+    )
     parse_run = models.ForeignKey(
-        ParseRun, on_delete=models.SET_NULL, null=True, blank=True,
+        ParseRun,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
         related_name="staged_questions",
     )
 
-    # ------------------------------------------------------------------
-    # Question numbering
-    # ------------------------------------------------------------------
-    q_no_int = models.PositiveIntegerField(blank=True, null=True)       # unique per paper
-    q_no_raw = models.CharField(max_length=30, blank=True, null=True)   # as printed
+    # Numbering
+    q_no_int = models.PositiveIntegerField(blank=True, null=True)
+    q_no_raw = models.CharField(max_length=30, blank=True, null=True)
 
-
-    # ------------------------------------------------------------------
-    # Grouping for passage/direction/case/data sets     
-    # ------------------------------------------------------------------
+    # Grouping
     group = models.ForeignKey(
-    QuesGroup,
-    on_delete=models.SET_NULL,
-    null=True,
-    blank=True,
-    related_name="questions"
-)
+        QuesGroup,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name="questions",
+    )
     group_order = models.PositiveSmallIntegerField(blank=True, null=True)
 
-    # ------------------------------------------------------------------
     # Content
-    # ------------------------------------------------------------------
     question_html = models.TextField()
     option_a = models.TextField()
     option_b = models.TextField()
     option_c = models.TextField()
     option_d = models.TextField()
+    option_e = models.TextField(blank=True, null=True)
+    option_f = models.TextField(blank=True, null=True)
+
+    option_count = models.PositiveSmallIntegerField(
+        default=4,
+        help_text="Number of visible options in the question.",
+    )
+
     correct_option = models.CharField(
-        max_length=1, blank=True, null=True,
-        help_text="A / B / C / D. May be unknown at extraction time.",
+        max_length=1,
+        choices=OPTION_CHOICES,
+        blank=True,
+        null=True,
+        help_text="A / B / C / D / E / F. May be unknown at extraction time.",
     )
     explanation_html = models.TextField(blank=True, null=True)
 
-    # ------------------------------------------------------------------
+    # Optional parser/review support
+    raw_text = models.TextField(blank=True, null=True)
+    source_page_number = models.PositiveSmallIntegerField(blank=True, null=True)
+
+    # Current affairs flag
+    has_current_affairs = models.BooleanField(default=False)
+
     # Parse metadata
-    # ------------------------------------------------------------------
     has_images = models.BooleanField(default=False)
     has_math = models.BooleanField(default=False)
-    confidence = models.FloatField(default=0.0, help_text="Parser confidence score 0–1.")
+    is_grouped = models.BooleanField(default=False)
+    confidence = models.FloatField(
+        default=0.0,
+        help_text="Parser confidence score 0–1.",
+    )
+    answer_confidence = models.FloatField(
+        default=0.0,
+        help_text="Answer extraction confidence score 0–1.",
+    )
     quality_flags = models.JSONField(
         default=list,
         help_text='QA issues, e.g. ["missing_option", "multi_col"].',
     )
+    llm_suggested_tags = models.JSONField(default=dict, blank=True)
 
-    # ------------------------------------------------------------------
-    # Paper context (for tagging)
-    # ------------------------------------------------------------------
+    # Paper context
     paper = models.ForeignKey(
-        Paper, on_delete=models.SET_NULL, null=True, blank=True,
+        Paper,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
         related_name="staged_questions",
     )
 
-    # ------------------------------------------------------------------
-    # Tagging — paper syllabus nodes
-    # ------------------------------------------------------------------
+    # Paper syllabus nodes
     paper_subtopic = models.ForeignKey(
-        PaperSubTopic, on_delete=models.SET_NULL, null=True, blank=True,
+        PaperSubTopic,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
         related_name="staged_questions",
     )
     paper_topic = models.ForeignKey(
-        PaperTopic, on_delete=models.SET_NULL, null=True, blank=True,
+        PaperTopic,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
         related_name="staged_questions",
     )
 
-    # ------------------------------------------------------------------
-    # Tagging — canonical flat FKs (auto-populated on save)
-    # ------------------------------------------------------------------
-    subject = models.ForeignKey(Subject, on_delete=models.SET_NULL, null=True, blank=True, related_name="staged_questions")
-    section = models.ForeignKey(Section, on_delete=models.SET_NULL, null=True, blank=True, related_name="staged_questions")
-    topic = models.ForeignKey(Topic, on_delete=models.SET_NULL, null=True, blank=True, related_name="staged_questions")
-    subtopic = models.ForeignKey(SubTopic, on_delete=models.SET_NULL, null=True, blank=True, related_name="staged_questions")
-    olt = models.ForeignKey(OLT, on_delete=models.SET_NULL, null=True, blank=True, related_name="staged_questions")
+    # Canonical flat FKs
+    subject = models.ForeignKey(
+        Subject,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name="staged_questions",
+    )
+    section = models.ForeignKey(
+        Section,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name="staged_questions",
+    )
+    topic = models.ForeignKey(
+        Topic,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name="staged_questions",
+    )
+    subtopic = models.ForeignKey(
+        SubTopic,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name="staged_questions",
+    )
+    olt = models.ForeignKey(
+        OLT,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name="staged_questions",
+    )
 
-    # ------------------------------------------------------------------
+    # LLM-suggested names before FK mapping
+    subject_name = models.CharField(max_length=100, blank=True, null=True)
+    section_name = models.CharField(max_length=100, blank=True, null=True)
+    topic_name = models.CharField(max_length=100, blank=True, null=True)
+    subtopic_name = models.CharField(max_length=100, blank=True, null=True)
+
     # Review workflow
-    # ------------------------------------------------------------------
-    status = models.CharField(max_length=20, choices=STATUS_CHOICES, default="extracted")
+    status = models.CharField(
+        max_length=20,
+        choices=STATUS_CHOICES,
+        default="extracted",
+    )
     reviewer_notes = models.TextField(blank=True, null=True)
     reviewed_by = models.ForeignKey(
         settings.AUTH_USER_MODEL,
-        on_delete=models.SET_NULL, null=True, blank=True,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
         related_name="reviewed_questions",
     )
     reviewed_at = models.DateTimeField(blank=True, null=True)
 
-    # ------------------------------------------------------------------
-    # Publication
-    # ------------------------------------------------------------------
+    # Publication link only; publishing workflow belongs in service layer
     published_question = models.OneToOneField(
         Question,
-        on_delete=models.SET_NULL, null=True, blank=True,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
         related_name="source_ques",
-        help_text="Set on publication.",
+        help_text="Set by publishing service after promotion to Question.",
     )
+
     fingerprint = models.CharField(
         max_length=64,
-        help_text=(
-            "SHA-256 of normalised question_html + option_a/b/c/d. "
-            "Used for deduplication within the same MCQPaper."
-        ),
+        help_text="SHA-256 of normalised question_html + options A-F.",
     )
 
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 
     class Meta:
-        # Primary dedup guard: one unique content fingerprint per MCQPaper.
-        # q_no_int uniqueness is enforced separately and is nullable-safe.
+        ordering = ["mcq_paper", "q_no_int"]
         constraints = [
             models.UniqueConstraint(
                 fields=["mcq_paper", "fingerprint"],
@@ -326,185 +486,174 @@ class Ques(models.Model):
                 name="unique_ques_q_no_int_per_paper",
             ),
         ]
-        ordering = ["mcq_paper", "q_no_int"]
 
     def __str__(self):
         return f"Ques Q{self.q_no_raw or self.q_no_int} | {self.mcq_paper} [{self.status}]"
 
-    # ------------------------------------------------------------------
-    # Fingerprint
-    # ------------------------------------------------------------------
-
     @staticmethod
     def _normalise(text: str) -> str:
-        """
-        Strip HTML tags, collapse whitespace, lowercase, and apply Unicode
-        NFC normalisation so that cosmetically identical strings from
-        different parse runs hash identically.
-        """
-        import re
         text = unicodedata.normalize("NFC", text or "")
-        text = re.sub(r"<[^>]+>", " ", text)       # strip HTML tags
-        text = re.sub(r"\s+", " ", text).strip()    # collapse whitespace
+        text = re.sub(r"<[^>]+>", " ", text)
+        text = re.sub(r"\s+", " ", text).strip()
         return text.lower()
 
     def compute_fingerprint(self) -> str:
-        """
-        SHA-256 over the normalised concatenation of the five content fields.
-        A pipe character separates fields to prevent boundary collisions.
-        """
         raw = " | ".join(
-            self._normalise(f)
-            for f in (
+            self._normalise(value)
+            for value in (
                 self.question_html,
                 self.option_a,
                 self.option_b,
                 self.option_c,
                 self.option_d,
+                self.option_e,
+                self.option_f,
             )
         )
         return hashlib.sha256(raw.encode("utf-8")).hexdigest()
 
-    # ------------------------------------------------------------------
-    # Auto-populate canonical flat FKs (mirrors Question.save logic)
-    # ------------------------------------------------------------------
+    def _populate_paper_from_mcq_paper(self):
+        if self.paper_id or not self.mcq_paper_id:
+            return
+
+        if self.mcq_paper.source_type == "PYQ":
+            self.paper = self.mcq_paper.paper
+        else:
+            self.paper = self.mcq_paper.target_paper
 
     def _populate_canonical_fks(self):
         if self.paper_subtopic_id:
             st = self.paper_subtopic.subtopic
             t = st.topic
             sec = t.section
+
             self.subtopic = st
             self.topic = t
             self.section = sec
             self.subject = sec.subject
+
         elif self.paper_topic_id:
             t = self.paper_topic.topic
             sec = t.section
+
             self.subtopic = None
             self.topic = t
             self.section = sec
             self.subject = sec.subject
 
-    def save(self, *args, **kwargs):
-        # Always keep fingerprint in sync with content.
-        self.fingerprint = self.compute_fingerprint()
-        self._populate_canonical_fks()
-        super().save(*args, **kwargs)
+    def _set_option_count(self):
+        if self.option_f:
+            self.option_count = 6
+        elif self.option_e:
+            self.option_count = 5
+        else:
+            self.option_count = 4
 
-    # ------------------------------------------------------------------
-    # Dedup-aware entry point for the ingestion pipeline
-    # ------------------------------------------------------------------
+    def clean(self):
+        errors = {}
+
+        if self.correct_option:
+            self.correct_option = self.correct_option.upper()
+
+        if self.option_f and not self.option_e:
+            errors["option_f"] = "Option F cannot exist without Option E."
+
+        if self.correct_option == "E" and not self.option_e:
+            errors["correct_option"] = "Correct option is E, but option_e is empty."
+
+        if self.correct_option == "F" and not self.option_f:
+            errors["correct_option"] = "Correct option is F, but option_f is empty."
+
+        if self.correct_option and self.correct_option not in dict(self.OPTION_CHOICES):
+            errors["correct_option"] = "Correct option must be between A and F."
+
+        if errors:
+            raise ValidationError(errors)
+
+    def save(self, *args, **kwargs):
+        if self.correct_option:
+            self.correct_option = self.correct_option.upper()
+
+        self._populate_paper_from_mcq_paper()
+        self._populate_canonical_fks()
+        self._set_option_count()
+        self.fingerprint = self.compute_fingerprint()
+
+        super().save(*args, **kwargs)
 
     @classmethod
     def save_or_overwrite(cls, mcq_paper, parse_run, data: dict) -> "Ques":
         """
-        The canonical way for a ParseRun to persist an extracted question.
+        Dedup-aware entry point for ingestion.
 
-        1. Compute the fingerprint from *data* content fields.
-        2. Look for an existing Ques row with the same mcq_paper + fingerprint.
-        3a. Not found → create a new Ques row.
-        3b. Found, status is 'published' → do NOT overwrite; return the
-            existing row unchanged so reviewed work is never clobbered.
-        3c. Found, status is anything else → overwrite all fields in place
-            and update parse_run to the latest run.
-
-        Parameters
-        ----------
-        mcq_paper : MCQPaper
-            The paper this question belongs to.
-        parse_run : ParseRun | None
-            The current parse run (may be None for JSON ingestion).
-        data : dict
-            Keyword arguments matching Ques field names. Must include at
-            minimum: question_html, option_a, option_b, option_c, option_d.
-
-        Returns
-        -------
-        Ques
-            The created or updated instance.
+        Priority:
+        1. Match by mcq_paper + q_no_int, if q_no_int is available.
+        2. Else match by mcq_paper + fingerprint.
+        3. Do not overwrite published questions.
         """
-        # Build a throwaway instance just to compute the fingerprint.
+
         tmp = cls(
             question_html=data.get("question_html", ""),
             option_a=data.get("option_a", ""),
             option_b=data.get("option_b", ""),
             option_c=data.get("option_c", ""),
             option_d=data.get("option_d", ""),
+            option_e=data.get("option_e"),
+            option_f=data.get("option_f"),
         )
         fingerprint = tmp.compute_fingerprint()
 
-        try:
-            existing = cls.objects.get(mcq_paper=mcq_paper, fingerprint=fingerprint)
-        except cls.DoesNotExist:
-            existing = None
+        existing = None
+        q_no_int = data.get("q_no_int")
 
-        if existing is not None:
+        if q_no_int:
+            existing = cls.objects.filter(
+                mcq_paper=mcq_paper,
+                q_no_int=q_no_int,
+            ).first()
+
+        if existing is None:
+            existing = cls.objects.filter(
+                mcq_paper=mcq_paper,
+                fingerprint=fingerprint,
+            ).first()
+
+        if existing:
             if existing.status == "published":
-                # Reviewed and published — never overwrite.
                 return existing
 
-            # Overwrite all incoming fields; preserve review work already done.
+            protected_fields = {
+                "reviewer_notes",
+                "reviewed_by",
+                "reviewed_at",
+                "published_question",
+            }
+
             for field, value in data.items():
-                setattr(existing, field, value)
+                if field not in protected_fields:
+                    setattr(existing, field, value)
+
             existing.mcq_paper = mcq_paper
             existing.parse_run = parse_run
-            existing.fingerprint = fingerprint   # already correct, explicit for clarity
-            existing._populate_canonical_fks()
-            existing.save()   # triggers full save (fingerprint recomputed — same result)
+            existing.fingerprint = fingerprint
+            existing.save()
             return existing
 
-        # No duplicate found — create fresh.
-        instance = cls(mcq_paper=mcq_paper, parse_run=parse_run, **data)
-        instance.save()   # fingerprint computed inside save()
-        return instance
-
-    # ------------------------------------------------------------------
-    # Publish: promote staged question to the canonical question bank
-    # ------------------------------------------------------------------
-    def publish(self):
-        """
-        Create (or update) a questions.Question from this Ques record.
-        Sets published_question and marks status as 'published'.
-        """
-        if self.status != "approved":
-            raise ValueError("Only approved staged questions can be published.")
-
-        q, created = Question.objects.update_or_create(
-            pk=self.published_question_id if self.published_question_id else None,
-            defaults=dict(
-                source_type="PYQ",
-                paper=self.paper,
-                mcq_paper=self.mcq_paper,
-                year=self.mcq_paper.year,
-                q_no=self.q_no_raw or str(self.q_no_int or ""),
-                question_html=self.question_html,
-                option_a=self.option_a,
-                option_b=self.option_b,
-                option_c=self.option_c,
-                option_d=self.option_d,
-                correct_option=self.correct_option or "",
-                explanation_html=self.explanation_html or "",
-                paper_subtopic=self.paper_subtopic,
-                paper_topic=self.paper_topic,
-                olt=self.olt,
-                check_status="checked",
-                is_active=True,
-            ),
+        instance = cls(
+            mcq_paper=mcq_paper,
+            parse_run=parse_run,
+            **data,
         )
-
-        self.published_question = q
-        self.status = "published"
-        self.save(update_fields=["published_question", "status", "updated_at"])
-        return q
+        instance.save()
+        return instance
 
 
 class QuesMedia(models.Model):
     """
     Media assets attached to a staged Ques.
 
-    On publish, corresponding QuestionImage records are created and HTML
-    placeholders in the question stem are rewritten with final image refs.
+    On publish, a service layer can create corresponding QuestionImage records
+    and rewrite HTML placeholders with final image references.
     """
 
     USAGE_CHOICES = [
@@ -513,23 +662,33 @@ class QuesMedia(models.Model):
         ("opt_b", "Option B"),
         ("opt_c", "Option C"),
         ("opt_d", "Option D"),
+        ("opt_e", "Option E"),
+        ("opt_f", "Option F"),
         ("explanation", "Explanation"),
     ]
 
-    ques = models.ForeignKey(Ques, on_delete=models.CASCADE, related_name="media")
+    ques = models.ForeignKey(
+        Ques,
+        on_delete=models.CASCADE,
+        related_name="media",
+    )
     file = models.ImageField(upload_to="ques_media/")
     usage = models.CharField(max_length=20, choices=USAGE_CHOICES)
     caption = models.CharField(max_length=200, blank=True, null=True)
     page_number = models.PositiveSmallIntegerField(
-        blank=True, null=True,
+        blank=True,
+        null=True,
         help_text="PDF page this image was extracted from.",
     )
     bbox = models.JSONField(
-        blank=True, null=True,
+        blank=True,
+        null=True,
         help_text="Bounding box {x0, y0, x1, y1} on the source page.",
     )
     content_hash = models.CharField(
-        max_length=64, blank=True, null=True,
+        max_length=64,
+        blank=True,
+        null=True,
         help_text="SHA-256 hash for duplicate image detection.",
     )
 

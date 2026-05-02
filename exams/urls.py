@@ -4,5 +4,5 @@ from .views import exam_hierarchy
 app_name = "exams"
 
 urlpatterns = [
-    path("hierarchy/", exam_hierarchy, name="exam_hierarchy"),
+    path("exam-hierarchy/", exam_hierarchy, name="exam_hierarchy"),
 ]

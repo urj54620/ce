@@ -1,0 +1,92 @@
+<div class="stage-box">
+    <div class="stage-title">
+        {{ stage.order }}. {{ stage.name }}
+        {% if stage.stage_type %}({{ stage.stage_type }}){% endif %}
+
+        {% if stage.stage_mode and stage.stage_mode != "written" %}
+            <span class="badge">{{ stage.stage_mode }}</span>
+        {% endif %}
+    </div>
+
+    {% if not stage.requires_papers %}
+        <div class="no-paper-stage">
+            This stage does not require papers.
+        </div>
+    {% else %}
+
+        {% if stage.compulsory_papers %}
+            <ul class="paper-list">
+                {% for ep in stage.compulsory_papers %}
+                    <li>
+                        <strong>{{ ep.order }}.</strong>
+                        {{ ep.paper.name }}
+
+                        {% if ep.paper.code %}
+                            — {{ ep.paper.code }}
+                        {% endif %}
+
+                        {% if ep.paper.paper_type %}
+                            [{{ ep.paper.paper_type }}]
+                        {% endif %}
+
+                        {% if ep.paper_role == "qualifying" or ep.is_qualifying %}
+                            <span class="badge badge-qualifying">qualifying</span>
+                        {% endif %}
+
+                        {% if not ep.marks_counted %}
+                            <span class="badge">marks not counted</span>
+                        {% endif %}
+                    </li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            <div class="empty">No compulsory papers linked to this stage.</div>
+        {% endif %}
+
+        {% if stage.optional_groups %}
+            <details class="optional-toggle">
+                <summary>Optional / Choice Papers</summary>
+
+                <div class="optional-content">
+                    {% for group in stage.optional_groups %}
+                        <div class="choice-group-box">
+                            <div class="choice-group-title">
+                                {% if group.choice_group %}
+                                    {{ group.choice_group.name }}
+                                {% else %}
+                                    Ungrouped Optional Papers
+                                {% endif %}
+
+                                <span class="badge badge-optional">optional</span>
+                            </div>
+
+                            <ul class="paper-list">
+                                {% for ep in group.papers %}
+                                    <li>
+                                        <strong>{{ ep.order }}.</strong>
+                                        {{ ep.paper.name }}
+
+                                        {% if ep.paper.code %}
+                                            — {{ ep.paper.code }}
+                                        {% endif %}
+
+                                        {% if ep.paper.paper_type %}
+                                            [{{ ep.paper.paper_type }}]
+                                        {% endif %}
+
+                                        {% if ep.choice %}
+                                            <div class="choice-name">
+                                                Choice: {{ ep.choice.name }}
+                                            </div>
+                                        {% endif %}
+                                    </li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    {% endfor %}
+                </div>
+            </details>
+        {% endif %}
+
+    {% endif %}
+</div>

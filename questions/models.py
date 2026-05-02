@@ -154,6 +154,15 @@ class Question(models.Model):
         help_text="Fallback when subtopic-level tagging is not done.",
     )
 
+
+     # ------------------------------------------------------------------
+    # Syllabus node names assigned by LLM (for filtering without joins and tagging to fks)
+    # ------------------------------------------------------------------
+
+    subject_name = models.CharField(max_length=100, blank=True, null=True)
+    section_name = models.CharField(max_length=100, blank=True, null=True)  
+    topic_name = models.CharField(max_length=100, blank=True, null=True)
+    subtopic_name = models.CharField(max_length=100, blank=True, null=True)
     # ------------------------------------------------------------------
     # Tagging — canonical flat FKs (auto-populated on save)
     # ------------------------------------------------------------------
