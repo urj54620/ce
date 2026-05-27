@@ -1,3 +1,4 @@
+#core/storage_backends.py
 import os
 from storages.backends.gcloud import GoogleCloudStorage
 

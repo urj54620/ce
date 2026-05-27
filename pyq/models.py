@@ -5,7 +5,7 @@ import unicodedata
 from django.conf import settings
 from django.core.exceptions import ValidationError
 from django.db import models
-
+from core.storage_backends import MCQPaperStorage
 from exams.models import Paper
 from questions.models import Question, OLT
 from syllabus.models import (
@@ -115,15 +115,25 @@ class MCQPaper(models.Model):
     # Files
     pdf_file = models.FileField(
         upload_to="mcq_papers/%Y/",
+        storage=MCQPaperStorage(),
         blank=True,
         null=True,
         help_text="Uploaded MCQ paper PDF.",
     )
     answer_key_file = models.FileField(
         upload_to="mcq_papers/%Y/answer_keys/",
+        storage=MCQPaperStorage(),
         blank=True,
         null=True,
         help_text="Optional answer key file. Used for auto-verification if present.",
+    )
+
+    processed_pdf_file = models.FileField(
+        upload_to="mcq_papers/%Y/processed/",
+        storage=MCQPaperStorage(),
+        blank=True,
+        null=True,
+        help_text="The 2-col/3-col split version ready for Document AI.",
     )
 
     # Parsing cache

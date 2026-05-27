@@ -1,195 +1,187 @@
 {% extends "pyq/pyq-base.html" %}
 
-{% block title %}MCQ Papers{% endblock %}
+{% load static %}
 
 {% block content %}
-<div style="max-width: 1200px; margin: 0 auto; padding: 24px;">
-
-  <!-- Header -->
-  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
-    <div>
-      <h1 style="margin: 0; font-size: 24px;">MCQ Papers</h1>
-      <p style="margin: 4px 0 0; color: #666;">{{ total_count }} paper{{ total_count|pluralize }} found</p>
-    </div>
-  </div>
-
-  <!-- Filters -->
-  <form method="get" style="display: flex; gap: 12px; margin-bottom: 20px; flex-wrap: wrap;">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
     
-    <select name="status" onchange="this.form.submit()"
-      style="padding: 8px 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 14px;">
-      <option value="">All Statuses</option>
-      {% for value, label in status_choices %}
-        <option value="{{ value }}" {% if status_filter == value %}selected{% endif %}>
-          {{ label }}
-        </option>
-      {% endfor %}
-    </select>
+    <!-- Header & Action Buttons -->
+    <div class="sm:flex sm:items-center sm:justify-between mb-8">
+        <div>
+            <h1 class="text-2xl font-bold text-gray-900">PYQ & Mock Catalog</h1>
+            <p class="mt-2 text-sm text-gray-600">
+                Manage uploaded papers, split columns, and track extraction status.
+            </p>
+        </div>
+        <div class="mt-4 sm:mt-0 flex gap-3">
+            <a href="{% url 'pyq:pyp_upload' %}" class="inline-flex items-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700">
+                + Upload PYQ
+            </a>
+            <!-- Mock upload reserved for future scope, but button remains ready -->
+        </div>
+    </div>
 
-    <select name="source_type" onchange="this.form.submit()"
-      style="padding: 8px 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 14px;">
-      <option value="">All Types</option>
-      {% for value, label in source_choices %}
-        <option value="{{ value }}" {% if source_filter == value %}selected{% endif %}>
-          {{ label }}
-        </option>
-      {% endfor %}
-    </select>
+    <!-- Advanced Multi-Select Filters -->
+    <div class="bg-white p-5 rounded-lg shadow-sm border border-gray-200 mb-6">
+        <form method="get" class="space-y-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Status Filter (Single Select) -->
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Processing Status</label>
+                    <select name="status" class="block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm rounded-md">
+                        <option value="">All Statuses</option>
+                        {% for value, label in status_choices %}
+                            <option value="{{ value }}" {% if status_filter == value %}selected{% endif %}>{{ label }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
 
-    {% if status_filter or source_filter %}
-      <a href="{% url 'pyq:paper_list' %}"
-        style="padding: 8px 14px; background: #f0f0f0; border-radius: 6px; text-decoration: none; color: #333; font-size: 14px;">
-        ✕ Clear Filters
-      </a>
-    {% endif %}
+                <!-- Exam Filter (Multi-Select Checkboxes) -->
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Target Exams</label>
+                    <div class="max-h-32 overflow-y-auto border border-gray-300 rounded-md p-2 bg-gray-50 space-y-1">
+                        {% for exam in available_exams %}
+                        <label class="flex items-center space-x-2 text-sm text-gray-700 hover:bg-gray-100 p-1 rounded cursor-pointer">
+                            <input type="checkbox" name="exams" value="{{ exam.id }}" class="rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"
+                                {% if exam.id in selected_exams %}checked{% endif %}>
+                            <span>{{ exam.name }}</span>
+                        </label>
+                        {% endfor %}
+                    </div>
+                </div>
 
-  </form>
+                <!-- Paper Filter (Multi-Select Checkboxes) -->
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700 mb-2">Target Papers</label>
+                    <div class="max-h-32 overflow-y-auto border border-gray-300 rounded-md p-2 bg-gray-50 space-y-1">
+                        {% for paper in available_papers %}
+                        <label class="flex items-center space-x-2 text-sm text-gray-700 hover:bg-gray-100 p-1 rounded cursor-pointer">
+                            <input type="checkbox" name="papers" value="{{ paper.id }}" class="rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"
+                                {% if paper.id in selected_papers %}checked{% endif %}>
+                            <span>{{ paper.name }}</span>
+                        </label>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
 
-  <!-- Messages -->
-  {% if messages %}
-    {% for message in messages %}
-      <div style="padding: 12px 16px; margin-bottom: 16px; border-radius: 6px;
-        background: {% if message.tags == 'success' %}#e8f5e9{% elif message.tags == 'warning' %}#fff8e1{% else %}#fce4ec{% endif %};
-        color: {% if message.tags == 'success' %}#2e7d32{% elif message.tags == 'warning' %}#e65100{% else %}#b71c1c{% endif %};
-        border-left: 4px solid {% if message.tags == 'success' %}#4caf50{% elif message.tags == 'warning' %}#ff9800{% else %}#f44336{% endif %};">
-        {{ message }}
-      </div>
-    {% endfor %}
-  {% endif %}
+            <!-- Filter Actions -->
+            <div class="flex justify-end pt-4 border-t border-gray-100 gap-3">
+                {% if status_filter or selected_exams or selected_papers %}
+                    <a href="{% url 'pyq:paper_list' %}" class="inline-flex items-center px-4 py-2 text-sm font-medium text-red-600 bg-red-50 hover:bg-red-100 rounded-md">
+                        Clear Filters
+                    </a>
+                {% endif %}
+                <button type="submit" class="inline-flex items-center px-6 py-2 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-gray-800 hover:bg-gray-900">
+                    Apply Filters
+                </button>
+            </div>
+        </form>
+    </div>
 
-  <!-- Table -->
-  <div style="overflow-x: auto; border-radius: 8px; border: 1px solid #e0e0e0;">
-    <table style="width: 100%; border-collapse: collapse; font-size: 14px;">
-      <thead>
-        <tr style="background: #1f4e79; color: white;">
-          <th style="padding: 12px 16px; text-align: left;">Type</th>
-          <th style="padding: 12px 16px; text-align: left;">Exam / Institute</th>
-          <th style="padding: 12px 16px; text-align: left;">Paper / Test</th>
-          <th style="padding: 12px 16px; text-align: left;">Year / Code</th>
-          <th style="padding: 12px 16px; text-align: left;">Status</th>
-          <th style="padding: 12px 16px; text-align: center;">Questions</th>
-          <th style="padding: 12px 16px; text-align: center;">Actions</th>
-        </tr>
-      </thead>
-      <tbody>
-        {% for paper in papers %}
-        <tr style="border-bottom: 1px solid #eee; {% cycle '' 'background:#fafafa;' %}">
-
-          <!-- Type Badge -->
-          <td style="padding: 12px 16px;">
-            <span style="padding: 3px 8px; border-radius: 4px; font-size: 12px; font-weight: bold;
-              {% if paper.source_type == 'PYQ' %}background:#e3f2fd; color:#1565c0;
-              {% elif paper.source_type == 'MOCK' %}background:#f3e5f5; color:#6a1b9a;
-              {% else %}background:#e8f5e9; color:#2e7d32;{% endif %}">
-              {{ paper.get_source_type_display }}
-            </span>
-          </td>
-
-          <!-- Exam / Institute -->
-          <td style="padding: 12px 16px; font-weight: 500;">
-            {% if paper.source_type == 'PYQ' %}
-              {{ paper.exam|default:"—" }}
-            {% else %}
-              {{ paper.institute|default:"—" }}
-            {% endif %}
-          </td>
-
-          <!-- Paper / Test Name -->
-          <td style="padding: 12px 16px; color: #444;">
-            {% if paper.source_type == 'PYQ' %}
-              {{ paper.paper|default:"—" }}
-              {% if paper.stream %}
-                <br><small style="color:#888;">{{ paper.stream }}</small>
+    <!-- Data Table -->
+    <div class="bg-white shadow overflow-hidden sm:rounded-lg border border-gray-200">
+        <table class="min-w-full divide-y divide-gray-200">
+            <thead class="bg-gray-50">
+                <tr>
+                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Exam & Paper</th>
+                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Status</th>
+                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Uploaded</th>
+                    <th scope="col" class="relative px-6 py-3 text-right text-xs font-medium text-gray-500 uppercase tracking-wider">Actions</th>
+                </tr>
+            </thead>
+            <tbody class="bg-white divide-y divide-gray-200">
+                {% for paper in papers %}
+                <tr class="hover:bg-gray-50 transition-colors">
+                    
+                    <!-- Paper Info Column -->
+                   <!-- Paper Info Column -->
+<td class="px-6 py-4">
+  <div class="text-sm font-bold text-gray-900">
+      {% if paper.source_type == 'PYQ' %}
+          {% if paper.paper %}
+              {% if paper.paper.owning_exam %}
+                  {{ paper.paper.owning_exam.name }}
+              {% elif paper.paper.owning_head %}
+                  {{ paper.paper.owning_head.name }}
+              {% else %}
+                  Unknown Exam/Head
               {% endif %}
-            {% else %}
-              {{ paper.test_name|default:"—" }}
-            {% endif %}
-          </td>
-
-          <!-- Year / Test Code -->
-          <td style="padding: 12px 16px; color: #444;">
-            {% if paper.source_type == 'PYQ' %}
-              {{ paper.year|default:"—" }}
-              {% if paper.shift %}<br><small style="color:#888;">{{ paper.shift }}</small>{% endif %}
-              {% if paper.set_code %}<small style="color:#888;"> | Set {{ paper.set_code }}</small>{% endif %}
-            {% else %}
-              <code style="font-size: 12px; background: #f5f5f5; padding: 2px 6px; border-radius: 4px;">
-                {{ paper.test_code|default:"—" }}
-              </code>
-            {% endif %}
-          </td>
-
-          <!-- Status -->
-          <td style="padding: 12px 16px;">
-            <span style="padding: 3px 8px; border-radius: 4px; font-size: 12px;
-              {% if paper.status == 'published' %}background:#e8f5e9; color:#2e7d32;
-              {% elif paper.status == 'approved' %}background:#e3f2fd; color:#1565c0;
-              {% elif paper.status == 'review' %}background:#fff8e1; color:#e65100;
-              {% elif paper.status == 'failed' %}background:#fce4ec; color:#b71c1c;
-              {% else %}background:#f5f5f5; color:#555;{% endif %}">
-              {{ paper.get_status_display }}
-            </span>
-          </td>
-
-          <!-- Questions Count -->
-          <td style="padding: 12px 16px; text-align: center; color: #555;">
-            {{ paper.total_questions_declared|default:"—" }}
-          </td>
-
-          <!-- Actions -->
-          <td style="padding: 12px 16px; text-align: center; white-space: nowrap;">
-
-            <!-- Detail -->
-            <a href="{% url 'pyq:paper_detail' paper.id %}"
-              style="display:inline-block; padding: 5px 10px; margin: 2px;
-                background: #f0f0f0; color: #333; border-radius: 4px;
-                text-decoration: none; font-size: 12px;">
-              Detail
-            </a>
-
-            {% if paper.pdf_file %}
-              <!-- View -->
-              <a href="{% url 'pyq:view_pdf' paper.id %}" target="_blank"
-                style="display:inline-block; padding: 5px 10px; margin: 2px;
-                  background: #e3f2fd; color: #1565c0; border-radius: 4px;
-                  text-decoration: none; font-size: 12px;">
-                View
-              </a>
-
-              <!-- Download -->
-              <a href="{% url 'pyq:download_pdf' paper.id %}"
-                style="display:inline-block; padding: 5px 10px; margin: 2px;
-                  background: #e8f5e9; color: #2e7d32; border-radius: 4px;
-                  text-decoration: none; font-size: 12px;">
-                Download
-              </a>
-            {% else %}
-              <span style="font-size: 12px; color: #aaa;">No PDF</span>
-            {% endif %}
-
-            <!-- Delete -->
-            <a href="{% url 'pyq:delete_paper' paper.id %}"
-              style="display:inline-block; padding: 5px 10px; margin: 2px;
-                background: #fce4ec; color: #b71c1c; border-radius: 4px;
-                text-decoration: none; font-size: 12px;">
-              Delete
-            </a>
-
-          </td>
-        </tr>
-        {% empty %}
-        <tr>
-          <td colspan="7" style="padding: 48px; text-align: center; color: #888;">
-            No papers found.
-            {% if status_filter or source_filter %}
-              <a href="{% url 'pyq:paper_list' %}" style="color: #1565c0;">Clear filters</a>
-            {% endif %}
-          </td>
-        </tr>
-        {% endfor %}
-      </tbody>
-    </table>
+              <span class="text-indigo-600">({{ paper.year }})</span>
+          {% else %}
+              <span class="text-red-500">Missing Paper Link</span>
+          {% endif %}
+      {% else %}
+          {{ paper.test_name|default:paper.test_code }}
+      {% endif %}
   </div>
+  
+  <div class="text-xs text-gray-500 mt-1">
+      {% if paper.source_type == 'PYQ' %}
+          Paper: {{ paper.paper.name|default:"—" }}
+          {% if paper.shift %} | Shift: {{ paper.shift }}{% endif %}
+      {% else %}
+          Target: {{ paper.target_paper.name|default:"—" }}
+          | Inst: {{ paper.institute.name|default:"Unknown" }}
+      {% endif %}
+  </div>
+</td>
+                    <!-- Status Column -->
+                    <td class="px-6 py-4 whitespace-nowrap">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium capitalize
+                            {% if paper.status == 'opened' or paper.status == 'uploaded' %}bg-gray-100 text-gray-800
+                            {% elif paper.status == 'parsing' or paper.status == 'staged' %}bg-blue-100 text-blue-800
+                            {% elif paper.status == 'review' or paper.status == 'parsed' %}bg-yellow-100 text-yellow-800
+                            {% elif paper.status == 'approved' or paper.status == 'published' %}bg-green-100 text-green-800
+                            {% elif paper.status == 'failed' %}bg-red-100 text-red-800{% endif %}">
+                            {{ paper.status }}
+                        </span>
+                    </td>
 
+                    <!-- Upload Details Column -->
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+                        {{ paper.created_at|date:"d M Y" }}<br>
+                        <span class="text-xs">by {{ paper.created_by.username|default:"System" }}</span>
+                    </td>
+
+                    <!-- Action Buttons Column -->
+                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium space-x-2">
+                        
+                        <!-- View/Download Original PDF -->
+                        {% if paper.pdf_file %}
+                            <a href="{% url 'pyq:view_pdf' paper.id %}" target="_blank" class="text-blue-600 hover:text-blue-900" title="View PDF">
+                                <svg class="inline w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                            </a>
+                            <a href="{% url 'pyq:download_pdf' paper.id %}" class="text-gray-500 hover:text-gray-900" title="Download PDF">
+                                <svg class="inline w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                            </a>
+                        {% endif %}
+
+                        <!-- The Next Logical Step Button (Changes based on Status) -->
+                        <span class="text-gray-300">|</span>
+                        
+                        {% if paper.status == 'uploaded' or paper.status == 'opened' %}
+                            <a href="#" class="text-orange-600 hover:text-orange-900 font-bold">Split Columns &rarr;</a>
+                        {% elif paper.status == 'staged' or paper.status == 'parsed' or paper.status == 'review' %}
+                            <a href="{% url 'pyq:review_paper_questions' paper.id %}" class="text-teal-600 hover:text-teal-900 font-bold">Workspace &rarr;</a>
+                        {% else %}
+                            <a href="{% url 'pyq:paper_detail' paper.id %}" class="text-indigo-600 hover:text-indigo-900">Inspect</a>
+                        {% endif %}
+
+                        <!-- Delete Button -->
+                        <span class="text-gray-300">|</span>
+                        <a href="{% url 'pyq:delete_paper' paper.id %}" class="text-red-500 hover:text-red-700" title="Delete">
+                            <svg class="inline w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+                        </a>
+
+                    </td>
+                </tr>
+                {% empty %}
+                <!-- Empty State Content -->
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
 </div>
-{% endblock %}
+{% endblock content %}

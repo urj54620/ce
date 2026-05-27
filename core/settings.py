@@ -30,7 +30,7 @@ SECRET_KEY = 'django-insecure-$r8@xle*%jz_dl-&f-di78@k@u7fn4z6-p)kwla3vakks3hsu1
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 LOGIN_URL = "/login/"
 LOGIN_REDIRECT_URL = "/entry/"
@@ -47,7 +47,7 @@ INSTALLED_APPS = [
     'cms',
     'exams',
     'questions',
-    'sources',
+    
     'onboard',
     'pyq',
     'syllabus',
@@ -157,7 +157,7 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
-
+STATIC_ROOT = '/srv/CECMS/staticfiles/'
 
 # Celery
 CELERY_BROKER_URL = os.getenv('CELERY_BROKER_URL', 'redis://localhost:6379/0')

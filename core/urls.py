@@ -21,5 +21,6 @@ urlpatterns = [
     path("admin/", admin.site.urls),
     path("", include("cms.urls")),
     path("exams/", include("exams.urls", namespace="exams")),
+    path("pyq/", include("pyq.urls", namespace="pyq")),
     
 ]

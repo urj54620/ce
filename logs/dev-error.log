@@ -1,0 +1,61 @@
+[2026-05-17 13:06:31 +0000] [15375] [INFO] Starting gunicorn 26.0.0
+[2026-05-17 13:06:31 +0000] [15375] [INFO] Listening at: http://127.0.0.1:8080 (15375)
+[2026-05-17 13:06:31 +0000] [15375] [INFO] Using worker: sync
+[2026-05-17 13:06:31 +0000] [15380] [INFO] Booting worker with pid: 15380
+[2026-05-17 13:06:31 +0000] [15381] [INFO] Booting worker with pid: 15381
+[2026-05-17 13:06:31 +0000] [15375] [INFO] Control socket listening at /home/Simnan007/.gunicorn/gunicorn.ctl
+[2026-05-17 13:17:38 +0000] [15375] [INFO] Handling signal: term
+[2026-05-17 13:17:38 +0000] [15381] [INFO] Worker exiting (pid: 15381)
+[2026-05-17 13:17:38 +0000] [15380] [INFO] Worker exiting (pid: 15380)
+[2026-05-17 13:17:38 +0000] [15375] [INFO] Worker (pid:15380) was sent SIGTERM!
+[2026-05-17 13:17:38 +0000] [15375] [INFO] Worker (pid:15381) was sent SIGTERM!
+[2026-05-17 13:17:38 +0000] [15375] [INFO] Shutting down: Master
+[2026-05-17 13:17:39 +0000] [17359] [INFO] Starting gunicorn 26.0.0
+[2026-05-17 13:17:39 +0000] [17359] [INFO] Listening at: http://127.0.0.1:8080 (17359)
+[2026-05-17 13:17:39 +0000] [17359] [INFO] Using worker: sync
+[2026-05-17 13:17:39 +0000] [17363] [INFO] Booting worker with pid: 17363
+[2026-05-17 13:17:39 +0000] [17364] [INFO] Booting worker with pid: 17364
+[2026-05-17 13:17:39 +0000] [17359] [INFO] Control socket listening at /home/Simnan007/.gunicorn/gunicorn.ctl
+[2026-05-17 13:38:53 +0000] [17359] [INFO] Handling signal: term
+[2026-05-17 13:38:53 +0000] [17364] [INFO] Worker exiting (pid: 17364)
+[2026-05-17 13:38:53 +0000] [17363] [INFO] Worker exiting (pid: 17363)
+[2026-05-17 13:38:53 +0000] [17359] [INFO] Shutting down: Master
+[2026-05-17 13:38:53 +0000] [18345] [INFO] Starting gunicorn 26.0.0
+[2026-05-17 13:38:53 +0000] [18345] [INFO] Listening at: http://127.0.0.1:8080 (18345)
+[2026-05-17 13:38:53 +0000] [18345] [INFO] Using worker: sync
+[2026-05-17 13:38:53 +0000] [18348] [INFO] Booting worker with pid: 18348
+[2026-05-17 13:38:54 +0000] [18349] [INFO] Booting worker with pid: 18349
+[2026-05-17 13:38:54 +0000] [18345] [INFO] Control socket listening at /home/Simnan007/.gunicorn/gunicorn.ctl
+[2026-05-19 06:31:54 +0000] [18345] [INFO] Handling signal: term
+[2026-05-19 06:31:54 +0000] [18348] [INFO] Worker exiting (pid: 18348)
+[2026-05-19 06:31:54 +0000] [18349] [INFO] Worker exiting (pid: 18349)
+[2026-05-19 06:31:54 +0000] [18345] [INFO] Shutting down: Master
+[2026-05-19 06:39:10 +0000] [115859] [INFO] Starting gunicorn 26.0.0
+[2026-05-19 06:39:10 +0000] [115859] [INFO] Listening at: http://127.0.0.1:8080 (115859)
+[2026-05-19 06:39:10 +0000] [115859] [INFO] Using worker: sync
+[2026-05-19 06:39:10 +0000] [115861] [INFO] Booting worker with pid: 115861
+[2026-05-19 06:39:10 +0000] [115862] [INFO] Booting worker with pid: 115862
+[2026-05-19 06:39:10 +0000] [115859] [INFO] Control socket listening at /home/Simnan007/.gunicorn/gunicorn.ctl
+[2026-05-20 10:39:49 +0000] [115859] [INFO] Handling signal: term
+[2026-05-20 10:39:49 +0000] [115862] [INFO] Worker exiting (pid: 115862)
+[2026-05-20 10:39:49 +0000] [115861] [INFO] Worker exiting (pid: 115861)
+[2026-05-20 10:39:49 +0000] [115859] [INFO] Worker (pid:115861) was sent SIGTERM!
+[2026-05-20 10:39:49 +0000] [115859] [INFO] Worker (pid:115862) was sent SIGTERM!
+[2026-05-20 10:39:49 +0000] [115859] [INFO] Shutting down: Master
+[2026-05-23 17:12:17 +0000] [394839] [INFO] Starting gunicorn 26.0.0
+[2026-05-23 17:12:17 +0000] [394839] [INFO] Listening at: http://127.0.0.1:8080 (394839)
+[2026-05-23 17:12:17 +0000] [394839] [INFO] Using worker: sync
+[2026-05-23 17:12:17 +0000] [394841] [INFO] Booting worker with pid: 394841
+[2026-05-23 17:12:17 +0000] [394842] [INFO] Booting worker with pid: 394842
+[2026-05-23 17:12:17 +0000] [394839] [INFO] Control socket listening at /home/Simnan007/.gunicorn/gunicorn.ctl
+[2026-05-27 19:25:13 +0000] [394839] [INFO] Handling signal: term
+[2026-05-27 19:25:13 +0000] [394842] [INFO] Worker exiting (pid: 394842)
+[2026-05-27 19:25:13 +0000] [394841] [INFO] Worker exiting (pid: 394841)
+[2026-05-27 19:25:13 +0000] [394839] [INFO] Worker (pid:394842) was sent SIGTERM!
+[2026-05-27 19:25:15 +0000] [394839] [INFO] Shutting down: Master
+[2026-05-27 19:35:23 +0000] [574] [INFO] Starting gunicorn 26.0.0
+[2026-05-27 19:35:23 +0000] [574] [INFO] Listening at: http://127.0.0.1:8080 (574)
+[2026-05-27 19:35:23 +0000] [574] [INFO] Using worker: sync
+[2026-05-27 19:35:23 +0000] [722] [INFO] Booting worker with pid: 722
+[2026-05-27 19:35:23 +0000] [724] [INFO] Booting worker with pid: 724
+[2026-05-27 19:35:24 +0000] [574] [INFO] Control socket listening at /home/Simnan007/.gunicorn/gunicorn.ctl
